@@ -1,0 +1,25 @@
+/**
+ * Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
+ * SPDX-License-Identifier: MIT
+ */
+
+import {
+  type JsonSchemaBasicType,
+  JsonSchemaUtils,
+  type IJsonSchema,
+} from '@flowgram.ai/json-schema';
+
+import { type ConstantRendererProps, type JsonSchemaTypeRegistry } from './types';
+import { useTypeManager, JsonSchemaTypePresetProvider } from './vue';
+import { createTypePresetPlugin } from './create-type-preset-plugin';
+
+export {
+  createTypePresetPlugin,
+  useTypeManager,
+  JsonSchemaTypePresetProvider,
+  JsonSchemaUtils,
+  type IJsonSchema,
+  type JsonSchemaTypeRegistry,
+  type ConstantRendererProps,
+  type JsonSchemaBasicType,
+};
