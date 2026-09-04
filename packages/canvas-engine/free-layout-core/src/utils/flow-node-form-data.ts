@@ -3,11 +3,11 @@
  * SPDX-License-Identifier: MIT
  */
 
+import { FlowNodeFormData } from '@flowgram.ai/form-core';
 import { FlowNodeEntity, FlowNodeJSON } from '@flowgram.ai/document';
 
 import { type WorkflowDocument } from '../workflow-document';
 import { WorkflowContentChangeType, type WorkflowNodeRegistry } from '../typings';
-import { FlowNodeFormData } from '../peer-modules';
 
 export function getFlowNodeFormData(node: FlowNodeEntity) {
   return node.getData(FlowNodeFormData) as FlowNodeFormData;

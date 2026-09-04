@@ -3,12 +3,12 @@
  * SPDX-License-Identifier: MIT
  */
 
+import { FlowNodeErrorData } from '@flowgram.ai/form-core';
 import { FlowDocumentOptions, FlowNodeTransformData, FlowNodeType } from '@flowgram.ai/document';
 import { TransformData } from '@flowgram.ai/core';
 
 import { type WorkflowLinesManager } from './workflow-lines-manager';
 import { initFormDataFromJSON, toFormJSON } from './utils/flow-node-form-data';
-import { FlowNodeErrorData } from './peer-modules';
 import {
   LineColor,
   LineRenderType,

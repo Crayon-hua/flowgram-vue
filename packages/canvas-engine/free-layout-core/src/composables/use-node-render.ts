@@ -5,6 +5,8 @@
 
 import { inject, onBeforeUnmount, ref } from 'vue';
 
+import { useObserve } from '@flowgram.ai/reactive';
+import { getNodeForm } from '@flowgram.ai/node';
 import { FlowNodeRenderData } from '@flowgram.ai/document';
 import {
   MouseTouchEvent,
@@ -15,7 +17,6 @@ import {
 } from '@flowgram.ai/core';
 
 import { WorkflowDragService, WorkflowSelectService } from '../service';
-import { getNodeForm, useObserve } from '../peer-modules';
 import { type WorkflowNodeEntity } from '../entities';
 import { usePlaygroundReadonlyState } from './use-playground-readonly-state';
 import { type NodePointerEvent, type NodeRenderReturnType } from './typings';

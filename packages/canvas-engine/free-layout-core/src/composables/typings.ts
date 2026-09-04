@@ -4,10 +4,10 @@
  */
 
 import type { Ref } from 'vue';
+import { type NodeFormProps } from '@flowgram.ai/node';
 import { FlowNodeEntity } from '@flowgram.ai/document';
 
 import { type WorkflowPortEntity } from '../entities';
-import { type NodeFormProps } from '../peer-modules';
 
 export type NodePointerEvent = MouseEvent | TouchEvent;
 
