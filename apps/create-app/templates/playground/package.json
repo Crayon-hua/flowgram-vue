@@ -1,0 +1,31 @@
+{
+  "name": "@flowgram.ai/demo-playground",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "FlowGram Vue Playground demo",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "build:prod": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ./src --cache",
+    "lint:fix": "eslint ./src --fix",
+    "ts-check": "tsc --noEmit",
+    "test": "node -e \"process.exit(0)\""
+  },
+  "dependencies": {
+    "@flowgram.ai/playground-vue": "0.1.8",
+    "vue": "^3.5.18"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "eslint": "^9.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.11"
+  }
+}

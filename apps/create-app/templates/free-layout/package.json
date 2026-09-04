@@ -1,0 +1,49 @@
+{
+  "name": "@flowgram.ai/demo-free-layout",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "FlowGram Vue free-layout demo",
+  "main": "./src/index.ts",
+  "files": [
+    "src/",
+    "eslint.config.js",
+    "index.html",
+    "package.json",
+    "vite.config.ts",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "build:prod": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ./src --cache",
+    "lint:fix": "eslint ./src --fix",
+    "ts-check": "tsc --noEmit",
+    "test": "node -e \"process.exit(0)\""
+  },
+  "dependencies": {
+    "@flowgram.ai/core": "0.1.8",
+    "@flowgram.ai/document": "0.1.8",
+    "@flowgram.ai/form": "0.1.8",
+    "@flowgram.ai/free-container-plugin": "0.1.8",
+    "@flowgram.ai/free-layout-core": "0.1.8",
+    "@flowgram.ai/free-layout-editor": "0.1.8",
+    "@flowgram.ai/utils": "0.1.8",
+    "@flowgram.ai/free-snap-plugin": "0.1.8",
+    "@flowgram.ai/minimap-plugin": "0.1.8",
+    "@flowgram.ai/node": "0.1.8",
+    "nanoid": "^5.0.9",
+    "vue": "^3.5.18"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "eslint": "^9.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.11"
+  }
+}
