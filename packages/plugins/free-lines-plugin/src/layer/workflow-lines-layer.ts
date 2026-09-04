@@ -8,7 +8,6 @@ import { Fragment, h, Teleport, type Component, type VNode } from 'vue';
 import { inject, injectable } from 'inversify';
 import { domUtils } from '@flowgram.ai/utils';
 import { FlowRendererRegistry } from '@flowgram.ai/renderer';
-// @ts-expect-error StackingContextManager 由 wt-plugins-free 提供，当前仍是占位包
 import { StackingContextManager } from '@flowgram.ai/free-stack-plugin';
 import {
   nanoid,
