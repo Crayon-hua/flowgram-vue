@@ -38,6 +38,7 @@
   },
   "dependencies": {
     "@flowgram.ai/core": "workspace:*",
+    "@flowgram.ai/coze-editor": "workspace:*",
     "@flowgram.ai/document": "workspace:*",
     "@flowgram.ai/form": "workspace:*",
     "@flowgram.ai/i18n": "workspace:*",

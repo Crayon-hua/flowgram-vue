@@ -11,5 +11,9 @@ import { BaseTypeManager } from './base';
 export const TypeManager = Symbol('TypeManager');
 
 export const jsonSchemaContainerModule = new ContainerModule((bind) => {
-  bind(BaseTypeManager).to(JsonSchemaTypeManager).inSingletonScope();
+  // Inversify `to()` is invariant; JsonSchemaTypeManager's CRTP generics don't
+  // subtype the unbound BaseTypeManager constructor under tsc.
+  bind(BaseTypeManager).to(
+    JsonSchemaTypeManager as unknown as new () => InstanceType<typeof BaseTypeManager>
+  ).inSingletonScope();
 });

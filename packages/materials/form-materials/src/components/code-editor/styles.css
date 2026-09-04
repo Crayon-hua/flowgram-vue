@@ -4,6 +4,7 @@
  */
 
 .gedit-m-code-editor-container {
+  position: relative;
   width: 100%;
   min-width: 0;
   max-width: 100%;

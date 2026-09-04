@@ -4,32 +4,41 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { CSSProperties } from 'vue';
+import { computed } from 'vue';
+import { Editor, Placeholder, Renderer } from '@flowgram.ai/coze-editor';
 
-defineProps<{
-  value?: string;
-  onChange?: (value: string) => void;
-  languageId?: 'python' | 'typescript' | 'shell' | 'json' | 'sql';
-  theme?: 'dark' | 'light';
-  placeholder?: string;
-  activeLinePlaceholder?: string;
-  readonly?: boolean;
-  options?: Record<string, unknown>;
-  mini?: boolean;
-  style?: CSSProperties;
-}>();
+import type { CodeEditorPropsType } from './types';
+
+import './styles.css';
+
+const props = withDefaults(defineProps<CodeEditorPropsType>(), {
+  languageId: 'python',
+  theme: 'light',
+});
+
+const monacoTheme = computed(() => (props.theme === 'dark' ? 'vs-dark' : 'vs'));
+const editorOptions = computed(() => ({
+  readOnly: props.readonly,
+  lineNumbers: props.mini ? ('off' as const) : ('on' as const),
+  minimap: { enabled: false },
+  ...(props.options || {}),
+}));
+const hint = computed(() => props.placeholder || props.activeLinePlaceholder);
+const editorHeight = computed(() => (props.mini ? '24px' : '120px'));
 </script>
 
 <template>
-  <div class="gedit-m-code-editor-container" :class="{ mini }">
-    <textarea
-      class="fg-textarea"
-      :value="value"
-      :disabled="readonly"
-      :placeholder="placeholder || activeLinePlaceholder"
-      :style="{ minHeight: mini ? '24px' : '120px', fontFamily: 'monospace', ...style }"
-      @input="onChange?.(($event.target as HTMLTextAreaElement).value)"
-    />
-    <slot />
+  <div class="gedit-m-code-editor-container" :class="{ mini: props.mini }" :style="props.style">
+    <Editor
+      :value="props.value"
+      :language="props.languageId"
+      :theme="monacoTheme"
+      :options="editorOptions"
+      @change="props.onChange"
+    >
+      <Renderer :height="editorHeight" />
+      <Placeholder v-if="hint">{{ hint }}</Placeholder>
+      <slot />
+    </Editor>
   </div>
 </template>
