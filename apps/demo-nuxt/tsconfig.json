@@ -1,0 +1,13 @@
+{
+  "extends": "../../config/ts-config/tsconfig.flow.base.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "jsx": "preserve",
+    "baseUrl": ".",
+    "paths": {
+      "@runtime/*": ["src/runtime/*"],
+      "@editor/*": ["src/editor/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue", "components/**/*.vue", "pages/**/*.vue", "server/**/*.ts", "nuxt.config.ts", "app.vue"]
+}

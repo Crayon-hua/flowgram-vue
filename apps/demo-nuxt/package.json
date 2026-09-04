@@ -4,20 +4,35 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Wave 0 placeholder. Implementation lands in a later wave.",
-  "exports": {
-    ".": "./src/index.ts"
-  },
-  "main": "./src/index.ts",
-  "types": "./src/index.ts",
-  "files": [
-    "src",
-    "dist"
-  ],
+  "description": "Nuxt 3 replacement for demo-nextjs. Native CSS, no UI kit.",
   "scripts": {
-    "build": "node -e \"process.exit(0)\"",
-    "test": "node -e \"process.exit(0)\"",
-    "lint": "node -e \"process.exit(0)\"",
-    "ts-check": "node -e \"process.exit(0)\""
+    "dev": "nuxt dev --port 3000",
+    "start": "nuxt dev --port 3000",
+    "build": "nuxt build",
+    "build:prod": "nuxt build",
+    "preview": "nuxt preview",
+    "lint": "eslint ./src --cache",
+    "lint:fix": "eslint ./src --fix",
+    "ts-check": "nuxt typecheck",
+    "test": "node -e \"process.exit(0)\""
+  },
+  "dependencies": {
+    "@flowgram.ai/form": "workspace:*",
+    "@flowgram.ai/free-container-plugin": "workspace:*",
+    "@flowgram.ai/free-layout-core": "workspace:*",
+    "@flowgram.ai/free-layout-editor": "workspace:*",
+    "@flowgram.ai/free-lines-plugin": "workspace:*",
+    "@flowgram.ai/free-node-panel-plugin": "workspace:*",
+    "@flowgram.ai/free-snap-plugin": "workspace:*",
+    "@flowgram.ai/minimap-plugin": "workspace:*",
+    "nuxt": "^3.16.0",
+    "vue": "^3.5.18"
+  },
+  "devDependencies": {
+    "@flowgram.ai/eslint-config": "workspace:*",
+    "@flowgram.ai/ts-config": "workspace:*",
+    "@types/node": "^20",
+    "eslint": "^9.0.0",
+    "typescript": "^5.8.3"
   }
 }
