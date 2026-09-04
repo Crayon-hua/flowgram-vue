@@ -92,3 +92,55 @@ Done when the owned tree has no `.tsx`, no React deps, `ts-check`/`test` pass (o
 ## Style
 
 TypeScript + Vue 3. ESLint from `@flowgram.ai/eslint-config`: 2-space indent, semicolons, `eslint-plugin-vue`. File names kebab-case. Components PascalCase.
+
+## Git 提交规范
+
+本仓库使用 [Conventional Commits](https://www.conventionalcommits.org/)：`type(scope): 中文主语`。type / scope 保持英文小写；**subject 必须用中文**（祈使句）。
+
+```
+type(scope): 中文主语
+```
+
+### type
+
+| type | 用途 |
+| --- | --- |
+| `feat` | 新功能 |
+| `fix` | 修 bug |
+| `chore` | 工具、依赖、琐事 |
+| `docs` | 文档 |
+| `refactor` | 不改行为的结构调整 |
+| `test` | 单测 / e2e |
+| `build` | 构建与打包 |
+| `ci` | CI 流水线 |
+
+`scope` 可选，用短模块/包名（如 `core`、`utils`、`playground`）。跨模块且无清晰边界时可省略。
+
+### subject
+
+- 用中文祈使句，现在时；**不加句号**（`.` / `。`）
+- 尽量 ≤72 字符（commitlint header 上限 100）
+- **禁止英文-only subject**；专有名词如 Vue、Playground、Layer 可保留在中文句中
+
+### 示例
+
+```
+chore: 搭建 pnpm workspace 骨架
+
+feat(core): 将 Layer 渲染改为 Vue
+
+fix(utils): 移除错误的 React peer 依赖
+```
+
+### 禁止
+
+- 不要使用 `--no-verify` 跳过 hook
+- 不要 `git commit --amend` 别人的提交
+
+本地校验最近一次提交：
+
+```bash
+pnpm commitlint
+```
+
+也可把待提交文案管道给 commitlint：`echo "docs: 补充中文 git 提交规范" | pnpm exec commitlint`。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。

@@ -13,11 +13,14 @@
     "build": "pnpm --filter \"./packages/**\" -r --if-present run build",
     "test": "pnpm --filter \"./packages/**\" -r --if-present run test",
     "lint": "eslint .",
+    "commitlint": "commitlint --last --verbose",
     "assert-no-react": "node ./scripts/assert-no-react.mjs",
     "strip-react-deps": "node ./scripts/strip-react-deps.mjs",
     "copy-from-flowgram": "node ./scripts/copy-from-flowgram.mjs"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.2.2",
+    "@commitlint/config-conventional": "^21.2.2",
     "@eslint/js": "^9.32.0",
     "@flowgram.ai/eslint-config": "workspace:*",
     "@flowgram.ai/ts-config": "workspace:*",
@@ -29,6 +32,8 @@
     "vue-eslint-parser": "^10.2.0"
   },
   "pnpm": {
-    "onlyBuiltDependencies": ["esbuild"]
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
   }
 }
