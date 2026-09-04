@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Wave 0 placeholder. Implementation lands in a later wave.",
+  "homepage": "https://flowgram.ai/",
+  "repository": "https://github.com/bytedance/flowgram.ai",
   "exports": {
     ".": "./src/index.ts"
   },
@@ -15,9 +16,27 @@
     "dist"
   ],
   "scripts": {
-    "build": "node -e \"process.exit(0)\"",
-    "test": "node -e \"process.exit(0)\"",
-    "lint": "node -e \"process.exit(0)\"",
-    "ts-check": "node -e \"process.exit(0)\""
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "ts-check": "tsc --noEmit",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@flowgram.ai/utils": "workspace:*",
+    "i18n-js": "^4.5.1"
+  },
+  "devDependencies": {
+    "@flowgram.ai/eslint-config": "workspace:*",
+    "@flowgram.ai/ts-config": "workspace:*",
+    "@types/lodash-es": "^4.17.12",
+    "@vitest/coverage-v8": "^3.2.4",
+    "eslint": "^9.0.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }
