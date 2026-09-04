@@ -1,0 +1,11 @@
+{
+  "extends": "@flowgram.ai/ts-config/tsconfig.flow.path.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "baseUrl": "./",
+    "types": ["vitest/globals", "node"]
+  },
+  "include": ["./src"],
+  "exclude": ["node_modules"]
+}
+
