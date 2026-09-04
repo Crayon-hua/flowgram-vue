@@ -4,20 +4,44 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Wave 0 placeholder. Implementation lands in a later wave.",
+  "homepage": "https://flowgram.ai/",
+  "repository": "https://github.com/bytedance/flowgram.ai",
   "exports": {
     ".": "./src/index.ts"
   },
   "main": "./src/index.ts",
+  "module": "./src/index.ts",
   "types": "./src/index.ts",
   "files": [
     "src",
     "dist"
   ],
   "scripts": {
-    "build": "node -e \"process.exit(0)\"",
-    "test": "node -e \"process.exit(0)\"",
-    "lint": "node -e \"process.exit(0)\"",
-    "ts-check": "node -e \"process.exit(0)\""
+    "build": "tsc --noEmit",
+    "test": "exit 0",
+    "test:cov": "exit 0",
+    "lint": "eslint .",
+    "ts-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@flowgram.ai/core": "workspace:*",
+    "inversify": "^6.0.1",
+    "reflect-metadata": "~0.2.2"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "@flowgram.ai/eslint-config": "workspace:*",
+    "@flowgram.ai/ts-config": "workspace:*",
+    "@types/node": "^20",
+    "eslint": "^9.0.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }

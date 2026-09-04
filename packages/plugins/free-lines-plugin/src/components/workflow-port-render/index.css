@@ -1,0 +1,121 @@
+/**
+ * Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
+ * SPDX-License-Identifier: MIT
+ */
+
+.workflow-port-render {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-top: -10px;
+  margin-left: -10px;
+  left: 50%;
+  top: 50%;
+  position: absolute;
+  border: none;
+}
+
+.workflow-port-render > .symbol {
+  opacity: 0;
+}
+
+.workflow-port-render .bg-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  background-color: var(--g-workflow-port-color-background, #fff);
+  transform: scale(0.5);
+  transition: all 0.2s linear 0s;
+}
+
+.workflow-port-render .bg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--g-workflow-port-color-secondary, #9197f1);
+  transform: scale(0.4, 0.4);
+  transition: all 0.2s linear 0s;
+}
+
+.workflow-port-render .bg.hasError {
+  background: var(--g-workflow-port-color-error, red);
+}
+
+.workflow-port-render .bg .symbol {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  opacity: 0;
+  pointer-events: none;
+  color: var(--g-workflow-port-color-background, #fff);
+  transition: opacity 0.2s linear 0s;
+}
+
+.workflow-port-render .bg .symbol > svg {
+  width: 14px;
+  height: 14px;
+}
+
+.workflow-port-render .focus-circle {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 8px;
+  height: 8px;
+  opacity: 0;
+  background: var(--g-workflow-port-color-secondary, #9197f1);
+  border-radius: 50%;
+  transition: opacity 0.2s linear 0s;
+}
+
+.workflow-port-render.linked .bg:not(.hasError) {
+  background: var(--g-workflow-port-color-primary, #4d53e8);
+}
+
+.workflow-port-render.hovered .bg:not(.hasError) {
+  border: none;
+  cursor: crosshair;
+  transform: scale(1, 1);
+  background: var(--g-workflow-port-color-primary, #4d53e8);
+}
+
+.workflow-port-render.hovered .bg:not(.hasError) > .symbol {
+  opacity: 1;
+}
+
+.workflow-port-render .cross-hair {
+  position: relative;
+  left: 2px;
+  top: 2px;
+}
+
+.workflow-port-render .cross-hair::after,
+.workflow-port-render .cross-hair::before {
+  content: '';
+  background: var(--g-workflow-port-color-background, #fff);
+  border-radius: 2px;
+  position: absolute;
+}
+
+.workflow-port-render .cross-hair::after {
+  left: 4px;
+  width: 2px;
+  height: 6px;
+  box-shadow: 0 4px var(--g-workflow-port-color-background, #fff);
+}
+
+.workflow-port-render .cross-hair::before {
+  top: 4px;
+  width: 6px;
+  height: 2px;
+  box-shadow: 4px 0 var(--g-workflow-port-color-background, #fff);
+}
