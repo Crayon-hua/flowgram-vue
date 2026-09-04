@@ -964,16 +964,16 @@ importers:
         version: 20.19.43
       '@vitejs/plugin-vue':
         specifier: ^6.0.1
-        version: 6.0.8(vite@7.3.6(@types/node@20.19.43)(jiti@2.6.1)(tsx@4.19.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+        version: 6.0.8(vite@7.3.6(@types/node@20.19.43)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       '@vitest/coverage-v8':
         specifier: ^3.2.4
-        version: 3.2.7(vitest@3.2.7(@types/node@20.19.43)(jiti@2.6.1)(jsdom@26.1.0)(tsx@4.19.4)(yaml@2.9.0))
+        version: 3.2.7(vitest@3.2.7(@types/node@20.19.43)(jiti@2.7.0)(jsdom@26.1.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0))
       '@vue/test-utils':
         specifier: ^2.4.6
         version: 2.5.0(@vue/compiler-dom@3.5.42)(@vue/server-renderer@3.5.42)(vue@3.5.42(typescript@5.9.3))
       eslint:
         specifier: ^9.0.0
-        version: 9.39.5(jiti@2.6.1)
+        version: 9.39.5(jiti@2.7.0)
       jsdom:
         specifier: ^26.1.0
         version: 26.1.0
@@ -982,7 +982,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^3.2.4
-        version: 3.2.7(@types/node@20.19.43)(jiti@2.6.1)(jsdom@26.1.0)(tsx@4.19.4)(yaml@2.9.0)
+        version: 3.2.7(@types/node@20.19.43)(jiti@2.7.0)(jsdom@26.1.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0)
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
@@ -1040,16 +1040,16 @@ importers:
         version: 20.19.43
       '@vitejs/plugin-vue':
         specifier: ^6.0.1
-        version: 6.0.8(vite@7.3.6(@types/node@20.19.43)(jiti@2.6.1)(tsx@4.19.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+        version: 6.0.8(vite@7.3.6(@types/node@20.19.43)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       '@vitest/coverage-v8':
         specifier: ^3.2.4
-        version: 3.2.7(vitest@3.2.7(@types/node@20.19.43)(jiti@2.6.1)(jsdom@26.1.0)(tsx@4.19.4)(yaml@2.9.0))
+        version: 3.2.7(vitest@3.2.7(@types/node@20.19.43)(jiti@2.7.0)(jsdom@26.1.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0))
       '@vue/test-utils':
         specifier: ^2.4.6
         version: 2.5.0(@vue/compiler-dom@3.5.42)(@vue/server-renderer@3.5.42)(vue@3.5.42(typescript@5.9.3))
       eslint:
         specifier: ^9.0.0
-        version: 9.39.5(jiti@2.6.1)
+        version: 9.39.5(jiti@2.7.0)
       jsdom:
         specifier: ^26.1.0
         version: 26.1.0
@@ -1058,7 +1058,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^3.2.4
-        version: 3.2.7(@types/node@20.19.43)(jiti@2.6.1)(jsdom@26.1.0)(tsx@4.19.4)(yaml@2.9.0)
+        version: 3.2.7(@types/node@20.19.43)(jiti@2.7.0)(jsdom@26.1.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0)
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
@@ -1122,16 +1122,16 @@ importers:
         version: 20.19.43
       '@vitejs/plugin-vue':
         specifier: ^6.0.1
-        version: 6.0.8(vite@7.3.6(@types/node@20.19.43)(jiti@2.6.1)(tsx@4.19.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
+        version: 6.0.8(vite@7.3.6(@types/node@20.19.43)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0))(vue@3.5.42(typescript@5.9.3))
       '@vitest/coverage-v8':
         specifier: ^3.2.4
-        version: 3.2.7(vitest@3.2.7(@types/node@20.19.43)(jiti@2.6.1)(jsdom@26.1.0)(tsx@4.19.4)(yaml@2.9.0))
+        version: 3.2.7(vitest@3.2.7(@types/node@20.19.43)(jiti@2.7.0)(jsdom@26.1.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0))
       '@vue/test-utils':
         specifier: ^2.4.6
         version: 2.5.0(@vue/compiler-dom@3.5.42)(@vue/server-renderer@3.5.42)(vue@3.5.42(typescript@5.9.3))
       eslint:
         specifier: ^9.0.0
-        version: 9.39.5(jiti@2.6.1)
+        version: 9.39.5(jiti@2.7.0)
       jsdom:
         specifier: ^26.1.0
         version: 26.1.0
@@ -1140,7 +1140,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^3.2.4
-        version: 3.2.7(@types/node@20.19.43)(jiti@2.6.1)(jsdom@26.1.0)(tsx@4.19.4)(yaml@2.9.0)
+        version: 3.2.7(@types/node@20.19.43)(jiti@2.7.0)(jsdom@26.1.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0)
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
@@ -3551,9 +3551,9 @@ importers:
 
   playground:
     dependencies:
-      '@flowgram.ai/playground-vue':
+      '@flowgram.ai/free-layout-editor':
         specifier: workspace:*
-        version: link:../packages/client/playground-vue
+        version: link:../packages/client/free-layout-editor
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)

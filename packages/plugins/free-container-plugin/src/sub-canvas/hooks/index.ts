@@ -3,5 +3,6 @@
  * SPDX-License-Identifier: MIT
  */
 
-export { NodeSize, useNodeSize } from './use-node-size';
+export { useNodeSize } from './use-node-size';
+export type { NodeSize } from './use-node-size';
 export { useSyncNodeRenderSize } from './use-sync-node-render-size';

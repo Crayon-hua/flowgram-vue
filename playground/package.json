@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@flowgram.ai/playground-vue": "workspace:*",
+    "@flowgram.ai/free-layout-editor": "workspace:*",
     "vue": "^3.5.18"
   },
   "devDependencies": {

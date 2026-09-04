@@ -6,6 +6,8 @@ html, body, #app {
 
 .demo-free-node {
   display: flex;
+  min-width: 220px;
+  min-height: 88px;
   flex-direction: column;
   align-items: flex-start;
   box-sizing: border-box;
@@ -14,6 +16,21 @@ html, body, #app {
   border: 1px solid rgba(28, 31, 35, 0.08);
   background: #fff;
   box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+}
+
+.demo-free-node-title {
+  background-color: #93bfe2;
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+  padding: 4px 12px;
+  box-sizing: border-box;
+}
+
+.demo-free-node-content {
+  padding: 4px 12px;
+  flex-grow: 1;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .demo-editor-root,

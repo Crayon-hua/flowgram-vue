@@ -5,23 +5,20 @@
  */
 import { defineComponent, h, type PropType } from 'vue';
 
-import { useNodeRender, WorkflowNodeRenderer } from '../editor-bridge';
+import { useNodeRender, WorkflowNodeRenderer, type WorkflowNodeEntity } from '../editor-bridge';
 
 export default defineComponent({
   name: 'DefaultNode',
   props: {
-    node: { type: Object as PropType<{ getNodeMeta?: () => { wrapperStyle?: object } }>, required: true },
+    node: { type: Object as PropType<WorkflowNodeEntity>, required: true },
   },
   setup(props) {
-    const nodeRender = useNodeRender?.() ?? { form: undefined };
+    const nodeRender = useNodeRender(props.node);
     return () => {
       const meta = props.node.getNodeMeta?.() ?? {};
-      if (typeof WorkflowNodeRenderer !== 'function') {
-        return h('div', { class: 'demo-free-node' }, 'node');
-      }
       return h(
         WorkflowNodeRenderer,
-        { class: 'demo-free-node', node: props.node, style: meta.wrapperStyle },
+        { className: 'demo-free-node', node: props.node, style: meta.wrapperStyle },
         { default: () => nodeRender.form?.render?.() }
       );
     };

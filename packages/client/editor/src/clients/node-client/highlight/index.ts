@@ -3,5 +3,6 @@
  * SPDX-License-Identifier: MIT
  */
 
-export { highlightFormItem, HighLightOptions } from './highlight-form-item';
+export { highlightFormItem } from './highlight-form-item';
+export type { HighLightOptions } from './highlight-form-item';
 export { useHighlight } from './use-highlight';

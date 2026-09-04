@@ -3,5 +3,6 @@
  * SPDX-License-Identifier: MIT
  */
 
-export { WorkflowPortRenderProps, WorkflowPortRender } from './workflow-port-render';
+export { WorkflowPortRender } from './workflow-port-render';
+export type { WorkflowPortRenderProps } from './workflow-port-render';
 export { WorkflowLineRender } from './workflow-line-render';

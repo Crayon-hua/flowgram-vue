@@ -3,6 +3,31 @@
  * SPDX-License-Identifier: MIT
  */
 
-@import 'tailwindcss';
 @import './theme.css';
 @import './var.css';
+
+.demo-free-node {
+  display: flex;
+  min-width: 220px;
+  min-height: 88px;
+  flex-direction: column;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid rgba(28, 31, 35, 0.08);
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.demo-free-node-title {
+  width: 100%;
+  padding: 4px 12px;
+  border-radius: 8px 8px 0 0;
+  background: #93bfe2;
+  box-sizing: border-box;
+}
+
+.demo-free-node-content {
+  width: 100%;
+  padding: 4px 12px;
+  box-sizing: border-box;
+}

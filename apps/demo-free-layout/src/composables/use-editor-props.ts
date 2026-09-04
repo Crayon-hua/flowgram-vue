@@ -2,17 +2,17 @@
  * Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
  * SPDX-License-Identifier: MIT
  */
+import { Fragment, h } from 'vue';
+
+import { Field } from '@flowgram.ai/form';
+import type { FieldRenderProps } from '@flowgram.ai/form';
 import { createMinimapPlugin } from '@flowgram.ai/minimap-plugin';
 import { createFreeSnapPlugin } from '@flowgram.ai/free-snap-plugin';
 import { createContainerNodePlugin } from '@flowgram.ai/free-container-plugin';
 
 import { initialData } from '../initial-data';
+import DefaultNode from '../components/default-node.vue';
 
-/**
- * Full node registries live under src/nodes. The editor package is still a Wave 0
- * stub, so the running demo only needs a minimal registry list that does not
- * pull leftover editor named-exports.
- */
 const nodeRegistries = [
   {
     type: 'start',
@@ -34,6 +34,27 @@ export function useEditorProps() {
     readonly: false,
     initialData,
     nodeRegistries,
+    getNodeDefaultRegistry(type: string) {
+      return {
+        type,
+        meta: { defaultExpanded: true },
+        formMeta: {
+          render: () =>
+            h(Fragment, [
+              h(Field, { name: 'title' }, {
+                default: ({ field }: FieldRenderProps<string>) =>
+                  h('div', { class: 'demo-free-node-title' }, field.value),
+              }),
+              h('div', { class: 'demo-free-node-content' }, [
+                h(Field, { name: 'content' }, { default: () => h('input') }),
+              ]),
+            ]),
+        },
+      };
+    },
+    materials: {
+      renderDefaultNode: DefaultNode,
+    },
     nodeEngine: { enable: true },
     history: { enable: true, enableChangeNode: true },
     onAllLayersRendered(ctx: { document: { fitView: (v: boolean) => void } }) {

@@ -5,7 +5,7 @@
 
 export { NodeIntoContainerType } from './constant';
 export { NodeIntoContainerService } from './service';
-export {
+export type {
   NodeIntoContainerState,
   NodeIntoContainerEvent,
   WorkflowContainerPluginOptions,

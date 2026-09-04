@@ -10,6 +10,8 @@ html, body, #app {
 
 .demo-free-node {
     display: flex;
+    min-width: 220px;
+    min-height: 88px;
     flex-direction: column;
     align-items: flex-start;
     box-sizing: border-box;

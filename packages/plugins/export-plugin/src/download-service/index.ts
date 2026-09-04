@@ -4,4 +4,4 @@
  */
 
 export { FlowDownloadService } from './service';
-export { DownloadServiceOptions } from './type';
+export type { DownloadServiceOptions } from './type';

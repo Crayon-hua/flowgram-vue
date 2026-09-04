@@ -3,4 +3,5 @@
  * SPDX-License-Identifier: MIT
  */
 
-export { AutoLayoutToolOptions, AutoLayoutResetFn, WorkflowAutoLayoutTool } from './auto-layout';
+export { WorkflowAutoLayoutTool } from './auto-layout';
+export type { AutoLayoutToolOptions, AutoLayoutResetFn } from './auto-layout';
