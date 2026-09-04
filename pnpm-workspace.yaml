@@ -1,0 +1,9 @@
+# FlowGram packages live two levels under packages/ (e.g. packages/canvas-engine/core).
+# packages/* would only match category folders and miss real workspace packages.
+packages:
+  - packages/*/*
+  - apps/*
+  - e2e/*
+  - playground
+  - docs
+  - config/*

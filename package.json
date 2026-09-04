@@ -1,0 +1,34 @@
+{
+  "name": "flowgram.vue",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "packageManager": "pnpm@10.6.5",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @flowgram.ai/playground-app dev",
+    "build": "pnpm --filter \"./packages/**\" -r --if-present run build",
+    "test": "pnpm --filter \"./packages/**\" -r --if-present run test",
+    "lint": "eslint .",
+    "assert-no-react": "node ./scripts/assert-no-react.mjs",
+    "strip-react-deps": "node ./scripts/strip-react-deps.mjs",
+    "copy-from-flowgram": "node ./scripts/copy-from-flowgram.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "@flowgram.ai/eslint-config": "workspace:*",
+    "@flowgram.ai/ts-config": "workspace:*",
+    "eslint": "^9.32.0",
+    "eslint-plugin-vue": "^10.4.0",
+    "globals": "^16.3.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.40.0",
+    "vue-eslint-parser": "^10.2.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}

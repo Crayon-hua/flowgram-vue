@@ -1,0 +1,23 @@
+{
+  "name": "@flowgram.ai/free-hover-plugin",
+  "version": "0.1.8",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Wave 0 placeholder. Implementation lands in a later wave.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "files": [
+    "src",
+    "dist"
+  ],
+  "scripts": {
+    "build": "node -e \"process.exit(0)\"",
+    "test": "node -e \"process.exit(0)\"",
+    "lint": "node -e \"process.exit(0)\"",
+    "ts-check": "node -e \"process.exit(0)\""
+  }
+}

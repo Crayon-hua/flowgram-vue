@@ -1,0 +1,11 @@
+{
+  "name": "@flowgram.ai/docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "echo VitePress docs land in a later wave",
+    "build": "echo VitePress docs land in a later wave",
+    "preview": "echo VitePress docs land in a later wave"
+  }
+}

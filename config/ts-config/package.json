@@ -1,0 +1,18 @@
+{
+  "name": "@flowgram.ai/ts-config",
+  "version": "0.1.8",
+  "description": "Shared TypeScript configs for FlowGram.vue",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node -e \"process.exit(0)\"",
+    "test": "node -e \"process.exit(0)\"",
+    "lint": "node -e \"process.exit(0)\""
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
