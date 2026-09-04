@@ -4,20 +4,34 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Wave 0 placeholder. Implementation lands in a later wave.",
-  "exports": {
-    ".": "./src/index.ts"
-  },
+  "description": "Vue 3 Vite demo for node forms.",
   "main": "./src/index.ts",
-  "types": "./src/index.ts",
-  "files": [
-    "src",
-    "dist"
-  ],
   "scripts": {
-    "build": "node -e \"process.exit(0)\"",
-    "test": "node -e \"process.exit(0)\"",
-    "lint": "node -e \"process.exit(0)\"",
-    "ts-check": "node -e \"process.exit(0)\""
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "build:prod": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ./src --cache",
+    "lint:fix": "eslint ./src --fix",
+    "ts-check": "tsc --noEmit",
+    "test": "node -e \"process.exit(0)\""
+  },
+  "dependencies": {
+    "@flowgram.ai/form": "workspace:*",
+    "@flowgram.ai/free-layout-core": "workspace:*",
+    "@flowgram.ai/free-layout-editor": "workspace:*",
+    "@flowgram.ai/free-snap-plugin": "workspace:*",
+    "@flowgram.ai/minimap-plugin": "workspace:*",
+    "vue": "^3.5.18"
+  },
+  "devDependencies": {
+    "@flowgram.ai/eslint-config": "workspace:*",
+    "@flowgram.ai/ts-config": "workspace:*",
+    "@types/node": "^20",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "eslint": "^9.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.11"
   }
 }
