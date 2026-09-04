@@ -3,9 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
+  "description": "FlowGram.vue documentation site (VitePress)",
   "scripts": {
-    "dev": "echo VitePress docs land in a later wave",
-    "build": "echo VitePress docs land in a later wave",
-    "preview": "echo VitePress docs land in a later wave"
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview",
+    "lint": "node -e \"process.exit(0)\"",
+    "ts-check": "node -e \"process.exit(0)\"",
+    "test": "node -e \"process.exit(0)\""
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.18"
   }
 }

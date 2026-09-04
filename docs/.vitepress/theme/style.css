@@ -1,0 +1,10 @@
+:root {
+  --vp-c-brand-1: #4d53e8;
+  --vp-c-brand-2: #3d43d0;
+  --vp-c-brand-3: #3338b8;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+}
