@@ -29,6 +29,7 @@
     "lint:fix": "eslint ./src --fix"
   },
   "dependencies": {
+    "@flowgram.ai/runtime-interface": "workspace:*",
     "@langchain/openai": "0.5.18",
     "@langchain/core": "^0.3.58",
     "lodash-es": "^4.17.21",
@@ -37,7 +38,6 @@
     "zod": "^3.24.4"
   },
   "devDependencies": {
-    "@flowgram.ai/runtime-interface": "workspace:*",
     "@flowgram.ai/eslint-config": "workspace:*",
     "@flowgram.ai/ts-config": "workspace:*",
     "@types/lodash-es": "^4.17.12",
