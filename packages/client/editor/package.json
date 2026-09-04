@@ -4,20 +4,67 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Wave 0 placeholder. Implementation lands in a later wave.",
+  "homepage": "https://flowgram.ai/",
+  "repository": "https://github.com/bytedance/flowgram.ai",
+  "description": "Vue editor preset and components for FlowGram.",
   "exports": {
     ".": "./src/index.ts"
   },
   "main": "./src/index.ts",
+  "module": "./src/index.ts",
   "types": "./src/index.ts",
   "files": [
     "src",
     "dist"
   ],
   "scripts": {
-    "build": "node -e \"process.exit(0)\"",
-    "test": "node -e \"process.exit(0)\"",
-    "lint": "node -e \"process.exit(0)\"",
-    "ts-check": "node -e \"process.exit(0)\""
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint .",
+    "ts-check": "tsc --noEmit",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@flowgram.ai/background-plugin": "workspace:*",
+    "@flowgram.ai/core": "workspace:*",
+    "@flowgram.ai/document": "workspace:*",
+    "@flowgram.ai/form": "workspace:*",
+    "@flowgram.ai/form-core": "workspace:*",
+    "@flowgram.ai/history": "workspace:*",
+    "@flowgram.ai/history-node-plugin": "workspace:*",
+    "@flowgram.ai/i18n-plugin": "workspace:*",
+    "@flowgram.ai/materials-plugin": "workspace:*",
+    "@flowgram.ai/node": "workspace:*",
+    "@flowgram.ai/node-core-plugin": "workspace:*",
+    "@flowgram.ai/node-variable-plugin": "workspace:*",
+    "@flowgram.ai/playground-vue": "workspace:*",
+    "@flowgram.ai/reactive": "workspace:*",
+    "@flowgram.ai/redux-devtool-plugin": "workspace:*",
+    "@flowgram.ai/renderer": "workspace:*",
+    "@flowgram.ai/shortcuts-plugin": "workspace:*",
+    "@flowgram.ai/utils": "workspace:*",
+    "@flowgram.ai/variable-plugin": "workspace:*",
+    "inversify": "^6.0.1",
+    "reflect-metadata": "~0.2.2"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  },
+  "devDependencies": {
+    "@flowgram.ai/eslint-config": "workspace:*",
+    "@flowgram.ai/ts-config": "workspace:*",
+    "@types/node": "^20",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vitest/coverage-v8": "^3.2.4",
+    "@vue/test-utils": "^2.4.6",
+    "eslint": "^9.0.0",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }
