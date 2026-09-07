@@ -5,7 +5,7 @@
 
 import { defineComponent, h, isVNode, type Component } from 'vue';
 
-import { NodeRenderHoc } from '@flowgram.ai/form-core';
+import { NodeRenderHoc } from '@flowgram-vue/form-core';
 
 import { PublicScopeProvider } from './components/public-scope-provider';
 

@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type IPoint } from '@flowgram.ai/utils';
-import { PaddingSchema } from '@flowgram.ai/utils';
-import { PositionSchema } from '@flowgram.ai/utils';
-import { type EntityDataRegistry, type OriginSchema, type SizeSchema } from '@flowgram.ai/core';
+import { type IPoint } from '@flowgram-vue/utils';
+import { PaddingSchema } from '@flowgram-vue/utils';
+import { PositionSchema } from '@flowgram-vue/utils';
+import { type EntityDataRegistry, type OriginSchema, type SizeSchema } from '@flowgram-vue/core';
 
 import { FlowDocument } from '../flow-document';
 import { type FlowNodeEntity } from '../entities';

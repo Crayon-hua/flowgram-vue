@@ -10,17 +10,17 @@ import {
   VariableChainConfig,
   bindGlobalScope,
   ScopeChainTransformService,
-} from '@flowgram.ai/variable-layout';
+} from '@flowgram-vue/variable-layout';
 import {
   VariableContainerModule,
   ASTNodeRegistry,
   ASTRegisters,
   VariableEngine,
   ScopeChain,
-} from '@flowgram.ai/variable-core';
-import { FlowDocument } from '@flowgram.ai/document';
-import { PluginContext, definePluginCreator } from '@flowgram.ai/core';
-import { EntityManager } from '@flowgram.ai/core';
+} from '@flowgram-vue/variable-core';
+import { FlowDocument } from '@flowgram-vue/document';
+import { PluginContext, definePluginCreator } from '@flowgram-vue/core';
+import { EntityManager } from '@flowgram-vue/core';
 
 /**
  * @deprecated 请使用 @injectToAst(XXXService) declare xxxService: XXXService 实现外部依赖注入

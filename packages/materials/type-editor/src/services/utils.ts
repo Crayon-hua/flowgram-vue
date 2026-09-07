@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 export const traverseIJsonSchema = (
   root: Partial<IJsonSchema> | undefined,

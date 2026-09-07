@@ -6,8 +6,8 @@
 
 import { computed, watch, type CSSProperties } from 'vue';
 
-import type { Rectangle } from '@flowgram.ai/utils';
-import { FlowGroupController, type FlowNodeEntity } from '@flowgram.ai/document';
+import type { Rectangle } from '@flowgram-vue/utils';
+import { FlowGroupController, type FlowNodeEntity } from '@flowgram-vue/document';
 
 import { useHover } from '../composables/use-hover';
 

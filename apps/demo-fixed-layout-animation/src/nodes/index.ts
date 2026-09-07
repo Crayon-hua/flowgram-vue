@@ -8,7 +8,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { FlowNodeMeta, FlowNodeRegistry } from '@flowgram.ai/document';
+import type { FlowNodeMeta, FlowNodeRegistry } from '@flowgram-vue/document';
 
 import { ThinkingNodeRegistry } from './thinking';
 import { CustomNodeRegistry } from './custom';

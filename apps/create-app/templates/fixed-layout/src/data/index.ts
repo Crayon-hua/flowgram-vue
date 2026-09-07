@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowDocumentJSON, FlowLayoutDefault } from '@flowgram.ai/document';
+import { FlowDocumentJSON, FlowLayoutDefault } from '@flowgram-vue/document';
 
 import { tryCatch } from './tryCatch';
 import { slot } from './slot';

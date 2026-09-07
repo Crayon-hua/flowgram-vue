@@ -13,7 +13,7 @@ import {
   WorkflowOutputs,
   IValidation,
   ValidationResult,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { WorkflowRuntimeContainer } from '../domain/container';
 

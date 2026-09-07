@@ -7,10 +7,10 @@ import {
   Scope,
   type ASTNodeJSON,
   type VariableDeclarationJSON,
-} from '@flowgram.ai/variable-plugin';
-import { Disposable } from '@flowgram.ai/utils';
-import { EffectFuncProps } from '@flowgram.ai/node';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+} from '@flowgram-vue/variable-plugin';
+import { Disposable } from '@flowgram-vue/utils';
+import { EffectFuncProps } from '@flowgram-vue/node';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 export interface VariableAbilityCommonContext {
   node: FlowNodeEntity; // 节点

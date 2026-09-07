@@ -5,8 +5,8 @@
 
 import { vi } from 'vitest';
 import { interfaces } from 'inversify';
-import { FlowNodeBaseType, FlowNodeRegistry, FlowNodeTransformData } from '@flowgram.ai/document';
-import { PlaygroundConfigEntity } from '@flowgram.ai/core';
+import { FlowNodeBaseType, FlowNodeRegistry, FlowNodeTransformData } from '@flowgram-vue/document';
+import { PlaygroundConfigEntity } from '@flowgram-vue/core';
 
 import {
   delay,

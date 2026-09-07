@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Rectangle } from '@flowgram.ai/utils';
+import { Rectangle } from '@flowgram-vue/utils';
 
 import { scrollLimit } from '../../src/utils/scroll-limit';
 import { createPlaygroundConfigEntity } from '../../__mocks__/renderer.mock';

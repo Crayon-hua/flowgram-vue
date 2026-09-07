@@ -11,15 +11,15 @@ import {
   FlowNodesTransformLayer,
   type FlowRendererContribution,
   type FlowRendererRegistry,
-} from '@flowgram.ai/renderer';
+} from '@flowgram-vue/renderer';
 import {
   type FlowDocument,
   type FlowDocumentContribution,
   FlowNodeRenderData,
   FlowNodeTransformData,
   FlowNodeTransitionData,
-} from '@flowgram.ai/document';
-import { type PlaygroundContribution, PlaygroundLayer } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { type PlaygroundContribution, PlaygroundLayer } from '@flowgram-vue/core';
 
 import { EndRegistry } from './activities/end';
 import {

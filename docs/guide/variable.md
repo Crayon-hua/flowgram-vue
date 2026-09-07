@@ -10,11 +10,11 @@
 
 ## 打开变量插件
 
-自由/固定布局 editor preset 默认会挂变量相关插件。自定义 playground 时再手动注册 `@flowgram.ai/variable-plugin`。
+自由/固定布局 editor preset 默认会挂变量相关插件。自定义 playground 时再手动注册 `@flowgram-vue/variable-plugin`。
 
 ## 物料侧
 
-常用能力在 `@flowgram.ai/form-materials`：
+常用能力在 `@flowgram-vue/form-materials`：
 
 - `VariableSelector` — 选上游变量路径
 - `provideJsonSchemaOutputs` — 按 schema 向下游提供输出

@@ -16,7 +16,7 @@ import {
   IVariableParseResult,
   LoopNodeSchema,
   WorkflowVariableType,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { WorkflowRuntimeType } from '../../infrastructure';
 

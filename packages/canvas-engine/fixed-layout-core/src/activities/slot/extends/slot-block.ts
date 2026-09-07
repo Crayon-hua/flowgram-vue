@@ -11,8 +11,8 @@ import {
   FlowTransitionLineEnum,
   getDefaultSpacing,
   Vertex,
-} from '@flowgram.ai/document';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
 
 import { getPortChildInput, getSlotChildLineStartPoint } from '../utils/transition';
 import { SlotNodeType } from '../typings';

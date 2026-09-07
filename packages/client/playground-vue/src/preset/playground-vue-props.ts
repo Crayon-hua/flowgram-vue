@@ -9,12 +9,12 @@ import type {
   Plugin,
   PluginBindConfig,
   PluginContext,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 import type { interfaces } from 'inversify';
 import type { VNodeChild } from 'vue';
 
 /**
- * Background options aligned with `@flowgram.ai/background-plugin`.
+ * Background options aligned with `@flowgram-vue/background-plugin`.
  * Inlined until Wave 4 ships the plugin (Wave 0 stub has no named exports).
  */
 export interface BackgroundLayerOptions {
@@ -49,7 +49,7 @@ export interface BackgroundLayerOptions {
 }
 
 /**
- * Shortcuts registry aligned with `@flowgram.ai/shortcuts-plugin`.
+ * Shortcuts registry aligned with `@flowgram-vue/shortcuts-plugin`.
  * Inlined until Wave 4 ships the plugin (Wave 0 stub has no named exports).
  */
 export interface ShortcutsRegistry {

@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Layer } from '@flowgram.ai/core';
-import { domUtils } from '@flowgram.ai/utils';
+import { Layer } from '@flowgram-vue/core';
+import { domUtils } from '@flowgram-vue/utils';
 import { injectable } from 'inversify';
 import { h, type CSSProperties, type VNode } from 'vue';
 

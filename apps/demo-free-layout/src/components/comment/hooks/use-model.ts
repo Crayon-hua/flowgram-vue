@@ -12,7 +12,7 @@ import {
   useEntityFromContext,
   useNodeRender,
   WorkflowNodeEntity,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 import { CommentEditorModel } from '../model';
 import { CommentEditorFormField } from '../constant';

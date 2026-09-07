@@ -5,8 +5,8 @@
 
 import { onBeforeUnmount, type Ref, shallowRef } from 'vue';
 
-import { usePlayground } from '@flowgram.ai/core';
-import { type Disposable } from '@flowgram.ai/utils';
+import { usePlayground } from '@flowgram-vue/core';
+import { type Disposable } from '@flowgram-vue/utils';
 
 /**
  * 获取 readonly 状态。返回 Ref，listenChange 为 true 时订阅 playground 只读变化。

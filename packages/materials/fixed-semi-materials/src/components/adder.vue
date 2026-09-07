@@ -9,8 +9,8 @@ import {
   FlowNodeTransformData,
   FlowOperationBaseService,
   type FlowNodeEntity,
-} from '@flowgram.ai/document';
-import { usePlayground, useService } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { usePlayground, useService } from '@flowgram-vue/core';
 
 import { IconPlus } from '../assets';
 import NodesPicker from './nodes.vue';

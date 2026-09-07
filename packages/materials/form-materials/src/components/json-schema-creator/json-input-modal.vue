@@ -5,8 +5,8 @@
  */
 
 import { ref } from 'vue';
-import type { IJsonSchema } from '@flowgram.ai/json-schema';
-import { I18n } from '@flowgram.ai/i18n';
+import type { IJsonSchema } from '@flowgram-vue/json-schema';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { FgModal } from '@/ui';
 import { JsonCodeEditor } from '@/components/code-editor';

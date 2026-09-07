@@ -3,13 +3,13 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IPoint, Point } from '@flowgram.ai/utils';
-import { DefaultSpacingKey, getDefaultSpacing } from '@flowgram.ai/document';
+import { IPoint, Point } from '@flowgram-vue/utils';
+import { DefaultSpacingKey, getDefaultSpacing } from '@flowgram-vue/document';
 import {
   FlowNodeBaseType,
   type FlowNodeRegistry,
   FlowTransitionLabelEnum,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 /**
  * 带顺序的图标节点，一般为 block 第一个分支节点

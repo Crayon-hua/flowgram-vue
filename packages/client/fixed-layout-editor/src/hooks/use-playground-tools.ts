@@ -5,8 +5,8 @@
 
 import { computed, onBeforeUnmount, reactive, ref, watch } from 'vue';
 
-import { DisposableCollection } from '@flowgram.ai/utils';
-import { HistoryService } from '@flowgram.ai/history';
+import { DisposableCollection } from '@flowgram-vue/utils';
+import { HistoryService } from '@flowgram-vue/history';
 import {
   FlowDocument,
   FlowLayoutDefault,
@@ -16,7 +16,7 @@ import {
   usePlayground,
   usePlaygroundContainer,
   useService,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 export interface PlaygroundToolsPropsType {
   /**

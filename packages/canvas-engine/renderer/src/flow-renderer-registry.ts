@@ -5,8 +5,8 @@
 
 import { inject, injectable, multiInject, optional } from 'inversify';
 import type { Component } from 'vue';
-import { I18n } from '@flowgram.ai/i18n';
-import { type Layer, type LayerRegistry, PipelineRegistry } from '@flowgram.ai/core';
+import { I18n } from '@flowgram-vue/i18n';
+import { type Layer, type LayerRegistry, PipelineRegistry } from '@flowgram-vue/core';
 
 import { FlowRendererContribution } from './flow-renderer-contribution';
 

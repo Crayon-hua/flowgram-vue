@@ -3,14 +3,14 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { EntityManager } from '@flowgram.ai/core'
+import { EntityManager } from '@flowgram-vue/core'
 import {
   FlowDocument,
   FlowDocumentContainerModule,
   FlowDocumentContribution,
   FlowNodeTransformData,
   FlowNodeTransitionData,
-} from '@flowgram.ai/document'
+} from '@flowgram-vue/document'
 import { Container, decorate, injectable, type interfaces } from 'inversify'
 
 export class FlowDocumentMockRegister implements FlowDocumentContribution {

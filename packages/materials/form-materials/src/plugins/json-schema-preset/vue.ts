@@ -9,7 +9,7 @@ import {
   useTypeManager as useOriginTypeManager,
   TypePresetProvider as OriginTypePresetProvider,
   JsonSchemaTypeManager,
-} from '@flowgram.ai/json-schema';
+} from '@flowgram-vue/json-schema';
 
 import { type JsonSchemaTypeRegistry } from './types';
 import { initRegistries, jsonSchemaTypePreset } from './type-definition';

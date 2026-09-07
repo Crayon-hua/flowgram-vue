@@ -4,9 +4,9 @@
  */
 
 import { inject } from 'inversify';
-import { IPoint, Emitter } from '@flowgram.ai/utils';
-import { FlowNodeEntityOrId, FlowOperationBaseServiceImpl } from '@flowgram.ai/document';
-import { TransformData } from '@flowgram.ai/core';
+import { IPoint, Emitter } from '@flowgram-vue/utils';
+import { FlowNodeEntityOrId, FlowOperationBaseServiceImpl } from '@flowgram-vue/document';
+import { TransformData } from '@flowgram-vue/core';
 
 import { WorkflowLinesManager } from '../workflow-lines-manager';
 import { WorkflowDocument } from '../workflow-document';

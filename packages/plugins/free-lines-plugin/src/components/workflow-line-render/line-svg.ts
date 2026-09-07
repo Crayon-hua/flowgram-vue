@@ -5,9 +5,9 @@
 
 import { defineComponent, h, type Component, type PropType } from 'vue';
 import clsx from 'clsx';
-import { type IPoint } from '@flowgram.ai/utils';
-import { FlowRendererKey } from '@flowgram.ai/renderer';
-import { WorkflowLineRenderData } from '@flowgram.ai/free-layout-core';
+import { type IPoint } from '@flowgram-vue/utils';
+import { FlowRendererKey } from '@flowgram-vue/renderer';
+import { WorkflowLineRenderData } from '@flowgram-vue/free-layout-core';
 
 import { type ArrowRendererComponent } from '../../types/arrow-renderer';
 import { LineRenderProps } from '../../type';

@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { domUtils, PositionSchema } from '@flowgram.ai/utils';
-import { FlowDocument, FlowNodeEntity, FlowNodeTransformData } from '@flowgram.ai/document';
+import { domUtils, PositionSchema } from '@flowgram-vue/utils';
+import { FlowDocument, FlowNodeEntity, FlowNodeTransformData } from '@flowgram-vue/document';
 import {
   ContextMenuService,
   EditorState,
@@ -17,7 +17,7 @@ import {
   PlaygroundConfigEntity,
   PlaygroundDrag,
   SelectionService,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { FlowSelectConfigEntity, SelectorBoxConfigEntity } from '../entities';
 

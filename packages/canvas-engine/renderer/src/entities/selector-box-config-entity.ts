@@ -8,8 +8,8 @@ import {
   SizeSchema,
   ConfigEntity,
   PlaygroundDragEvent,
-} from '@flowgram.ai/core';
-import { Rectangle } from '@flowgram.ai/utils';
+} from '@flowgram-vue/core';
+import { Rectangle } from '@flowgram-vue/utils';
 
 export interface SelectorBoxConfigData extends PlaygroundDragEvent {
   disabled?: boolean; // 是否禁用选择框

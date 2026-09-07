@@ -3,7 +3,7 @@
  * Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
  * SPDX-License-Identifier: MIT
  */
-import { EditorRenderer } from '@flowgram.ai/editor';
+import { EditorRenderer } from '@flowgram-vue/editor';
 import { ref } from 'vue';
 
 import { type FreeLayoutPluginContext, type FreeLayoutProps } from '../preset';

@@ -5,8 +5,8 @@
 
 import { onBeforeUnmount } from 'vue';
 
-import type { OnFormValuesChangePayload } from '@flowgram.ai/form-core';
-import { createForm, ValidateTrigger, type IForm } from '@flowgram.ai/form';
+import type { OnFormValuesChangePayload } from '@flowgram-vue/form-core';
+import { createForm, ValidateTrigger, type IForm } from '@flowgram-vue/form';
 
 import { createValidate } from '../utils';
 import { FormSchema, FormSchemaValidate } from '../types';

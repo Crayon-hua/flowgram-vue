@@ -4,12 +4,12 @@
  */
 
 import { injectable, inject, optional } from 'inversify';
-import { PositionSchema } from '@flowgram.ai/utils';
-import { HistoryService } from '@flowgram.ai/history';
-import { WorkflowDocument, WorkflowNodeEntity } from '@flowgram.ai/free-layout-core';
-import { FreeOperationType } from '@flowgram.ai/free-history-plugin';
-import { AutoLayoutService, LayoutOptions } from '@flowgram.ai/free-auto-layout-plugin';
-import { TransformData } from '@flowgram.ai/editor';
+import { PositionSchema } from '@flowgram-vue/utils';
+import { HistoryService } from '@flowgram-vue/history';
+import { WorkflowDocument, WorkflowNodeEntity } from '@flowgram-vue/free-layout-core';
+import { FreeOperationType } from '@flowgram-vue/free-history-plugin';
+import { AutoLayoutService, LayoutOptions } from '@flowgram-vue/free-auto-layout-plugin';
+import { TransformData } from '@flowgram-vue/editor';
 
 export type AutoLayoutResetFn = () => void;
 

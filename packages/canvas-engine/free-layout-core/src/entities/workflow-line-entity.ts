@@ -4,8 +4,8 @@
  */
 
 import { isEqual } from 'lodash-es';
-import { domUtils, type IPoint, Rectangle, Emitter, Disposable } from '@flowgram.ai/utils';
-import { Entity, type EntityOpts } from '@flowgram.ai/core';
+import { domUtils, type IPoint, Rectangle, Emitter, Disposable } from '@flowgram-vue/utils';
+import { Entity, type EntityOpts } from '@flowgram-vue/core';
 
 import { type WorkflowLinesManager } from '../workflow-lines-manager';
 import { type WorkflowDocument } from '../workflow-document';

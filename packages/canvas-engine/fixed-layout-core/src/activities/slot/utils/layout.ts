@@ -4,7 +4,7 @@
  */
 
 import { mean } from 'lodash-es';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
 
 export const getDisplayFirstChildTop = (transform: FlowNodeTransformData): number => {
   if (transform.firstChild) {

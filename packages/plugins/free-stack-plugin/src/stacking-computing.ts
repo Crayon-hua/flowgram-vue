@@ -7,8 +7,8 @@ import {
   WorkflowLineEntity,
   WorkflowNodeEntity,
   WorkflowNodeLinesData,
-} from '@flowgram.ai/free-layout-core';
-import { FlowNodeBaseType } from '@flowgram.ai/document';
+} from '@flowgram-vue/free-layout-core';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
 
 import type { StackingContext } from './type';
 

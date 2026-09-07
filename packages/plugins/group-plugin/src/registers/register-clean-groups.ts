@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowDocument } from '@flowgram.ai/document';
-import { FlowGroupService } from '@flowgram.ai/document';
+import { FlowDocument } from '@flowgram-vue/document';
+import { FlowGroupService } from '@flowgram-vue/document';
 
 import { IGroupPluginRegister } from '../type';
 

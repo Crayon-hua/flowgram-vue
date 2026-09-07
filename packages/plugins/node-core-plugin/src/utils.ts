@@ -16,7 +16,7 @@ import {
   SetterExtension,
   ValidationAbility,
   ValidationExtension,
-} from '@flowgram.ai/form-core';
+} from '@flowgram-vue/form-core';
 
 import { NodeEngineMaterialOptions } from './types';
 

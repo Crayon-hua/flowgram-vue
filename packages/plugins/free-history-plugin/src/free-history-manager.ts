@@ -5,16 +5,16 @@
 
 /* eslint-disable @typescript-eslint/naming-convention */
 import { injectable, inject } from 'inversify';
-import { DisposableCollection } from '@flowgram.ai/utils';
-import { HistoryService } from '@flowgram.ai/history';
+import { DisposableCollection } from '@flowgram-vue/utils';
+import { HistoryService } from '@flowgram-vue/history';
 import {
   WorkflowDocument,
   WorkflowResetLayoutService,
   WorkflowDragService,
   WorkflowOperationBaseService,
-} from '@flowgram.ai/free-layout-core';
-import { OperationType } from '@flowgram.ai/document';
-import { type PluginContext, PositionData } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { OperationType } from '@flowgram-vue/document';
+import { type PluginContext, PositionData } from '@flowgram-vue/core';
 
 import { DragNodeOperationValue, type FreeHistoryPluginOptions, FreeOperationType } from './types';
 import { HistoryEntityManager } from './history-entity-manager';

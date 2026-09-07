@@ -3,13 +3,13 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Rectangle } from '@flowgram.ai/utils';
+import { Rectangle } from '@flowgram-vue/utils';
 import {
   type FlowNodeTransitionData,
   FlowTransitionLabelEnum,
   LABEL_SIDE_TYPE,
-} from '@flowgram.ai/document';
-import { ConfigEntity, type EntityOpts, PlaygroundConfigEntity } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { ConfigEntity, type EntityOpts, PlaygroundConfigEntity } from '@flowgram-vue/core';
 
 import { DEFAULT_LABEL_ACTIVATE_HEIGHT } from '../components/utils';
 

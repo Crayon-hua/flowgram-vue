@@ -16,7 +16,7 @@ import {
   inject,
   injectable,
   Playground,
-} from '@flowgram.ai/fixed-layout-editor';
+} from '@flowgram-vue/fixed-layout-editor';
 
 import { WorkflowLoadSchemaUtils } from './utils';
 import { SchemaPatch, SchemaPatchData } from './type';

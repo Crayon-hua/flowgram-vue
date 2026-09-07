@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { ASTMatch, type GlobalEventActionType, VariableEngine } from '@flowgram.ai/variable-core';
-import { definePluginCreator } from '@flowgram.ai/core';
+import { ASTMatch, type GlobalEventActionType, VariableEngine } from '@flowgram-vue/variable-core';
+import { definePluginCreator } from '@flowgram-vue/core';
 
 export const createDisableDeclarationPlugin = definePluginCreator<void>({
   onInit(ctx) {

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowJSON, WorkflowOperationBaseService } from '@flowgram.ai/free-layout-core';
+import { WorkflowJSON, WorkflowOperationBaseService } from '@flowgram-vue/free-layout-core';
 
 export interface WorkflowOperationService extends WorkflowOperationBaseService {
   /**

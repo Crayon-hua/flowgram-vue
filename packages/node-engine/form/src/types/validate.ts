@@ -4,7 +4,7 @@
  */
 
 import type { VNode } from 'vue';
-import { MaybePromise } from '@flowgram.ai/utils';
+import { MaybePromise } from '@flowgram-vue/utils';
 
 import { FieldName } from './field';
 import { Context } from './common';

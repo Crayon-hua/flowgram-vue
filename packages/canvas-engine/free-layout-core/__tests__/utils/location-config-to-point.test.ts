@@ -4,7 +4,7 @@
  */
 
 import { expect } from 'vitest';
-import { Rectangle } from '@flowgram.ai/utils';
+import { Rectangle } from '@flowgram-vue/utils';
 
 import { locationConfigToPoint } from '../../src/utils/location-config-to-point';
 

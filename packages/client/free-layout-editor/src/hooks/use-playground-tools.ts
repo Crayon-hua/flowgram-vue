@@ -6,7 +6,7 @@
 /* eslint-disable no-cond-assign */
 import { onBeforeUnmount, reactive, ref, watch } from 'vue';
 
-import { type Disposable } from '@flowgram.ai/utils';
+import { type Disposable } from '@flowgram-vue/utils';
 import {
   EditorCursorState,
   InteractiveType,
@@ -15,8 +15,8 @@ import {
   fitView,
   usePlayground,
   useService,
-} from '@flowgram.ai/free-layout-core';
-import { EditorState } from '@flowgram.ai/editor';
+} from '@flowgram-vue/free-layout-core';
+import { EditorState } from '@flowgram-vue/editor';
 
 import { useAutoLayout } from './use-auto-layout';
 import { FreeLayoutPluginTools } from '../preset';

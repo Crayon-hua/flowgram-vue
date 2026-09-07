@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Scope } from '@flowgram.ai/variable-core';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { Scope } from '@flowgram-vue/variable-core';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 /**
  * Enum for flow node scope types.

@@ -9,7 +9,7 @@ import {
   PlaygroundVueContainerKey,
   PlaygroundVueRefKey,
   type PlaygroundContainerFactory,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 export const LayerVueProvide = defineComponent({
   name: 'LayerVueProvide',

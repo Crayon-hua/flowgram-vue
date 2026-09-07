@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { IPoint } from '@flowgram.ai/utils';
-import { type WorkflowNodeEntity, type WorkflowDocument } from '@flowgram.ai/free-layout-core';
+import type { IPoint } from '@flowgram-vue/utils';
+import { type WorkflowNodeEntity, type WorkflowDocument } from '@flowgram-vue/free-layout-core';
 
 import { BatchFunctionIDPrefix } from './relation';
 import { createBatchFunctionLines } from './create-batch-function-lines';

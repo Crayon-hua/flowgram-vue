@@ -14,7 +14,7 @@ import {
   ITask,
   FlowGramNode,
   IValidation,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { compareNodeGroups } from '../../infrastructure/utils';
 import { WorkflowRuntimeTask } from '../task';

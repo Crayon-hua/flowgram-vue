@@ -3,7 +3,7 @@
  * Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
  * SPDX-License-Identifier: MIT
  */
-import { FlowNodeTransformData, type FlowNodeEntity } from '@flowgram.ai/document';
+import { FlowNodeTransformData, type FlowNodeEntity } from '@flowgram-vue/document';
 
 import { Ellipse } from '../assets';
 

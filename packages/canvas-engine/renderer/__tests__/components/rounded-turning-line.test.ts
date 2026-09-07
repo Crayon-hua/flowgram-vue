@@ -8,7 +8,7 @@ import { mount } from '@vue/test-utils';
 import {
   FlowTransitionLine,
   FlowTransitionLineEnum,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import RoundedTurningLine from '../../src/components/RoundedTurningLine';
 

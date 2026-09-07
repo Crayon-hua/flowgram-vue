@@ -5,17 +5,17 @@
 
 import { debounce } from 'lodash-es';
 import { inject, injectable } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
-import { Disposable } from '@flowgram.ai/utils';
+import { domUtils } from '@flowgram-vue/utils';
+import { Disposable } from '@flowgram-vue/utils';
 import {
   WorkflowHoverService,
   WorkflowNodeEntity,
   WorkflowSelectService,
-} from '@flowgram.ai/free-layout-core';
-import { WorkflowLineEntity } from '@flowgram.ai/free-layout-core';
-import { WorkflowDocument } from '@flowgram.ai/free-layout-core';
-import { FlowNodeRenderData } from '@flowgram.ai/document';
-import { EntityManager, PipelineRegistry, PipelineRenderer } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { WorkflowLineEntity } from '@flowgram-vue/free-layout-core';
+import { WorkflowDocument } from '@flowgram-vue/free-layout-core';
+import { FlowNodeRenderData } from '@flowgram-vue/document';
+import { EntityManager, PipelineRegistry, PipelineRenderer } from '@flowgram-vue/core';
 
 import type { StackContextManagerOptions, StackingContext } from './type';
 import { StackingComputing } from './stacking-computing';

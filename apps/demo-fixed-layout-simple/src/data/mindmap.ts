@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowDocumentJSON } from '@flowgram.ai/document';
+import { FlowDocumentJSON } from '@flowgram-vue/document';
 
 export const mindmap: FlowDocumentJSON = {
   nodes: [

@@ -4,7 +4,7 @@
  */
 
 import { defineComponent, h, type PropType } from 'vue';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { TypeEditorColumnConfig, TypeEditorColumnType, type RenderProps } from '../../../types';
 import { useTypeDefinitionManager } from '../../../contexts';

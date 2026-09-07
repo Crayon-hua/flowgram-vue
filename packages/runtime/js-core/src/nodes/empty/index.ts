@@ -8,7 +8,7 @@ import {
   ExecutionResult,
   FlowGramNode,
   INodeExecutor,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 export class BlockStartExecutor implements INodeExecutor {
   public readonly type = FlowGramNode.BlockStart;

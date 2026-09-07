@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IStatus, StatusData, WorkflowStatus } from '@flowgram.ai/runtime-interface';
+import { IStatus, StatusData, WorkflowStatus } from '@flowgram-vue/runtime-interface';
 
 import { uuid } from '../../../infrastructure/utils';
 

@@ -5,9 +5,9 @@
 
 import type { Component } from 'vue';
 
-import { type IPoint } from '@flowgram.ai/utils';
-import { LinePointLocation } from '@flowgram.ai/free-layout-core';
-import { type WorkflowLineEntity } from '@flowgram.ai/free-layout-core';
+import { type IPoint } from '@flowgram-vue/utils';
+import { LinePointLocation } from '@flowgram-vue/free-layout-core';
+import { type WorkflowLineEntity } from '@flowgram-vue/free-layout-core';
 
 /**
  * 箭头渲染器属性接口

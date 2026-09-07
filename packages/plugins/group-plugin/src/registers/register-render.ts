@@ -5,8 +5,8 @@
 
 import { defineComponent, h } from 'vue';
 
-import { FlowRendererRegistry } from '@flowgram.ai/renderer';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { FlowRendererRegistry } from '@flowgram-vue/renderer';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { IGroupPluginRegister } from '../type';
 import { GroupRenderer } from '../constant';

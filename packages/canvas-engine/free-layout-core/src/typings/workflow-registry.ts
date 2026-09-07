@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { FormMeta } from '@flowgram.ai/node';
-import type { FormMetaOrFormMetaGenerator } from '@flowgram.ai/form-core';
-import type { FlowNodeRegistry } from '@flowgram.ai/document';
+import type { FormMeta } from '@flowgram-vue/node';
+import type { FormMetaOrFormMetaGenerator } from '@flowgram-vue/form-core';
+import type { FlowNodeRegistry } from '@flowgram-vue/document';
 
 import type { WorkflowNodeEntity, WorkflowPortEntity } from '../entities';
 import type { WorkflowNodeMeta } from './workflow-node';

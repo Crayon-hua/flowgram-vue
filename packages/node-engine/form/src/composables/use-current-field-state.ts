@@ -5,7 +5,7 @@
 
 import { inject } from 'vue';
 
-import { useReadonlyReactiveState } from '@flowgram.ai/reactive';
+import { useReadonlyReactiveState } from '@flowgram-vue/reactive';
 
 import { FieldModelState, FieldState } from '../types';
 import { toFieldState } from '../core';

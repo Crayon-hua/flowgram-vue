@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { FlowNodeRegistry } from '@flowgram.ai/document';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
-import type { PositionSchema } from '@flowgram.ai/core';
-import { type WorkflowNodeEntity, nanoid } from '@flowgram.ai/free-layout-core';
+import type { FlowNodeRegistry } from '@flowgram-vue/document';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
+import type { PositionSchema } from '@flowgram-vue/core';
+import { type WorkflowNodeEntity, nanoid } from '@flowgram-vue/free-layout-core';
 
 import { formMeta } from './form-meta';
 

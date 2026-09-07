@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type FlowNodeType } from '@flowgram.ai/free-layout-editor';
+import { type FlowNodeType } from '@flowgram-vue/free-layout-editor';
 
 import { WorkflowNodeType } from '../nodes';
 

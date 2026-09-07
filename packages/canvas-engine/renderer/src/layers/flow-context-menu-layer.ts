@@ -5,7 +5,7 @@
 
 import { h, type Component, type VNode } from 'vue';
 import { inject, injectable } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
+import { domUtils } from '@flowgram-vue/utils';
 import {
   CommandRegistry,
   ContextMenuService,
@@ -17,7 +17,7 @@ import {
   PlaygroundConfigEntity,
   PlaygroundContainerFactory,
   SelectionService,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { wrapLayerRender } from '../layer-vue-provide';
 import {

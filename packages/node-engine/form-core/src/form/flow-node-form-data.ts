@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Disposable, Emitter } from '@flowgram.ai/utils';
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { EntityData } from '@flowgram.ai/core';
+import { Disposable, Emitter } from '@flowgram-vue/utils';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { EntityData } from '@flowgram-vue/core';
 
 import { FlowNodeErrorData } from '../error';
 import { FormMetaOrFormMetaGenerator } from './types';

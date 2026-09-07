@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { BaseVariableField, VariableEngine } from '@flowgram.ai/variable-core';
-import { type ASTNode, ASTNodeJSON } from '@flowgram.ai/variable-core';
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { EntityData } from '@flowgram.ai/core';
+import { BaseVariableField, VariableEngine } from '@flowgram-vue/variable-core';
+import { type ASTNode, ASTNodeJSON } from '@flowgram-vue/variable-core';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { EntityData } from '@flowgram-vue/core';
 
 import { FlowNodeScope, FlowNodeScopeMeta, FlowNodeScopeTypeEnum } from './types';
 

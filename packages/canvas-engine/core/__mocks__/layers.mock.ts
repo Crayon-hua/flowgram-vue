@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { domUtils } from '@flowgram.ai/utils';
+import { domUtils } from '@flowgram-vue/utils';
 import { h } from 'vue';
 
 import { Layer } from '../src/core';

@@ -4,7 +4,7 @@
  */
 
 import { get, groupBy, isEmpty, isNil, mapKeys, uniq } from 'lodash-es';
-import { Disposable, DisposableCollection, Emitter } from '@flowgram.ai/utils';
+import { Disposable, DisposableCollection, Emitter } from '@flowgram-vue/utils';
 import {
   FlowNodeFormData,
   FormFeedback,
@@ -15,7 +15,7 @@ import {
   IFormItem,
   NodeFormContext,
   OnFormValuesChangePayload,
-} from '@flowgram.ai/form-core';
+} from '@flowgram-vue/form-core';
 import {
   createForm,
   FieldArrayModel,
@@ -28,9 +28,9 @@ import {
   IField,
   IFieldArray,
   toForm,
-} from '@flowgram.ai/form';
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { PlaygroundContext, PluginContext } from '@flowgram.ai/core';
+} from '@flowgram-vue/form';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { PlaygroundContext, PluginContext } from '@flowgram-vue/core';
 
 import {
   convertGlobPath,

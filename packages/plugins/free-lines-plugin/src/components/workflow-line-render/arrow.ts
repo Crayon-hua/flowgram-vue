@@ -5,8 +5,8 @@
 
 import { defineComponent, h, type PropType } from 'vue';
 
-import { IPoint } from '@flowgram.ai/utils';
-import { LinePointLocation } from '@flowgram.ai/free-layout-core';
+import { IPoint } from '@flowgram-vue/utils';
+import { LinePointLocation } from '@flowgram-vue/free-layout-core';
 
 import { type ArrowRendererProps } from '../../types/arrow-renderer';
 import { LINE_OFFSET } from '../../constants/lines';

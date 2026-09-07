@@ -9,8 +9,8 @@ import {
   useCurrentEntity,
   WorkflowNodeMeta,
   WorkflowNodePortsData,
-} from '@flowgram.ai/free-layout-core';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
+} from '@flowgram-vue/free-layout-core';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
 
 export interface NodeSize {
   width: number;

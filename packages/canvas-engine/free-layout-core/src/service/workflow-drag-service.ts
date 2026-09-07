@@ -16,9 +16,9 @@ import {
   delay,
   Disposable,
   Point,
-} from '@flowgram.ai/utils';
-import { FlowNodeTransformData, FlowNodeType, type FlowNodeEntity } from '@flowgram.ai/document';
-import { FlowNodeBaseType } from '@flowgram.ai/document';
+} from '@flowgram-vue/utils';
+import { FlowNodeTransformData, FlowNodeType, type FlowNodeEntity } from '@flowgram-vue/document';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
 import {
   CommandService,
   MouseTouchEvent,
@@ -26,7 +26,7 @@ import {
   PlaygroundDrag,
   type PlaygroundDragEvent,
   TransformData,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { WorkflowLinesManager } from '../workflow-lines-manager';
 import { WorkflowDocumentOptions } from '../workflow-document-option';

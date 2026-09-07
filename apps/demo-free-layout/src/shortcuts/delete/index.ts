@@ -13,7 +13,7 @@ import {
   WorkflowSelectService,
   HistoryService,
   PlaygroundConfigEntity,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 import { FlowCommandId } from '../constants';
 import { WorkflowNodeType } from '../../nodes';

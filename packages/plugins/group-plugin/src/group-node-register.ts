@@ -5,7 +5,7 @@
 
 import { h } from 'vue';
 
-import { IPoint, PaddingSchema, Point } from '@flowgram.ai/utils';
+import { IPoint, PaddingSchema, Point } from '@flowgram-vue/utils';
 import {
   FlowGroupController,
   FlowNodeBaseType,
@@ -14,7 +14,7 @@ import {
   FlowTransitionLabelEnum,
   type FlowTransitionLine,
   FlowTransitionLineEnum,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { GroupRenderer, PositionConfig } from './constant';
 

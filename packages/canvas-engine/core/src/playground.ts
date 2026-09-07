@@ -6,8 +6,8 @@
 import { nanoid } from 'nanoid';
 import type { Component } from 'vue';
 import { inject, injectable, optional, named } from 'inversify';
-import { Disposable, DisposableCollection, domUtils, type Event } from '@flowgram.ai/utils';
-import { CommandService } from '@flowgram.ai/command';
+import { Disposable, DisposableCollection, domUtils, type Event } from '@flowgram-vue/utils';
+import { CommandService } from '@flowgram-vue/command';
 
 import { SelectionService } from './services';
 import { PlaygroundContribution, PlaygroundRegistry } from './playground-contribution';

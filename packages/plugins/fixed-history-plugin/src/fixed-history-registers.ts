@@ -4,7 +4,7 @@
  */
 
 import { injectable } from 'inversify';
-import { OperationContribution, OperationRegistry } from '@flowgram.ai/history';
+import { OperationContribution, OperationRegistry } from '@flowgram-vue/history';
 
 import { operationMetas } from './operation-metas';
 

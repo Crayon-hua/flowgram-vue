@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { definePluginCreator } from '@flowgram.ai/core';
+import { definePluginCreator } from '@flowgram-vue/core';
 
 import { HistoryStoragePluginOptions } from './types';
 import { HistoryStorageManager } from './history-storage-manager';

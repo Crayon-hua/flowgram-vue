@@ -4,9 +4,9 @@
  */
 
 import { injectable } from 'inversify';
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { FlowNodeJSON } from '@flowgram.ai/document';
-import { PluginContext } from '@flowgram.ai/core';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { FlowNodeJSON } from '@flowgram-vue/document';
+import { PluginContext } from '@flowgram-vue/core';
 
 import {
   FixedHistoryPluginOptions,

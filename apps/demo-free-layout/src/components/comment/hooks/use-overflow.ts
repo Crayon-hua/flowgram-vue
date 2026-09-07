@@ -6,7 +6,7 @@
 import { useCallback, useEffect, useMemo, useState } from '@/vue-hooks';
 
 
-import { usePlayground } from '@flowgram.ai/free-layout-editor';
+import { usePlayground } from '@flowgram-vue/free-layout-editor';
 
 import { CommentEditorModel } from '../model';
 import { CommentEditorEvent } from '../constant';

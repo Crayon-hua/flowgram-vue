@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { WorkflowNodeEntity } from '@flowgram.ai/free-layout-core';
-import type { Rectangle } from '@flowgram.ai/utils';
+import type { WorkflowNodeEntity } from '@flowgram-vue/free-layout-core';
+import type { Rectangle } from '@flowgram-vue/utils';
 
 export interface SnapNodeRect {
   id: string;

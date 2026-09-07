@@ -1,9 +1,8 @@
 {
-  "name": "@flowgram.ai/cli",
-  "version": "0.1.8",
-  "private": true,
+  "name": "@flowgram-vue/cli",
+  "version": "0.2.0",
   "description": "FlowGram.vue CLI: scaffold Vue demos or sync form-materials as Vue SFC",
-  "repository": "https://github.com/bytedance/flowgram.ai",
+  "repository": "https://github.com/Crayon-hua/flowgram-vue",
   "homepage": "https://flowgram.ai/",
   "bin": {
     "flowgram-cli": "./bin/index.js"
@@ -22,7 +21,8 @@
     "lint:fix": "eslint ./src --fix",
     "ts-check": "tsc --noEmit",
     "type-check": "tsc --noEmit",
-    "test": "node -e \"process.exit(0)\""
+    "test": "node -e \"process.exit(0)\"",
+    "prepack": "pnpm run build"
   },
   "dependencies": {
     "chalk": "^5.3.0",
@@ -33,8 +33,8 @@
     "tar": "7.4.3"
   },
   "devDependencies": {
-    "@flowgram.ai/eslint-config": "workspace:*",
-    "@flowgram.ai/ts-config": "workspace:*",
+    "@flowgram-vue/eslint-config": "workspace:*",
+    "@flowgram-vue/ts-config": "workspace:*",
     "@types/fs-extra": "11.0.4",
     "@types/inquirer": "^9.0.9",
     "@types/node": "^18",

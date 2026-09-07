@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { HistoryService } from '@flowgram.ai/history';
-import { WorkflowJSON } from '@flowgram.ai/free-layout-core';
+import { HistoryService } from '@flowgram-vue/history';
+import { WorkflowJSON } from '@flowgram-vue/free-layout-core';
 
 import { WorkflowOperationServiceImpl } from './flow-operation-service';
 import { WorkflowOperationService } from '../types';

@@ -9,7 +9,7 @@ import {
   FlowNodeBaseType,
   FlowNodeJSON,
   FlowNodeEntity,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 /**
  * - simpleSplit:  (最原始的 id)

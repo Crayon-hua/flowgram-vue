@@ -4,9 +4,9 @@
  */
 
 import { inject, optional } from 'inversify';
-import { Scope, ScopeChain } from '@flowgram.ai/variable-core';
-import { FlowDocument, type FlowVirtualTree } from '@flowgram.ai/document';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { Scope, ScopeChain } from '@flowgram-vue/variable-core';
+import { FlowDocument, type FlowVirtualTree } from '@flowgram-vue/document';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { VariableChainConfig } from '../variable-chain-config';
 import { FlowNodeScope, FlowNodeScopeTypeEnum, ScopeChainNode } from '../types';

@@ -4,8 +4,8 @@
  */
 
 import { nanoid } from 'nanoid';
-import { Disposable } from '@flowgram.ai/utils';
-import { type NodeFormContext } from '@flowgram.ai/form-core';
+import { Disposable } from '@flowgram-vue/utils';
+import { type NodeFormContext } from '@flowgram-vue/form-core';
 
 import { mergeEffectMap } from './utils';
 import { type FormMeta, type FormPluginCtx, type FormPluginSetupMetaCtx } from './types';

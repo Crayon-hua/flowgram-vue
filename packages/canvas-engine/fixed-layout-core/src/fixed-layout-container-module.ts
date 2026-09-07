@@ -4,10 +4,10 @@
  */
 
 import { ContainerModule } from 'inversify';
-import { FlowRendererContribution } from '@flowgram.ai/renderer';
-import { FlowDocumentContribution } from '@flowgram.ai/document';
-import { PlaygroundContribution } from '@flowgram.ai/core';
-import { bindContributions } from '@flowgram.ai/utils';
+import { FlowRendererContribution } from '@flowgram-vue/renderer';
+import { FlowDocumentContribution } from '@flowgram-vue/document';
+import { PlaygroundContribution } from '@flowgram-vue/core';
+import { bindContributions } from '@flowgram-vue/utils';
 
 import { FlowRegisters } from './flow-registers';
 

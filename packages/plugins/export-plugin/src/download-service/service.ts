@@ -4,8 +4,8 @@
  */
 import { nanoid } from 'nanoid';
 import { inject, injectable } from 'inversify';
-import { DisposableCollection, Emitter } from '@flowgram.ai/utils';
-import { FlowDocument } from '@flowgram.ai/document';
+import { DisposableCollection, Emitter } from '@flowgram-vue/utils';
+import { FlowDocument } from '@flowgram-vue/document';
 
 import type { DownloadServiceOptions, WorkflowDownloadParams } from './type';
 import { WorkflowExportImageService } from '../export-image-service';

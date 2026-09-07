@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FieldArray } from '@flowgram.ai/form';
+import { FieldArray } from '@flowgram-vue/form';
 
 import { AssignRow, type AssignValueType } from '@/components/assign-row';
 import { FgButton, IconPlus } from '@/ui';

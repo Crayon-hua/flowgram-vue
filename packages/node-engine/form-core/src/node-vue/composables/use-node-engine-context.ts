@@ -5,7 +5,7 @@
 
 import { onBeforeUnmount } from 'vue';
 
-import { useService, useRefresh } from '@flowgram.ai/core';
+import { useService, useRefresh } from '@flowgram-vue/core';
 
 import { NodeEngineContext } from '../../node';
 

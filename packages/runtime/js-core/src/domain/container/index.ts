@@ -9,7 +9,7 @@ import {
   IEngine,
   IExecutor,
   IValidation,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { WorkflowRuntimeNodeExecutors } from '../../nodes';
 import { WorkflowRuntimeValidation } from '../validation';

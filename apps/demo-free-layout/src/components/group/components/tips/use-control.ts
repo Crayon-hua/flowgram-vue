@@ -6,11 +6,11 @@
 import { useCallback, useEffect, useMemo, useState } from '@/vue-hooks';
 
 
-import { useCurrentEntity, useService } from '@flowgram.ai/free-layout-editor';
+import { useCurrentEntity, useService } from '@flowgram-vue/free-layout-editor';
 import {
   NodeIntoContainerService,
   NodeIntoContainerType,
-} from '@flowgram.ai/free-container-plugin';
+} from '@flowgram-vue/free-container-plugin';
 
 import { TipsGlobalStore } from './global-store';
 

@@ -6,8 +6,8 @@
 import { defineComponent, h, provide } from 'vue';
 import { mount } from '@vue/test-utils';
 import { interfaces } from 'inversify';
-import { FlowDocumentContainerModule, FlowNodeBaseType } from '@flowgram.ai/document';
-import { PlaygroundMockTools, PlaygroundVueProvider, PlaygroundEntityContextKey } from '@flowgram.ai/core';
+import { FlowDocumentContainerModule, FlowNodeBaseType } from '@flowgram-vue/document';
+import { PlaygroundMockTools, PlaygroundVueProvider, PlaygroundEntityContextKey } from '@flowgram-vue/core';
 
 import { WorkflowSimpleLineContribution } from '../simple-line';
 import {

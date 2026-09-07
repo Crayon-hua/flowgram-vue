@@ -3,11 +3,11 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { OperationMeta } from '@flowgram.ai/history';
-import { WorkflowDocument } from '@flowgram.ai/free-layout-core';
-import { MoveChildNodesOperationValue, OperationType } from '@flowgram.ai/document';
-import { FlowNodeBaseType } from '@flowgram.ai/document';
-import { PluginContext, TransformData } from '@flowgram.ai/core';
+import { OperationMeta } from '@flowgram-vue/history';
+import { WorkflowDocument } from '@flowgram-vue/free-layout-core';
+import { MoveChildNodesOperationValue, OperationType } from '@flowgram-vue/document';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
+import { PluginContext, TransformData } from '@flowgram-vue/core';
 
 import { baseOperationMeta } from './base';
 

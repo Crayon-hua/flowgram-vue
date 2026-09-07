@@ -3,15 +3,15 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeScope, VariablePluginOptions } from '@flowgram.ai/variable-plugin';
-import { ReduxDevToolPluginOptions } from '@flowgram.ai/redux-devtool-plugin';
-import { type PlaygroundVueProps } from '@flowgram.ai/playground-vue';
-import { NodeCorePluginOptions } from '@flowgram.ai/node-core-plugin';
-import { type NodeFormProps } from '@flowgram.ai/node';
-import { MaterialsPluginOptions } from '@flowgram.ai/materials-plugin';
-import { I18nPluginOptions } from '@flowgram.ai/i18n-plugin';
-import { HistoryPluginOptions } from '@flowgram.ai/history';
-import { FormMetaOrFormMetaGenerator } from '@flowgram.ai/form-core';
+import { FlowNodeScope, VariablePluginOptions } from '@flowgram-vue/variable-plugin';
+import { ReduxDevToolPluginOptions } from '@flowgram-vue/redux-devtool-plugin';
+import { type PlaygroundVueProps } from '@flowgram-vue/playground-vue';
+import { NodeCorePluginOptions } from '@flowgram-vue/node-core-plugin';
+import { type NodeFormProps } from '@flowgram-vue/node';
+import { MaterialsPluginOptions } from '@flowgram-vue/materials-plugin';
+import { I18nPluginOptions } from '@flowgram-vue/i18n-plugin';
+import { HistoryPluginOptions } from '@flowgram-vue/history';
+import { FormMetaOrFormMetaGenerator } from '@flowgram-vue/form-core';
 import {
   FlowDocument,
   FlowDocumentJSON,
@@ -19,10 +19,10 @@ import {
   type FlowNodeJSON,
   FlowNodeRegistry,
   FlowNodeType,
-} from '@flowgram.ai/document';
-import { PluginContext, SelectionService } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { PluginContext, SelectionService } from '@flowgram-vue/core';
 
-declare module '@flowgram.ai/document' {
+declare module '@flowgram-vue/document' {
   interface FlowNodeEntity {
     form: NodeFormProps<any> | undefined;
     scope: FlowNodeScope | undefined;

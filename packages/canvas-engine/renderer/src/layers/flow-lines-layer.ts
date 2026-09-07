@@ -6,7 +6,7 @@
 import { h, type VNode } from 'vue';
 import { groupBy, throttle } from 'lodash-es';
 import { inject, injectable } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
+import { domUtils } from '@flowgram-vue/utils';
 import {
   FlowDocument,
   FlowDocumentTransformerEntity,
@@ -14,8 +14,8 @@ import {
   FlowNodeTransitionData,
   FlowRendererStateEntity,
   FlowDragService,
-} from '@flowgram.ai/document';
-import { Layer, observeEntity, observeEntityDatas, PlaygroundContainerFactory } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { Layer, observeEntity, observeEntityDatas, PlaygroundContainerFactory } from '@flowgram-vue/core';
 
 import { wrapLayerRender } from '../layer-vue-provide';
 import { FlowRendererRegistry } from '../flow-renderer-registry';

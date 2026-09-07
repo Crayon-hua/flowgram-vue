@@ -6,9 +6,9 @@
 import { Fragment, h, Teleport, type Component, type VNode } from 'vue';
 
 import { inject, injectable } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
-import { FlowRendererRegistry } from '@flowgram.ai/renderer';
-import { StackingContextManager } from '@flowgram.ai/free-stack-plugin';
+import { domUtils } from '@flowgram-vue/utils';
+import { FlowRendererRegistry } from '@flowgram-vue/renderer';
+import { StackingContextManager } from '@flowgram-vue/free-stack-plugin';
 import {
   nanoid,
   WorkflowDocument,
@@ -18,14 +18,14 @@ import {
   WorkflowNodeEntity,
   WorkflowPortEntity,
   WorkflowSelectService,
-} from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/free-layout-core';
 import {
   Layer,
   observeEntities,
   observeEntityDatas,
   PlaygroundContainerFactory,
   TransformData,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { wrapLayerRender } from '../wrap-layer-render';
 import { LineRenderProps, LinesLayerOptions } from '../type';

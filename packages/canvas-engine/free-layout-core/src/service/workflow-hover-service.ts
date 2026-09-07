@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { Emitter, type PositionSchema } from '@flowgram.ai/utils';
-import { EntityManager } from '@flowgram.ai/core';
+import { Emitter, type PositionSchema } from '@flowgram-vue/utils';
+import { EntityManager } from '@flowgram-vue/core';
 
 import {
   type WorkflowLineEntity,

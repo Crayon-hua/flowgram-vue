@@ -11,7 +11,7 @@ import {
   ASTNode,
   ASTNodeJSON,
   BaseType,
-} from '@flowgram.ai/variable-core';
+} from '@flowgram-vue/variable-core';
 
 import { IJsonSchema } from './types';
 

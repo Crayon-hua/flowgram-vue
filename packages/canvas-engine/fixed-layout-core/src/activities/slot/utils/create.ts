@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeBaseType } from '@flowgram.ai/document';
-import { type FlowNodeEntity } from '@flowgram.ai/document';
-import { FlowNodeJSON } from '@flowgram.ai/document';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
+import { type FlowNodeEntity } from '@flowgram-vue/document';
+import { FlowNodeJSON } from '@flowgram-vue/document';
 
 import { SlotNodeType } from '../typings';
 

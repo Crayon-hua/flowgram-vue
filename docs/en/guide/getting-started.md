@@ -2,12 +2,12 @@
 
 FlowGram.vue is the Vue 3 port of FlowGram: a visual flow canvas, node configuration forms, variable scope chains, and ready-to-use materials.
 
-Package names stay `@flowgram.ai/*`. The canvas kernel is **Playground + Layer + inversify**, not Vue Flow.
+npm packages are `@flowgram-vue/*` (not the official React `@flowgram.ai/*`). The canvas kernel is **Playground + Layer + inversify**, not Vue Flow.
 
 ## Install
 
 ```bash
-pnpm add @flowgram.ai/free-layout-editor vue
+pnpm add @flowgram-vue/free-layout-editor vue
 ```
 
 `vue` is the required host peer.
@@ -18,10 +18,10 @@ Mount `FreeLayoutEditor` with JSON and node registries:
 
 ```vue
 <script setup lang="ts">
-import { FreeLayoutEditor } from '@flowgram.ai/free-layout-editor'
-import type { WorkflowJSON } from '@flowgram.ai/free-layout-core'
-import type { WorkflowNodeRegistry } from '@flowgram.ai/free-layout-core'
-import '@flowgram.ai/free-layout-editor/index.css'
+import { FreeLayoutEditor } from '@flowgram-vue/free-layout-editor'
+import type { WorkflowJSON } from '@flowgram-vue/free-layout-core'
+import type { WorkflowNodeRegistry } from '@flowgram-vue/free-layout-core'
+import '@flowgram-vue/free-layout-editor/index.css'
 
 const json: WorkflowJSON = {
   nodes: [
@@ -68,7 +68,7 @@ You can also split `FreeLayoutEditorProvider` and `EditorRenderer` to slot in a 
 ## Scaffold
 
 ```bash
-pnpm dlx @flowgram.ai/create-app@latest
+pnpm dlx @flowgram-vue/create-app@latest
 ```
 
 Templates (Next.js and legacy demos dropped):

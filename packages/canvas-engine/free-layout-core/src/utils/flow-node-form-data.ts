@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeFormData } from '@flowgram.ai/form-core';
-import { FlowNodeEntity, FlowNodeJSON } from '@flowgram.ai/document';
+import { FlowNodeFormData } from '@flowgram-vue/form-core';
+import { FlowNodeEntity, FlowNodeJSON } from '@flowgram-vue/document';
 
 import { type WorkflowDocument } from '../workflow-document';
 import { WorkflowContentChangeType, type WorkflowNodeRegistry } from '../typings';

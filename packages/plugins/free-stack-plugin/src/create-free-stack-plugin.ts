@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { definePluginCreator } from '@flowgram.ai/core';
+import { definePluginCreator } from '@flowgram-vue/core';
 
 import { FreeStackPluginOptions } from './type';
 import { StackingContextManager } from './manager';

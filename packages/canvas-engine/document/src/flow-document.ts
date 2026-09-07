@@ -5,8 +5,8 @@
 
 import { omit } from 'lodash-es';
 import { inject, injectable, multiInject, optional, postConstruct } from 'inversify';
-import { type Disposable, Emitter } from '@flowgram.ai/utils';
-import { type EntityData, type EntityDataRegistry, EntityManager } from '@flowgram.ai/core';
+import { type Disposable, Emitter } from '@flowgram-vue/utils';
+import { type EntityData, type EntityDataRegistry, EntityManager } from '@flowgram-vue/core';
 
 import {
   AddNodeData,

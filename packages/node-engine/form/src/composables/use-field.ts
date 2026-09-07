@@ -5,7 +5,7 @@
 
 import { inject, onBeforeUnmount } from 'vue';
 
-import { Disposable, useRefresh } from '@flowgram.ai/utils';
+import { Disposable, useRefresh } from '@flowgram-vue/utils';
 
 import { Field, FieldArray, FieldName, FieldValue } from '../types';
 import { toField } from '../core/to-field';

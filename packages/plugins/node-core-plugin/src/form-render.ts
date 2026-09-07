@@ -5,7 +5,7 @@
 
 import { h } from 'vue';
 
-import type { NodeContext } from '@flowgram.ai/form-core';
+import type { NodeContext } from '@flowgram-vue/form-core';
 
 import FormRenderVue from './FormRender.vue';
 

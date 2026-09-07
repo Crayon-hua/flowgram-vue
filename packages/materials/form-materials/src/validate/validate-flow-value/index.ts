@@ -4,9 +4,9 @@
  */
 
 import { isNil } from 'lodash-es';
-import { FeedbackLevel } from '@flowgram.ai/form';
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { getNodeScope } from '@flowgram.ai/variable-layout';
+import { FeedbackLevel } from '@flowgram-vue/form';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { getNodeScope } from '@flowgram-vue/variable-layout';
 
 import { type IFlowValue, FlowValueUtils } from '@/shared';
 

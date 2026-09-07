@@ -3,15 +3,15 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { Disposable } from '@flowgram.ai/utils';
+import type { Disposable } from '@flowgram-vue/utils';
 import type {
   WorkflowDocument,
   WorkflowHoverService,
   WorkflowLineEntity,
   WorkflowNodeEntity,
   WorkflowSelectService,
-} from '@flowgram.ai/free-layout-core';
-import type { EntityManager, PipelineRegistry, PipelineRenderer } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import type { EntityManager, PipelineRegistry, PipelineRenderer } from '@flowgram-vue/core';
 
 import type { StackContextManagerOptions, StackingContext } from '../src/type';
 

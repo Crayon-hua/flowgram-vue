@@ -5,7 +5,7 @@
 
 import { defineComponent, h } from 'vue';
 import type { Component } from 'vue';
-import type { FlowTransitionLine } from '@flowgram.ai/document';
+import type { FlowTransitionLine } from '@flowgram-vue/document';
 
 import { type FlowRendererRegistry } from '../flow-renderer-registry';
 

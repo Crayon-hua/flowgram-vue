@@ -4,7 +4,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { TypeEditorSpecialConfig } from '../../types';
 import { disableFixIndexFormatter, emptyKeyFormatter } from './formatter';

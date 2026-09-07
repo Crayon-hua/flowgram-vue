@@ -25,7 +25,7 @@ export default defineConfig({
     screenshot: 'only-on-failure',
   },
   webServer: {
-    command: `pnpm --filter @flowgram.ai/demo-free-layout-simple exec vite --host 127.0.0.1 --port ${port} --strictPort`,
+    command: `pnpm --filter @flowgram-vue/demo-free-layout-simple exec vite --host 127.0.0.1 --port ${port} --strictPort`,
     url: `http://127.0.0.1:${port}`,
     cwd: repoRoot,
     timeout: 180 * 1000,

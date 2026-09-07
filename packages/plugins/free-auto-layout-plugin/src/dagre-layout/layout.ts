@@ -7,8 +7,8 @@ import {
   WorkflowLineEntity,
   WorkflowNodeEntity,
   WorkflowNodeLinesData,
-} from '@flowgram.ai/free-layout-core';
-import { TransformData } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { TransformData } from '@flowgram-vue/core';
 
 import { LayoutNode } from './type';
 import { LayoutGraph } from './graph';

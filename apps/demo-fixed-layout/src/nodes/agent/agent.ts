@@ -4,7 +4,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { FlowNodeBaseType } from '@flowgram.ai/fixed-layout-editor';
+import { FlowNodeBaseType } from '@flowgram-vue/fixed-layout-editor';
 
 import { LLMNodeRegistry } from '../llm';
 import { defaultFormMeta } from '../default-form-meta';

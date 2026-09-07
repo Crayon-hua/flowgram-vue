@@ -13,8 +13,8 @@ import {
   type CSSProperties,
   type PropType,
 } from 'vue';
-import { PlaygroundVueContainerKey } from '@flowgram.ai/core';
-import type { Disposable } from '@flowgram.ai/utils';
+import { PlaygroundVueContainerKey } from '@flowgram-vue/core';
+import type { Disposable } from '@flowgram-vue/utils';
 
 import { MinimapInactiveStyle } from './type';
 import { FlowMinimapService } from './service';

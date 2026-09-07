@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { typeEditorUtils } from '../utils';
 import { type ModeValueConfig } from '../type';

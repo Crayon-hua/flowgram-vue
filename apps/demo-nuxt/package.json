@@ -1,5 +1,5 @@
 {
-  "name": "@flowgram.ai/demo-nuxt",
+  "name": "@flowgram-vue/demo-nuxt",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -17,20 +17,20 @@
     "test": "node -e \"process.exit(0)\""
   },
   "dependencies": {
-    "@flowgram.ai/form": "workspace:*",
-    "@flowgram.ai/free-container-plugin": "workspace:*",
-    "@flowgram.ai/free-layout-core": "workspace:*",
-    "@flowgram.ai/free-layout-editor": "workspace:*",
-    "@flowgram.ai/free-lines-plugin": "workspace:*",
-    "@flowgram.ai/free-node-panel-plugin": "workspace:*",
-    "@flowgram.ai/free-snap-plugin": "workspace:*",
-    "@flowgram.ai/minimap-plugin": "workspace:*",
+    "@flowgram-vue/form": "workspace:*",
+    "@flowgram-vue/free-container-plugin": "workspace:*",
+    "@flowgram-vue/free-layout-core": "workspace:*",
+    "@flowgram-vue/free-layout-editor": "workspace:*",
+    "@flowgram-vue/free-lines-plugin": "workspace:*",
+    "@flowgram-vue/free-node-panel-plugin": "workspace:*",
+    "@flowgram-vue/free-snap-plugin": "workspace:*",
+    "@flowgram-vue/minimap-plugin": "workspace:*",
     "nuxt": "^3.16.0",
     "vue": "^3.5.18"
   },
   "devDependencies": {
-    "@flowgram.ai/eslint-config": "workspace:*",
-    "@flowgram.ai/ts-config": "workspace:*",
+    "@flowgram-vue/eslint-config": "workspace:*",
+    "@flowgram-vue/ts-config": "workspace:*",
     "@types/node": "^20",
     "eslint": "^9.0.0",
     "typescript": "^5.8.3"

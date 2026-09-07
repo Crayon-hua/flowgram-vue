@@ -3,12 +3,12 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IPoint, Event } from '@flowgram.ai/utils';
+import { IPoint, Event } from '@flowgram-vue/utils';
 import {
   FlowNodeEntity,
   FlowNodeEntityOrId,
   FlowOperationBaseService,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { WorkflowJSON } from './workflow-json';
 

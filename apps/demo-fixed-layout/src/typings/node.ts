@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IFlowValue } from '@flowgram.ai/form-materials';
+import { IFlowValue } from '@flowgram-vue/form-materials';
 import type { CSSProperties } from 'vue';
 import {
   FlowNodeJSON as FlowNodeJSONDefault,
@@ -11,7 +11,7 @@ import {
   FixedLayoutPluginContext,
   FlowNodeEntity,
   FlowNodeMeta as FlowNodeMetaDefault,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { type JsonSchema } from './json-schema';
 

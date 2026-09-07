@@ -8,7 +8,7 @@ import {
   type IJsonSchema,
   type JsonSchemaTypeManager,
   useTypeManager,
-} from '@flowgram.ai/json-schema';
+} from '@flowgram-vue/json-schema';
 
 import './styles.css';
 

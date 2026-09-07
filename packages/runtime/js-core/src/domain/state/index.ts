@@ -17,7 +17,7 @@ import {
   IFlowTemplateValue,
   IJsonSchema,
   WorkflowSchema,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { uuid, WorkflowRuntimeType } from '../../infrastructure/utils';
 

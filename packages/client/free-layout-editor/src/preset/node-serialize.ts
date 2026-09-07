@@ -7,13 +7,13 @@ import {
   WorkflowContentChangeType,
   WorkflowDocument,
   WorkflowDocumentOptionsDefault,
-} from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/free-layout-core';
 import {
   FlowNodeBaseType,
   FlowNodeEntity,
   FlowNodeFormData,
   type FlowNodeJSON,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { FreeLayoutProps } from './free-layout-props';
 

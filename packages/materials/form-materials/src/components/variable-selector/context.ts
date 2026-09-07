@@ -4,8 +4,8 @@
  */
 
 import { computed, defineComponent, inject, provide, type InjectionKey, type PropType, type VNode } from 'vue';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
-import { BaseVariableField } from '@flowgram.ai/variable-core';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
+import { BaseVariableField } from '@flowgram-vue/variable-core';
 
 type VariableField = BaseVariableField<{
   icon?: string | VNode;

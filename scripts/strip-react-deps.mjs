@@ -29,7 +29,7 @@ function parseOnlyArgs(argv) {
 }
 
 function isReactPackageName(name) {
-  if (name === '@flowgram.ai/reactive') {
+  if (name === '@flowgram-vue/reactive') {
     return false;
   }
   if (name === 'react' || name === 'react-dom') {

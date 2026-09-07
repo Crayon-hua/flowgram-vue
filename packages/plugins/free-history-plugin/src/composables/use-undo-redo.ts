@@ -5,8 +5,8 @@
 
 import { onBeforeUnmount, ref, type Ref } from 'vue';
 
-import { useService } from '@flowgram.ai/core';
-import { HistoryService } from '@flowgram.ai/history';
+import { useService } from '@flowgram-vue/core';
+import { HistoryService } from '@flowgram-vue/history';
 
 interface UndoRedo {
   canUndo: Ref<boolean>;

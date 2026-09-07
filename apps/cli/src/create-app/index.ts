@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { existsSync } from 'fs';
+import { existsSync, readFileSync } from 'fs';
 import { createRequire } from 'module';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -48,7 +48,7 @@ function resolveTemplatesRoot(): string {
 
   try {
     const req = createRequire(import.meta.url);
-    const pkgJson = req.resolve('@flowgram.ai/create-app/package.json');
+    const pkgJson = req.resolve('@flowgram-vue/create-app/package.json');
     const fromPkg = path.join(path.dirname(pkgJson), 'templates');
     if (existsSync(fromPkg)) {
       return fromPkg;
@@ -58,9 +58,11 @@ function resolveTemplatesRoot(): string {
   }
 
   throw new Error(
-    'Vue templates not found. Run from the FlowGram.vue monorepo or install @flowgram.ai/create-app.'
+    'Vue templates not found. Run from the FlowGram.vue monorepo or install @flowgram-vue/create-app.'
   );
 }
+
+const SCOPE_PREFIX = '@flowgram-vue/';
 
 function updateFlowGramVersions(
   dependencies: Record<string, string> | undefined,
@@ -70,14 +72,37 @@ function updateFlowGramVersions(
     return;
   }
   for (const packageName of Object.keys(dependencies)) {
-    if (packageName.startsWith('@flowgram.ai')) {
+    if (packageName.startsWith(SCOPE_PREFIX)) {
       dependencies[packageName] = latestVersion;
     }
   }
 }
 
+/** Same release as this CLI. Do not query the official React `@flowgram.ai/*` registry. */
+function resolveFlowgramVersion(): string {
+  let dir = path.dirname(fileURLToPath(import.meta.url));
+  for (let i = 0; i < 8; i++) {
+    const candidate = path.join(dir, 'package.json');
+    if (existsSync(candidate)) {
+      const json = JSON.parse(readFileSync(candidate, 'utf8')) as {
+        name?: string;
+        version?: string;
+      };
+      if (json.version && json.name?.startsWith(SCOPE_PREFIX)) {
+        return json.version;
+      }
+    }
+    const parent = path.dirname(dir);
+    if (parent === dir) {
+      break;
+    }
+    dir = parent;
+  }
+  return '0.2.0';
+}
+
 export const createApp = async (projectName?: string) => {
-  console.log(chalk.green('Welcome to @flowgram.ai/create-app CLI (Vue)'));
+  console.log(chalk.green('Welcome to @flowgram-vue/create-app CLI (Vue)'));
 
   let templateId: TemplateId | undefined;
 
@@ -122,15 +147,7 @@ export const createApp = async (projectName?: string) => {
   const jsonData = JSON.parse(fs.readFileSync(pkgJsonPath, 'utf-8'));
   jsonData.name = folderName;
 
-  let packageLatestVersion = '0.1.8';
-  try {
-    const { execSync } = await import('child_process');
-    packageLatestVersion = execSync('npm view @flowgram.ai/core version --tag=latest')
-      .toString()
-      .trim();
-  } catch {
-    // Vue packages may not be published yet; keep the template version.
-  }
+  const packageLatestVersion = resolveFlowgramVersion();
 
   updateFlowGramVersions(jsonData.dependencies, packageLatestVersion);
   updateFlowGramVersions(jsonData.devDependencies, packageLatestVersion);

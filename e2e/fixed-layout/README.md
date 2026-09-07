@@ -10,20 +10,20 @@ Playwright 套件，对着 Vue `demo-fixed-layout-simple`（`:5177`）跑。覆�
 
 ```bash
 pnpm install
-pnpm --filter @flowgram.ai/e2e-fixed-layout exec playwright install chromium
-pnpm --filter @flowgram.ai/e2e-fixed-layout e2e:test
+pnpm --filter @flowgram-vue/e2e-fixed-layout exec playwright install chromium
+pnpm --filter @flowgram-vue/e2e-fixed-layout e2e:test
 ```
 
 若 `:5177` 已被占用，可指定端口：
 
 ```bash
 # PowerShell
-$env:E2E_PORT='4177'; pnpm --filter @flowgram.ai/e2e-fixed-layout e2e:test
+$env:E2E_PORT='4177'; pnpm --filter @flowgram-vue/e2e-fixed-layout e2e:test
 ```
 
 调试 / 更新截图：
 
 ```bash
-pnpm --filter @flowgram.ai/e2e-fixed-layout e2e:debug
-pnpm --filter @flowgram.ai/e2e-fixed-layout e2e:update-screenshot
+pnpm --filter @flowgram-vue/e2e-fixed-layout e2e:debug
+pnpm --filter @flowgram-vue/e2e-fixed-layout e2e:update-screenshot
 ```

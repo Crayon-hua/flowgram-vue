@@ -5,8 +5,8 @@
  */
 
 import { computed, defineComponent, h, ref, type PropType } from 'vue';
-import { IJsonSchema, JsonSchemaTypeManager, useTypeManager } from '@flowgram.ai/json-schema';
-import { I18n } from '@flowgram.ai/i18n';
+import { IJsonSchema, JsonSchemaTypeManager, useTypeManager } from '@flowgram-vue/json-schema';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { InjectTypeSelector } from '@/components/type-selector';
 import { BlurInput } from '@/components/blur-input';

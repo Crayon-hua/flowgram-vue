@@ -12,12 +12,12 @@ import { traverseRecursiveTsFiles } from '../utils/ts-file';
 
 export async function findUsedMaterials() {
   // materialName can be undefined
-  console.log(chalk.bold('🚀 Welcome to @flowgram.ai form-materials CLI!'));
+  console.log(chalk.bold('🚀 Welcome to @flowgram-vue/form-materials CLI!'));
 
   const project = await Project.getSingleton();
   project.printInfo();
 
-  const formMaterialPkg = await loadNpm('@flowgram.ai/form-materials');
+  const formMaterialPkg = await loadNpm('@flowgram-vue/form-materials');
   const materials: Material[] = Material.listAll(formMaterialPkg);
 
   const allUsedMaterials = new Set<Material>();
@@ -43,7 +43,7 @@ export async function findUsedMaterials() {
     let fileImportPrinted = false;
     for (const importDeclaration of tsFile.imports) {
       if (
-        !importDeclaration.source.startsWith('@flowgram.ai/form-materials') ||
+        !importDeclaration.source.startsWith('@flowgram-vue/form-materials') ||
         !importDeclaration.namedImports?.length
       ) {
         continue;

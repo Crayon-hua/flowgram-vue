@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { ConstantKeys, FlowDocumentOptions } from '@flowgram.ai/document';
-import { useService } from '@flowgram.ai/core';
+import { ConstantKeys, FlowDocumentOptions } from '@flowgram-vue/document';
+import { useService } from '@flowgram-vue/core';
 
 export const BASE_DEFAULT_COLOR = '#BBBFC4';
 export const BASE_DEFAULT_ACTIVATED_COLOR = '#82A7FC';

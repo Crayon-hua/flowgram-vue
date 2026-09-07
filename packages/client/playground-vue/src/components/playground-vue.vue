@@ -8,7 +8,7 @@ import {
   PlaygroundVueProvider,
   PlaygroundVueRenderer,
   type PluginContext,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 import { ref } from 'vue';
 
 import { PlaygroundContentLayer } from '../layers/playground-content-layer';

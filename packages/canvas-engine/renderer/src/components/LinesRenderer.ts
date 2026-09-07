@@ -5,15 +5,15 @@
 
 import type { VNode } from 'vue';
 import { h } from 'vue';
-import { Rectangle } from '@flowgram.ai/utils';
+import { Rectangle } from '@flowgram-vue/utils';
 import {
   FlowDragService,
   type FlowNodeTransitionData,
   type FlowTransitionLine,
   FlowTransitionLineEnum,
   DefaultSpacingKey,
-} from '@flowgram.ai/document';
-import { getDefaultSpacing } from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
+import { getDefaultSpacing } from '@flowgram-vue/document';
 
 import { type FlowRendererRegistry } from '../flow-renderer-registry';
 import StraightLine from './StraightLine';

@@ -5,9 +5,9 @@
 
 import type { Component, CSSProperties } from 'vue';
 
-import type { FlowNodeEntity } from '@flowgram.ai/document';
-import type { FlowGroupController } from '@flowgram.ai/document';
-import type { LayerOptions, PluginContext } from '@flowgram.ai/core';
+import type { FlowNodeEntity } from '@flowgram-vue/document';
+import type { FlowGroupController } from '@flowgram-vue/document';
+import type { LayerOptions, PluginContext } from '@flowgram-vue/core';
 
 import type { GroupPluginRegister } from './constant';
 

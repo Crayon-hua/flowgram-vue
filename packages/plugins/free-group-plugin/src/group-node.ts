@@ -5,9 +5,9 @@
 
 import { Fragment, h } from 'vue';
 
-import { PositionSchema } from '@flowgram.ai/utils';
-import { nanoid, WorkflowNodeEntity } from '@flowgram.ai/free-layout-core';
-import { FlowNodeRegistry, FlowNodeBaseType, FlowNodeTransformData } from '@flowgram.ai/document';
+import { PositionSchema } from '@flowgram-vue/utils';
+import { nanoid, WorkflowNodeEntity } from '@flowgram-vue/free-layout-core';
+import { FlowNodeRegistry, FlowNodeBaseType, FlowNodeTransformData } from '@flowgram-vue/document';
 
 export const GroupNodeRegistry: FlowNodeRegistry = {
   type: FlowNodeBaseType.GROUP,

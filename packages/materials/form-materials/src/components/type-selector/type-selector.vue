@@ -5,7 +5,7 @@
  */
 
 import { computed, defineComponent, h, type PropType, type CSSProperties } from 'vue';
-import { IJsonSchema, useTypeManager, JsonSchemaTypeManager } from '@flowgram.ai/json-schema';
+import { IJsonSchema, useTypeManager, JsonSchemaTypeManager } from '@flowgram-vue/json-schema';
 
 import { FgCascader, FgIconButton, type FgCascaderOption } from '@/ui';
 

@@ -5,9 +5,9 @@
  */
 import { defineComponent, onBeforeUnmount, type PropType } from 'vue';
 
-import { FlowNodeFormData, FormModel } from '@flowgram.ai/form-core';
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { useRefresh } from '@flowgram.ai/core';
+import { FlowNodeFormData, FormModel } from '@flowgram-vue/form-core';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { useRefresh } from '@flowgram-vue/core';
 
 function getFormModelFromNode(node: FlowNodeEntity) {
   return node.getData(FlowNodeFormData)?.getFormModel<FormModel>();

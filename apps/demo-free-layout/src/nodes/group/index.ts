@@ -9,7 +9,7 @@ import {
   type PositionSchema,
   FlowNodeTransformData,
   nanoid,
-} from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/free-layout-core';
 
 import { FlowNodeRegistry } from '../../typings';
 

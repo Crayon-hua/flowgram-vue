@@ -4,7 +4,7 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { injectPlaygroundContext, PlaygroundContext } from '@flowgram.ai/core';
+import { injectPlaygroundContext, PlaygroundContext } from '@flowgram-vue/core';
 
 import { NodeEngineContext } from '../../node/node-engine-context';
 import { FormItem } from '../models/form-item';

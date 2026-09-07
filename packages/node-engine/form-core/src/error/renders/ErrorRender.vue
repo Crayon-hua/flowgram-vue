@@ -5,8 +5,8 @@
  */
 import { defineComponent, onBeforeUnmount, type PropType } from 'vue';
 
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { PlaygroundContext, useRefresh, useService, PluginContext } from '@flowgram.ai/core';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { PlaygroundContext, useRefresh, useService, PluginContext } from '@flowgram-vue/core';
 
 import { FlowNodeErrorData } from '../flow-node-error-data';
 import { MATERIAL_KEY, NodeManager } from '../../node';

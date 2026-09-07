@@ -8,7 +8,7 @@ import {
   Playground,
   ShortcutsHandler,
   WorkflowDocument,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 import { FlowCommandId } from '../constants';
 

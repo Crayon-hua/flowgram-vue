@@ -3,11 +3,11 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import type { WorkflowNodeLinesData, WorkflowNodePortsData } from '../entity-datas';
 
-declare module '@flowgram.ai/document' {
+declare module '@flowgram-vue/document' {
   interface FlowNodeEntity {
     lines: WorkflowNodeLinesData;
     ports: WorkflowNodePortsData;

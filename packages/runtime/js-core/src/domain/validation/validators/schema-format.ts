@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowSchema } from '@flowgram.ai/runtime-interface';
+import { WorkflowSchema } from '@flowgram-vue/runtime-interface';
 
 /**
  * Validates the basic format and structure of a workflow schema

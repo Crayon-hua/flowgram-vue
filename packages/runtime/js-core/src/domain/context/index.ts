@@ -16,7 +16,7 @@ import {
   ContextData,
   IMessageCenter,
   ICache,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { WorkflowRuntimeMessageCenter } from '../message';
 import { WorkflowRuntimeCache } from '../cache';

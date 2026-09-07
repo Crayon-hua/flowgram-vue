@@ -5,7 +5,7 @@
 
 import type { Component } from 'vue';
 
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import type { NodeFormContext } from '../form/types/form-meta.types';
 

@@ -12,7 +12,7 @@ import {
   FlowNodeEntity,
   FlowNodeRenderData,
   type ShortcutsRegistry,
-} from '@flowgram.ai/fixed-layout-editor';
+} from '@flowgram-vue/fixed-layout-editor';
 
 import { writeData } from './utils';
 import { FlowCommandId } from './constants';

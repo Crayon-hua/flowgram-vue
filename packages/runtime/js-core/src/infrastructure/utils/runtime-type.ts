@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowVariableType } from '@flowgram.ai/runtime-interface';
+import { WorkflowVariableType } from '@flowgram-vue/runtime-interface';
 
 export namespace WorkflowRuntimeType {
   export const getWorkflowType = (value?: unknown): WorkflowVariableType | null => {

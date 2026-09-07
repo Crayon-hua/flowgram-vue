@@ -9,7 +9,7 @@ import {
   type CollapseProps,
   FlowNodeRenderData,
   type FlowNodeTransitionData,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { FlowRendererKey, type FlowRendererRegistry } from '../flow-renderer-registry';
 import { getTransitionLabelHoverHeight, getTransitionLabelHoverWidth } from './utils';

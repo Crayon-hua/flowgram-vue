@@ -4,8 +4,8 @@
  */
 
 import { h } from 'vue';
-import { WorkflowDocument } from '@flowgram.ai/free-layout-core';
-import { FlowDocument, FlowNodeFormData } from '@flowgram.ai/editor';
+import { WorkflowDocument } from '@flowgram-vue/free-layout-core';
+import { FlowDocument, FlowNodeFormData } from '@flowgram-vue/editor';
 
 import { WorkflowOperationService } from '../src/types';
 import { mockJSON, mockJSON2, mockSimpleJSON, mockSimpleJSON2 } from '../__mocks__/flow.mocks';

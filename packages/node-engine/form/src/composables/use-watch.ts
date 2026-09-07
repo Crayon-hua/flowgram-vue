@@ -5,7 +5,7 @@
 
 import { onBeforeUnmount } from 'vue';
 
-import { useRefresh } from '@flowgram.ai/utils';
+import { useRefresh } from '@flowgram-vue/utils';
 
 import { FieldName, FieldValue } from '../types';
 import { useFormModel } from './use-form-model';

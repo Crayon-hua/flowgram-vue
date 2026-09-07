@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { NOOP } from '@flowgram.ai/utils';
+import { NOOP } from '@flowgram-vue/utils';
 import {
   createApp,
   defineComponent,

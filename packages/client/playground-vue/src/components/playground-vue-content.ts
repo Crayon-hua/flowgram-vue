@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { usePlayground } from '@flowgram.ai/core';
+import { usePlayground } from '@flowgram-vue/core';
 import { defineComponent, type CSSProperties, type PropType } from 'vue';
 
 import { PlaygroundContentLayer } from '../layers/playground-content-layer';

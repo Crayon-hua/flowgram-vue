@@ -6,7 +6,7 @@
 import { Fragment, h, type VNode } from 'vue';
 import { throttle } from 'lodash-es';
 import { inject, injectable, optional } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
+import { domUtils } from '@flowgram-vue/utils';
 import {
   FlowDocument,
   FlowDocumentOptions,
@@ -14,8 +14,8 @@ import {
   FlowNodeEntity,
   FlowNodeTransitionData,
   FlowRendererStateEntity,
-} from '@flowgram.ai/document';
-import { Layer, observeEntity, observeEntityDatas, PlaygroundContainerFactory } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { Layer, observeEntity, observeEntityDatas, PlaygroundContainerFactory } from '@flowgram-vue/core';
 
 import { wrapLayerRender } from '../layer-vue-provide';
 import { getBaseColor } from '../hooks/use-base-color';

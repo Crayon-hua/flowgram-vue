@@ -10,9 +10,9 @@ import {
   type FlowNodeTransitionData,
   type LABEL_SIDE_TYPE,
   FlowDragService,
-} from '@flowgram.ai/document';
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { useService } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { useService } from '@flowgram-vue/core';
 
 import { FlowRendererKey, type FlowRendererRegistry } from '../flow-renderer-registry';
 

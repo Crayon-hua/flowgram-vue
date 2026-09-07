@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IPoint, Point, Rectangle } from '@flowgram.ai/utils';
+import { IPoint, Point, Rectangle } from '@flowgram-vue/utils';
 
 import { getLineCenter } from '../src/utils/get-line-center';
 import { LineCenterPoint, WorkflowLineRenderContribution } from '../src/typings';

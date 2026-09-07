@@ -7,7 +7,7 @@ import { liveQuery } from 'dexie';
 import { groupBy } from 'lodash-es';
 import { reactive, toValue, watchEffect } from 'vue';
 import type { MaybeRefOrGetter } from 'vue';
-import { HistoryItem, HistoryOperation, HistoryStack } from '@flowgram.ai/history';
+import { HistoryItem, HistoryOperation, HistoryStack } from '@flowgram-vue/history';
 
 import { HistoryStorageManager } from './history-storage-manager';
 

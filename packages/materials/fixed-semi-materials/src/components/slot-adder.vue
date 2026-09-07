@@ -8,8 +8,8 @@ import {
   FlowDocument,
   FlowNodeRenderData,
   type FlowNodeEntity,
-} from '@flowgram.ai/document';
-import { useService } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { useService } from '@flowgram-vue/core';
 
 import { IconPlus } from '../assets';
 

@@ -5,7 +5,7 @@
  */
 
 import type { VNode } from 'vue';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { useTypeManager } from '@/plugins';
 import { FgPopover, FgTag } from '@/ui';

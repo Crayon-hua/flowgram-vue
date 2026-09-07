@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { WorkflowSchema } from '@flowgram.ai/runtime-interface';
+import type { WorkflowSchema } from '@flowgram-vue/runtime-interface';
 
 export const llmRealSchema: WorkflowSchema = {
   nodes: [

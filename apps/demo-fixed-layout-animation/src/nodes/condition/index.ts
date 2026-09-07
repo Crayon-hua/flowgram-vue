@@ -9,7 +9,7 @@ import {
   FlowNodeMeta,
   FlowNodeRegistry,
   FlowNodeSplitType,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 export const ConditionNodeRegistry: FlowNodeRegistry<FlowNodeMeta> = {
   type: 'condition',

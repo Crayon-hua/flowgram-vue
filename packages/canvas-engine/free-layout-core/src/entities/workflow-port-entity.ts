@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type IPoint, Rectangle, Emitter, Compare } from '@flowgram.ai/utils';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
-import { Entity, type EntityOpts, PlaygroundConfigEntity, TransformData } from '@flowgram.ai/core';
+import { type IPoint, Rectangle, Emitter, Compare } from '@flowgram-vue/utils';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
+import { Entity, type EntityOpts, PlaygroundConfigEntity, TransformData } from '@flowgram-vue/core';
 
 import { type WorkflowDocument } from '../workflow-document';
 import { type WorkflowPortType, getPortEntityId, domReactToBounds } from '../utils/statics';

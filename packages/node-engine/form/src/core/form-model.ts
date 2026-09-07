@@ -5,8 +5,8 @@
 
 import { flatten, get } from 'lodash-es';
 import { deepEqual } from 'fast-equals';
-import { Disposable, Emitter } from '@flowgram.ai/utils';
-import { ReactiveState } from '@flowgram.ai/reactive';
+import { Disposable, Emitter } from '@flowgram-vue/utils';
+import { ReactiveState } from '@flowgram-vue/reactive';
 
 import { feedbackToFieldErrorsOrWarnings, hasError, toFeedback } from '../utils/validate';
 import { Glob } from '../utils/glob';

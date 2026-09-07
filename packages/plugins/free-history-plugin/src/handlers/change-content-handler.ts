@@ -5,12 +5,12 @@
 
 /* eslint-disable @typescript-eslint/naming-convention */
 import { injectable, inject } from 'inversify';
-import { HistoryService, Operation } from '@flowgram.ai/history';
+import { HistoryService, Operation } from '@flowgram-vue/history';
 import {
   type WorkflowContentChangeEvent,
   WorkflowContentChangeType,
-} from '@flowgram.ai/free-layout-core';
-import { type PluginContext } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { type PluginContext } from '@flowgram-vue/core';
 
 import { type IHandler } from '../types';
 import { FreeHistoryConfig } from '../free-history-config';

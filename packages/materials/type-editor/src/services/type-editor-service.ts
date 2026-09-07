@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { Emitter } from '@flowgram.ai/utils';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { Emitter } from '@flowgram-vue/utils';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { MonitorData } from '../utils';
 import {

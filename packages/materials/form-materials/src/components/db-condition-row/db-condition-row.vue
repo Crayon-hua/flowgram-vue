@@ -5,7 +5,7 @@
  */
 
 import { computed, h, unref, type CSSProperties } from 'vue';
-import { I18n } from '@flowgram.ai/i18n';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { useTypeManager } from '@/plugins';
 import { InjectDynamicValueInput } from '@/components/dynamic-value-input';

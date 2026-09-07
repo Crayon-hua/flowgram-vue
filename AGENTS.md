@@ -9,7 +9,7 @@ Read this before converting or adding packages.
 - **No React.** No `react`, `react-dom`, `JSX.Element`, `.tsx` / `.jsx` source, `@types/react`, `@testing-library/react`, or `registerReactComponent`.
 - **No Vue Flow.** Do not add `@vue-flow/*`. Do not replace the document/layer model with a `nodes[]` / `edges[]` store.
 - **No third-party UI kits.** No `antd`, `ant-design-vue`, `@douyinfe/semi-ui`, `element-plus`, Naive UI.
-- **Monaco is allowed** only as the code editor for `@flowgram.ai/coze-editor` (for example `monaco-editor` + a Vue wrapper). Do not use Monaco as a general UI library.
+- **Monaco is allowed** only as the code editor for `@flowgram-vue/coze-editor` (for example `monaco-editor` + a Vue wrapper). Do not use Monaco as a general UI library.
 
 Gate before merge:
 
@@ -28,7 +28,7 @@ pnpm assert-no-react
 
 ## Layer / Playground Vue weld
 
-The only architectural surgery is in `@flowgram.ai/core`:
+The only architectural surgery is in `@flowgram-vue/core`:
 
 - `Layer.render?(): JSX.Element` → `render?(): Component | VNode | null`.
 - `playground.toReactComponent()` → `toVueComponent()`.
@@ -47,13 +47,13 @@ Keep inversify plugins, command/history, and the document model. Do not rewrite 
 
 ## Package taxonomy
 
-Keep `@flowgram.ai/*` names and FlowGram folder paths (`packages/canvas-engine|client|plugins|...`).
+Folder paths stay FlowGram (`packages/canvas-engine|client|plugins|...`). **npm scope is `@flowgram-vue/*`**, not the official React `@flowgram.ai/*`.
 
 Renames / replacements:
 
 | Source | This repo |
 | --- | --- |
-| `packages/client/playground-react` (`@flowgram.ai/playground-react`) | `packages/client/playground-vue` (`@flowgram.ai/playground-vue`) |
+| `packages/client/playground-react` (`@flowgram.ai/playground-react`) | `packages/client/playground-vue` (`@flowgram-vue/playground-vue`) |
 | `apps/demo-nextjs` | `apps/demo-nuxt` (no UI kit) |
 | `apps/docs` Rspress | repo-root `docs/` VitePress |
 | `packages/materials/fixed-semi-materials` | keep path for copy; drop Semi; native DOM + CSS (optional later rename to `fixed-vue-materials`) |
@@ -91,7 +91,7 @@ Done when the owned tree has no `.tsx`, no React deps, `ts-check`/`test` pass (o
 
 ## Style
 
-TypeScript + Vue 3. ESLint from `@flowgram.ai/eslint-config`: 2-space indent, semicolons, `eslint-plugin-vue`. File names kebab-case. Components PascalCase.
+TypeScript + Vue 3. ESLint from `@flowgram-vue/eslint-config`: 2-space indent, semicolons, `eslint-plugin-vue`. File names kebab-case. Components PascalCase.
 
 ## Git 提交规范
 

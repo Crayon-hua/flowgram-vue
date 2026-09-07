@@ -8,8 +8,8 @@ import {
   definePluginCreator,
   GlobalScope,
   VariableDeclaration,
-} from '@flowgram.ai/free-layout-editor';
-import { IJsonSchema, JsonSchemaUtils } from '@flowgram.ai/form-materials';
+} from '@flowgram-vue/free-layout-editor';
+import { IJsonSchema, JsonSchemaUtils } from '@flowgram-vue/form-materials';
 
 import iconVariable from '../../assets/icon-variable.png';
 import { VariablePanelLayer } from './variable-panel-layer';

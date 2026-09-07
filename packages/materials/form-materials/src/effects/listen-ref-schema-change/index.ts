@@ -3,15 +3,15 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IJsonSchema, JsonSchemaUtils } from '@flowgram.ai/json-schema';
-import { BaseType } from '@flowgram.ai/variable-core';
-import { getNodeScope } from '@flowgram.ai/variable-layout';
+import { IJsonSchema, JsonSchemaUtils } from '@flowgram-vue/json-schema';
+import { BaseType } from '@flowgram-vue/variable-core';
+import { getNodeScope } from '@flowgram-vue/variable-layout';
 import {
   DataEvent,
   type Effect,
   type EffectFuncProps,
   type EffectOptions,
-} from '@flowgram.ai/node';
+} from '@flowgram-vue/node';
 
 import { IFlowRefValue } from '@/shared';
 

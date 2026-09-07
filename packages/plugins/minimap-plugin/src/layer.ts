@@ -5,19 +5,19 @@
 
 import { h, type VNode } from 'vue';
 import { inject, injectable } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
+import { domUtils } from '@flowgram-vue/utils';
 import {
   FlowNodeEntity,
   FlowNodeTransformData,
   FlowDocumentTransformerEntity,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 import {
   Layer,
   observeEntityDatas,
   observeEntity,
   PlaygroundConfigEntity,
   PlaygroundContainerFactory,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { wrapLayerRender } from './wrap-layer-render';
 import { MinimapLayerOptions } from './type';

@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable, postConstruct } from 'inversify';
-import { HistoryService } from '@flowgram.ai/history';
-import { FixedHistoryService } from '@flowgram.ai/fixed-history-plugin';
+import { HistoryService } from '@flowgram-vue/history';
+import { FixedHistoryService } from '@flowgram-vue/fixed-history-plugin';
 import {
   AddBlockConfig,
   AddOrDeleteNodeValue,
@@ -17,7 +17,7 @@ import {
   MoveChildNodesOperationValue,
   OnNodeAddEvent,
   OperationType,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { FlowOperationService } from '../types';
 import { FlowOperationServiceImpl } from './flow-operation-service';

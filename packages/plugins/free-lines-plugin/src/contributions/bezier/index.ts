@@ -4,14 +4,14 @@
  */
 
 import { Bezier } from 'bezier-js';
-import { IPoint, Point, Rectangle } from '@flowgram.ai/utils';
+import { IPoint, Point, Rectangle } from '@flowgram-vue/utils';
 import {
   WorkflowLineEntity,
   WorkflowLineRenderContribution,
   LinePoint,
   LineCenterPoint,
-} from '@flowgram.ai/free-layout-core';
-import { LineType } from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/free-layout-core';
+import { LineType } from '@flowgram-vue/free-layout-core';
 
 import { posWithShrink, toRelative } from '../utils';
 import { getBezierControlPoints } from './bezier-controls';

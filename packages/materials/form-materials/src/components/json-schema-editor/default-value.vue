@@ -4,8 +4,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IJsonSchema } from '@flowgram.ai/json-schema';
-import { I18n } from '@flowgram.ai/i18n';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { ConstantInput } from '@/components/constant-input';
 

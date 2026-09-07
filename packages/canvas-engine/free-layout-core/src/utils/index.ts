@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { bindConfigEntity } from '@flowgram.ai/core';
-export { delay } from '@flowgram.ai/utils';
+import { bindConfigEntity } from '@flowgram-vue/core';
+export { delay } from '@flowgram-vue/utils';
 
 /**
  * 让 entity 可以注入到类中

@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { SkewSchemaDecoration, Schema } from '@flowgram.ai/utils';
-import type { SkewSchema } from '@flowgram.ai/utils';
+import { SkewSchemaDecoration, Schema } from '@flowgram-vue/utils';
+import type { SkewSchema } from '@flowgram-vue/utils';
 
 import { EntityData } from '../entity-data';
 

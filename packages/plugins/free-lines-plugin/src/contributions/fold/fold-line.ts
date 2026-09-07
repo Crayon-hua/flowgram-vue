@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type IPoint, Point, Rectangle } from '@flowgram.ai/utils';
-import { LinePoint } from '@flowgram.ai/free-layout-core';
+import { type IPoint, Point, Rectangle } from '@flowgram-vue/utils';
+import { LinePoint } from '@flowgram-vue/free-layout-core';
 
 /**
  * 计算点到线段的距离

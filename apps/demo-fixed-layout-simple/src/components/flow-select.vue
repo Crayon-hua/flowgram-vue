@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue';
 
-import { FlowLayoutDefault } from '@flowgram.ai/document';
+import { FlowLayoutDefault } from '@flowgram-vue/document';
 
 import { FLOW_LIST } from '../data';
 import { useClientContext } from '../editor-bridge';

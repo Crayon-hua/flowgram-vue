@@ -8,8 +8,8 @@ import {
   FlowDocumentContainerModule,
   FlowNodeRegistry,
   type FlowDocumentJSON,
-} from '@flowgram.ai/document';
-import { EntityManager } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { EntityManager } from '@flowgram-vue/core';
 
 import { FixedLayoutContainerModule } from '../src/fixed-layout-container-module';
 

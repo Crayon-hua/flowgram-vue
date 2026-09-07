@@ -4,7 +4,7 @@
  */
 
 import type { VNode } from 'vue';
-import { PluginContext } from '@flowgram.ai/core';
+import { PluginContext } from '@flowgram-vue/core';
 
 import type { PanelFactory, PanelConfig } from '../types';
 import { ResizeBar } from '../components/resize-bar';

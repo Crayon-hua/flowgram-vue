@@ -5,7 +5,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from '@/vue-hooks';
 
-import { NodePanelResult, WorkflowNodePanelService } from '@flowgram.ai/free-node-panel-plugin';
+import { NodePanelResult, WorkflowNodePanelService } from '@flowgram-vue/free-node-panel-plugin';
 import {
   useService,
   WorkflowDocument,
@@ -17,7 +17,7 @@ import {
   getAntiOverlapPosition,
   WorkflowNodeMeta,
   FlowNodeBaseType,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 // hook to get panel position from mouse event - 从鼠标事件获取面板位置的 hook
 const useGetPanelPosition = () => {
   const playground = usePlayground();

@@ -6,7 +6,7 @@
 import { defineComponent, h, provide } from 'vue';
 import { mount } from '@vue/test-utils';
 import { ContainerModule, injectable, interfaces } from 'inversify';
-import { Emitter } from '@flowgram.ai/utils';
+import { Emitter } from '@flowgram-vue/utils';
 
 import {
   useEntities,

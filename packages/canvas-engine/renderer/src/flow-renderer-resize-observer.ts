@@ -4,8 +4,8 @@
  */
 
 import { injectable } from 'inversify';
-import { type FlowNodeTransformData } from '@flowgram.ai/document';
-import { Disposable } from '@flowgram.ai/utils';
+import { type FlowNodeTransformData } from '@flowgram-vue/document';
+import { Disposable } from '@flowgram-vue/utils';
 
 import { isHidden, isRectInit } from './utils/element';
 

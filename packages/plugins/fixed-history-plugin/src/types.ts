@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { HistoryPluginOptions, OperationMeta } from '@flowgram.ai/history';
-import { FlowNodeEntity, FlowNodeJSON } from '@flowgram.ai/document';
-import { PluginContext } from '@flowgram.ai/core';
+import { HistoryPluginOptions, OperationMeta } from '@flowgram-vue/history';
+import { FlowNodeEntity, FlowNodeJSON } from '@flowgram-vue/document';
+import { PluginContext } from '@flowgram-vue/core';
 
 export interface IHistoryDocument {
   addFromNode(fromNode: FlowNodeEntity | string, json: FlowNodeJSON): FlowNodeEntity;

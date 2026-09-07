@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { IPoint } from '@flowgram.ai/utils';
-import { type WorkflowNodeJSON, nanoid } from '@flowgram.ai/free-layout-core';
+import type { IPoint } from '@flowgram-vue/utils';
+import { type WorkflowNodeJSON, nanoid } from '@flowgram-vue/free-layout-core';
 
 export const createBatchFunctionJSON = (id: string, position: IPoint): WorkflowNodeJSON => ({
   id,

@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { I18n } from '@flowgram.ai/i18n';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { type IFlowConstantRefValue, type IFlowValue } from '@/shared';
 import { useObjectList } from '@/hooks';

@@ -4,8 +4,8 @@
  */
 
 import type { Component, VNode } from 'vue';
-import { FlowRendererKey, FlowRendererRegistry } from '@flowgram.ai/renderer';
-import { definePluginCreator } from '@flowgram.ai/core';
+import { FlowRendererKey, FlowRendererRegistry } from '@flowgram-vue/renderer';
+import { definePluginCreator } from '@flowgram-vue/core';
 
 export type MaterialVueComponent<T = any> = Component | ((props: T) => VNode | null);
 

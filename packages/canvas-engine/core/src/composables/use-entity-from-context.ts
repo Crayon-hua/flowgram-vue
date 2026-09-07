@@ -5,7 +5,7 @@
 
 import { inject, onBeforeUnmount } from 'vue';
 
-import { Disposable } from '@flowgram.ai/utils';
+import { Disposable } from '@flowgram-vue/utils';
 
 import { PlaygroundEntityContextKey } from '../vue';
 import { Entity, EntityManager } from '../common';

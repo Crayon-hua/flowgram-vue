@@ -4,9 +4,9 @@
  */
 
 import { injectable, inject } from 'inversify';
-import { HistoryService, Operation } from '@flowgram.ai/history';
-import { OperationRegistry } from '@flowgram.ai/history';
-import { OperationMeta } from '@flowgram.ai/history';
+import { HistoryService, Operation } from '@flowgram-vue/history';
+import { OperationRegistry } from '@flowgram-vue/history';
+import { OperationMeta } from '@flowgram-vue/history';
 import {
   AddOrDeleteBlockValue,
   AddOrDeleteChildNodeValue,
@@ -14,10 +14,10 @@ import {
   FlowNodeEntity,
   FlowNodeJSON,
   OperationType,
-} from '@flowgram.ai/document';
-import { FlowDocument } from '@flowgram.ai/document';
-import { FlowOperationBaseService } from '@flowgram.ai/document';
-import { PluginContext } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { FlowDocument } from '@flowgram-vue/document';
+import { FlowOperationBaseService } from '@flowgram-vue/document';
+import { PluginContext } from '@flowgram-vue/core';
 
 import { IHistoryDocument } from '../types';
 import { FixedHistoryConfig } from '../fixed-history-config';

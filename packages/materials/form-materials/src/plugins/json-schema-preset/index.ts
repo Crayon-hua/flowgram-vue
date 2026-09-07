@@ -7,7 +7,7 @@ import {
   type JsonSchemaBasicType,
   JsonSchemaUtils,
   type IJsonSchema,
-} from '@flowgram.ai/json-schema';
+} from '@flowgram-vue/json-schema';
 
 import { type ConstantRendererProps, type JsonSchemaTypeRegistry } from './types';
 import { useTypeManager, JsonSchemaTypePresetProvider } from './vue';

@@ -4,7 +4,7 @@
  */
 
 import type { VNode } from 'vue';
-import { IJsonSchema, JsonSchemaTypeRegistry } from '@flowgram.ai/json-schema';
+import { IJsonSchema, JsonSchemaTypeRegistry } from '@flowgram-vue/json-schema';
 
 export interface TypeInputConfig<TypeSchema extends Partial<IJsonSchema>> {
   canEnter?: boolean;

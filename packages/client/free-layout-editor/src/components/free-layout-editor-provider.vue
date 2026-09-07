@@ -4,15 +4,15 @@
  * SPDX-License-Identifier: MIT
  */
 import { interfaces } from 'inversify';
-import { WorkflowDocument, fitView } from '@flowgram.ai/free-layout-core';
-import { HistoryService } from '@flowgram.ai/free-history-plugin';
+import { WorkflowDocument, fitView } from '@flowgram-vue/free-layout-core';
+import { HistoryService } from '@flowgram-vue/free-history-plugin';
 import {
   PlaygroundVueProvider,
   createPluginContextDefault,
   ClipboardService,
   SelectionService,
   Playground,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 import { ref } from 'vue';
 
 import { WorkflowOperationService } from '../types';

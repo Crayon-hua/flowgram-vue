@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-const { defineFlatConfig } = require('@flowgram.ai/eslint-config');
+const { defineFlatConfig } = require('@flowgram-vue/eslint-config');
 
 module.exports = defineFlatConfig({
   preset: 'web',

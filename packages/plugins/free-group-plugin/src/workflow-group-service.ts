@@ -4,21 +4,21 @@
  */
 
 import { injectable, inject, optional } from 'inversify';
-import { DisposableCollection, Disposable } from '@flowgram.ai/utils';
+import { DisposableCollection, Disposable } from '@flowgram-vue/utils';
 import {
   WorkflowDocument,
   WorkflowOperationBaseService,
   WorkflowNodeEntity,
   WorkflowNodeJSON,
   WorkflowNodeRegistry,
-} from '@flowgram.ai/free-layout-core';
-import { HistoryService } from '@flowgram.ai/free-history-plugin';
+} from '@flowgram-vue/free-layout-core';
+import { HistoryService } from '@flowgram-vue/free-history-plugin';
 import {
   NodeIntoContainerService,
   NodeIntoContainerType,
-} from '@flowgram.ai/free-container-plugin';
-import { FlowGroupService, FlowNodeBaseType } from '@flowgram.ai/document';
-import { PluginContext, TransformData } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-container-plugin';
+import { FlowGroupService, FlowNodeBaseType } from '@flowgram-vue/document';
+import { PluginContext, TransformData } from '@flowgram-vue/core';
 
 import { WorkflowGroupUtils } from './utils';
 import { WorkflowGroupPluginOptions } from './type';

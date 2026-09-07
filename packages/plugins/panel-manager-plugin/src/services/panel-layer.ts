@@ -5,7 +5,7 @@
 
 import { defineComponent, h, provide, Teleport, type VNode } from 'vue';
 import { injectable, inject } from 'inversify';
-import { domUtils, Disposable } from '@flowgram.ai/utils';
+import { domUtils, Disposable } from '@flowgram-vue/utils';
 import {
   Layer,
   Playground,
@@ -13,7 +13,7 @@ import {
   PlaygroundVueContainerKey,
   PlaygroundVueRefKey,
   PluginContext,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { PanelLayer as PanelLayerComp } from '../components/panel-layer';
 import { PanelManagerConfig } from './panel-config';

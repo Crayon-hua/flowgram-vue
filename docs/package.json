@@ -1,5 +1,5 @@
 {
-  "name": "@flowgram.ai/docs",
+  "name": "@flowgram-vue/docs",
   "version": "0.1.0",
   "private": true,
   "type": "module",

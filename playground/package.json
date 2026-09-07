@@ -1,5 +1,5 @@
 {
-  "name": "@flowgram.ai/playground-app",
+  "name": "@flowgram-vue/playground-app",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@flowgram.ai/free-layout-editor": "workspace:*",
+    "@flowgram-vue/free-layout-editor": "workspace:*",
     "vue": "^3.5.18"
   },
   "devDependencies": {

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { usePlaygroundTools } from '@flowgram.ai/playground-vue';
+import { usePlaygroundTools } from '@flowgram-vue/playground-vue';
 
 const tools = usePlaygroundTools();
 </script>

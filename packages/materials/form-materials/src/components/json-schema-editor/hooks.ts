@@ -6,7 +6,7 @@
 import { computed, ref, watch } from 'vue';
 import { difference, omit } from 'lodash-es';
 import { produce } from 'immer';
-import { IJsonSchema, type JsonSchemaTypeManager, useTypeManager } from '@flowgram.ai/json-schema';
+import { IJsonSchema, type JsonSchemaTypeManager, useTypeManager } from '@flowgram-vue/json-schema';
 
 import { PropertyValueType } from './types';
 

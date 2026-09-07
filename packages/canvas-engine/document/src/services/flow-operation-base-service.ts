@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable, postConstruct } from 'inversify';
-import { DisposableCollection, Emitter } from '@flowgram.ai/utils';
-import { EntityManager } from '@flowgram.ai/core';
+import { DisposableCollection, Emitter } from '@flowgram-vue/utils';
+import { EntityManager } from '@flowgram-vue/core';
 
 import {
   FlowOperation,

@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { createSelectBoxPlugin } from '@flowgram.ai/select-box-plugin';
-import { createFreeStackPlugin, StackingContextManager } from '@flowgram.ai/free-stack-plugin';
-import { createFreeLinesPlugin } from '@flowgram.ai/free-lines-plugin';
+import { createSelectBoxPlugin } from '@flowgram-vue/select-box-plugin';
+import { createFreeStackPlugin, StackingContextManager } from '@flowgram-vue/free-stack-plugin';
+import { createFreeLinesPlugin } from '@flowgram-vue/free-lines-plugin';
 import {
   WorkflowCommands,
   WorkflowNodeEntity,
@@ -15,10 +15,10 @@ import {
   WorkflowDocumentOptions,
   WorkflowDocumentOptionsDefault,
   WorkflowNodeMeta,
-} from '@flowgram.ai/free-layout-core';
-import { createFreeHoverPlugin } from '@flowgram.ai/free-hover-plugin';
-import { HistoryService, createFreeHistoryPlugin } from '@flowgram.ai/free-history-plugin';
-import { createFreeAutoLayoutPlugin } from '@flowgram.ai/free-auto-layout-plugin';
+} from '@flowgram-vue/free-layout-core';
+import { createFreeHoverPlugin } from '@flowgram-vue/free-hover-plugin';
+import { HistoryService, createFreeHistoryPlugin } from '@flowgram-vue/free-history-plugin';
+import { createFreeAutoLayoutPlugin } from '@flowgram-vue/free-auto-layout-plugin';
 import {
   PluginsProvider,
   Plugin,
@@ -35,7 +35,7 @@ import {
   FlowScrollBarLayer,
   FlowScrollLimitLayer,
   createPlaygroundVuePreset,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { WorkflowAutoLayoutTool } from '../tools';
 import { createOperationPlugin } from '../plugins/create-operation-plugin';

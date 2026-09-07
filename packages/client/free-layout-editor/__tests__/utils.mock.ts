@@ -8,8 +8,8 @@ import { defineComponent, h, provide } from 'vue';
 import {
   WorkflowBezierLineContribution,
   WorkflowFoldLineContribution,
-} from '@flowgram.ai/free-lines-plugin';
-import { AutoLayoutService } from '@flowgram.ai/free-auto-layout-plugin';
+} from '@flowgram-vue/free-lines-plugin';
+import { AutoLayoutService } from '@flowgram-vue/free-auto-layout-plugin';
 
 import { WorkflowAutoLayoutTool } from '../src/tools';
 import {

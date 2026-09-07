@@ -4,12 +4,12 @@
  */
 
 import { interfaces } from 'inversify';
-import { bindContributions } from '@flowgram.ai/utils';
-import { HistoryContainerModule, OperationService } from '@flowgram.ai/history';
-import { OperationContribution } from '@flowgram.ai/history';
-import { FlowOperationBaseService } from '@flowgram.ai/document';
-import { FlowDocument } from '@flowgram.ai/document';
-import { definePluginCreator } from '@flowgram.ai/core';
+import { bindContributions } from '@flowgram-vue/utils';
+import { HistoryContainerModule, OperationService } from '@flowgram-vue/history';
+import { OperationContribution } from '@flowgram-vue/history';
+import { FlowOperationBaseService } from '@flowgram-vue/document';
+import { FlowDocument } from '@flowgram-vue/document';
+import { definePluginCreator } from '@flowgram-vue/core';
 
 import { FixedHistoryPluginOptions } from './types';
 import { FixedHistoryService } from './services/fixed-history-service';

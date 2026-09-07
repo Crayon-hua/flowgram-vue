@@ -9,8 +9,8 @@ import {
   type PlaygroundInteractiveType,
   useConfigEntity,
   usePlayground,
-} from '@flowgram.ai/core';
-import { DisposableCollection } from '@flowgram.ai/utils';
+} from '@flowgram-vue/core';
+import { DisposableCollection } from '@flowgram-vue/utils';
 import { computed, onBeforeUnmount, reactive, ref, watch } from 'vue';
 
 export interface PlaygroundToolsPropsType {

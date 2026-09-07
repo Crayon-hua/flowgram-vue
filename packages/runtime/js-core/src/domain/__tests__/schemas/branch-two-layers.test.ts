@@ -4,7 +4,7 @@
  */
 
 import { describe, expect, it } from 'vitest';
-import { IContainer, IEngine, WorkflowStatus } from '@flowgram.ai/runtime-interface';
+import { IContainer, IEngine, WorkflowStatus } from '@flowgram-vue/runtime-interface';
 
 import { WorkflowRuntimeContainer } from '../../container';
 import { TestSchemas } from '.';

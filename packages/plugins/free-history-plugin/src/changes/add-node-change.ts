@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowDocument, type WorkflowNodeJSON } from '@flowgram.ai/free-layout-core';
-import { WorkflowContentChangeType } from '@flowgram.ai/free-layout-core';
-import { type FlowNodeEntity } from '@flowgram.ai/document';
+import { WorkflowDocument, type WorkflowNodeJSON } from '@flowgram-vue/free-layout-core';
+import { WorkflowContentChangeType } from '@flowgram-vue/free-layout-core';
+import { type FlowNodeEntity } from '@flowgram-vue/document';
 
 import {
   type AddWorkflowNodeOperation,

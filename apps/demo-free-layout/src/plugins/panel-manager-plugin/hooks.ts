@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { usePanelManager } from '@flowgram.ai/panel-manager-plugin';
+import { usePanelManager } from '@flowgram-vue/panel-manager-plugin';
 
 import type { NodeFormPanelProps } from '../../components/sidebar/node-form-panel';
 import { PanelType } from './constants';

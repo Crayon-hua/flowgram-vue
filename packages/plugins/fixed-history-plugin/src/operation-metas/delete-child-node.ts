@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeEntity, OperationType } from '@flowgram.ai/document';
-import { AddOrDeleteChildNodeValue } from '@flowgram.ai/document';
-import { PluginContext } from '@flowgram.ai/core';
-import { OperationMeta } from '@flowgram.ai/history';
+import { FlowNodeEntity, OperationType } from '@flowgram-vue/document';
+import { AddOrDeleteChildNodeValue } from '@flowgram-vue/document';
+import { PluginContext } from '@flowgram-vue/core';
+import { OperationMeta } from '@flowgram-vue/history';
 
 import { FixedHistoryConfig } from '../fixed-history-config';
 import { baseOperationMeta } from './base';

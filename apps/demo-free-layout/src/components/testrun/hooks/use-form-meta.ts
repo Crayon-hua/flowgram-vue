@@ -6,8 +6,8 @@
 import { useCallback, useEffect, useMemo, useState } from '@/vue-hooks';
 
 
-import { useService, WorkflowDocument } from '@flowgram.ai/free-layout-editor';
-import { IJsonSchema, JsonSchemaBasicType } from '@flowgram.ai/form-materials';
+import { useService, WorkflowDocument } from '@flowgram-vue/free-layout-editor';
+import { IJsonSchema, JsonSchemaBasicType } from '@flowgram-vue/form-materials';
 
 import { TestRunFormMetaItem } from '../testrun-form/type';
 import { WorkflowNodeType } from '../../../nodes';

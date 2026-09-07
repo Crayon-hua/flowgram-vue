@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IPoint, Point } from '@flowgram.ai/utils';
+import { IPoint, Point } from '@flowgram-vue/utils';
 import {
   type FlowNodeTransitionData,
   FlowTransitionLineEnum,
@@ -12,7 +12,7 @@ import {
   type FlowTransitionLine,
   type FlowTransitionLabel,
   getDefaultSpacing,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { RENDER_SLOT_COLLAPSE_KEY, SlotSpacingKey, SLOT_START_DISTANCE } from '../constants';
 import { getDisplayFirstChildTransform } from './node';

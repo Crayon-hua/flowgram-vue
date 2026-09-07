@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type IJsonSchema } from '@flowgram.ai/json-schema';
+import { type IJsonSchema } from '@flowgram-vue/json-schema';
 
 export interface ConditionOpConfig {
   label: string;

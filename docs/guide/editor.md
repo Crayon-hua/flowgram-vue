@@ -1,13 +1,13 @@
 # 编辑器
 
-自由布局用 `@flowgram.ai/free-layout-editor`，固定布局用 `@flowgram.ai/fixed-layout-editor`。两者都基于 `@flowgram.ai/editor` 与 `@flowgram.ai/playground-vue`。
+自由布局用 `@flowgram-vue/free-layout-editor`，固定布局用 `@flowgram-vue/fixed-layout-editor`。两者都基于 `@flowgram-vue/editor` 与 `@flowgram-vue/playground-vue`。
 
 ## 自由布局
 
 ```vue
 <script setup lang="ts">
-import { EditorRenderer, FreeLayoutEditorProvider } from '@flowgram.ai/free-layout-editor'
-import '@flowgram.ai/free-layout-editor/index.css'
+import { EditorRenderer, FreeLayoutEditorProvider } from '@flowgram-vue/free-layout-editor'
+import '@flowgram-vue/free-layout-editor/index.css'
 </script>
 
 <template>
@@ -35,8 +35,8 @@ import '@flowgram.ai/free-layout-editor/index.css'
 
 ```vue
 <script setup lang="ts">
-import { EditorRenderer, FixedLayoutEditorProvider } from '@flowgram.ai/fixed-layout-editor'
-import '@flowgram.ai/fixed-layout-editor/index.css'
+import { EditorRenderer, FixedLayoutEditorProvider } from '@flowgram-vue/fixed-layout-editor'
+import '@flowgram-vue/fixed-layout-editor/index.css'
 </script>
 
 <template>
@@ -51,7 +51,7 @@ import '@flowgram.ai/fixed-layout-editor/index.css'
 ## 样式
 
 ```ts
-import '@flowgram.ai/free-layout-editor/index.css'
+import '@flowgram-vue/free-layout-editor/index.css'
 ```
 
-固定布局对应 `@flowgram.ai/fixed-layout-editor/index.css`。
+固定布局对应 `@flowgram-vue/fixed-layout-editor/index.css`。

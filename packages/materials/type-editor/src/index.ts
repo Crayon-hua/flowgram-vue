@@ -11,5 +11,5 @@ export { columnConfigs as typeEditorColumnConfigs } from './components/type-edit
 export * from './components';
 export * from './services/type-editor-service';
 export * from './services/type-registry-manager';
-export * from '@flowgram.ai/json-schema';
+export * from '@flowgram-vue/json-schema';
 export * from './preset';

@@ -5,7 +5,7 @@
 
 import { onBeforeUnmount } from 'vue';
 
-import { Disposable } from '@flowgram.ai/utils';
+import { Disposable } from '@flowgram-vue/utils';
 
 import { ConfigEntity, EntityManager, EntityRegistry } from '../common';
 import { useRefresh } from './use-refresh';

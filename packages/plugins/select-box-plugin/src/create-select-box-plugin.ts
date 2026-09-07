@@ -9,8 +9,8 @@ import {
   FlowSelectorBoxLayer,
   FlowSelectorBoxOptions,
   type SelectorBoxPopoverProps,
-} from '@flowgram.ai/renderer';
-import { definePluginCreator } from '@flowgram.ai/core';
+} from '@flowgram-vue/renderer';
+import { definePluginCreator } from '@flowgram-vue/core';
 
 // import { SelectorBounds } from './selector-bounds';
 

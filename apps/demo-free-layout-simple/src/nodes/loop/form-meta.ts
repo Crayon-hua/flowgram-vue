@@ -4,9 +4,9 @@
  */
 import { Fragment, h } from 'vue';
 
-import { Field } from '@flowgram.ai/form';
-import type { FieldRenderProps } from '@flowgram.ai/form';
-import { SubCanvasRender } from '@flowgram.ai/free-container-plugin';
+import { Field } from '@flowgram-vue/form';
+import type { FieldRenderProps } from '@flowgram-vue/form';
+import { SubCanvasRender } from '@flowgram-vue/free-container-plugin';
 
 const formHeight = 48;
 

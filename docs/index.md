@@ -11,7 +11,7 @@ hero:
       link: /guide/getting-started
     - theme: alt
       text: GitHub
-      link: https://github.com/bytedance/flowgram.ai
+      link: https://github.com/Crayon-hua/flowgram-vue
     - theme: alt
       text: 示例
       link: /examples/

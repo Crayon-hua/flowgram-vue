@@ -11,7 +11,7 @@ import {
   DisposableCollection,
   type DOMCache,
   domUtils,
-} from '@flowgram.ai/utils';
+} from '@flowgram-vue/utils';
 
 // import { Adsorber } from '../utils/adsorber';
 // import { PlaygroundDrag, type PlaygroundDragEntitiesOpts } from '../utils';
@@ -23,7 +23,7 @@ import {
   PlaygroundContext,
   type PositionSchema,
 } from '../../common';
-// import { SelectionService } from '@flowgram.ai/application-common';
+// import { SelectionService } from '@flowgram-vue/application-common';
 import { type PlaygroundConfigEntity } from './config';
 
 export interface LayerOptions {}

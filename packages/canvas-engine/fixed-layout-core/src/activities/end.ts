@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeBaseType, type FlowNodeRegistry } from '@flowgram.ai/document';
+import { FlowNodeBaseType, type FlowNodeRegistry } from '@flowgram-vue/document';
 
 /**
  * 结束节点

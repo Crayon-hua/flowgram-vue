@@ -5,8 +5,8 @@
 
 import { computed, defineComponent, h } from 'vue';
 
-import { FlowNodeVariableData, ScopeProvider } from '@flowgram.ai/variable-plugin';
-import { useEntityFromContext } from '@flowgram.ai/core';
+import { FlowNodeVariableData, ScopeProvider } from '@flowgram-vue/variable-plugin';
+import { useEntityFromContext } from '@flowgram-vue/core';
 
 /**
  * PublicScopeProvider provides the public scope to its children via provide/inject.

@@ -17,11 +17,15 @@ These exist in `flowgram.ai-main` and have **no** package in this repo.
 
 Semi (`@douyinfe/semi-ui`, `@douyinfe/semi-icons`) is not a dependency. Kernel never needed it. Materials and demos use native HTML + CSS. `packages/materials/fixed-semi-materials` **is** ported with Semi stripped (path kept; optional later rename to `fixed-vue-materials`).
 
+## npm scope
+
+Publishable packages use **`@flowgram-vue/*` at `0.2.0+`**. Do not publish onto the official React `@flowgram.ai/*` names. Pack/publish with **pnpm** so `publishConfig.exports` points at `dist/` and `workspace:*` is rewritten to `0.2.0`.
+
 ## Completed replacements
 
 | Source | This repo |
 | --- | --- |
-| `packages/client/playground-react` (`@flowgram.ai/playground-react`) | `packages/client/playground-vue` (`@flowgram.ai/playground-vue`) |
+| `packages/client/playground-react` (`@flowgram.ai/playground-react`) | `packages/client/playground-vue` (`@flowgram-vue/playground-vue`) |
 | `apps/demo-nextjs` | `apps/demo-nuxt` (still no component library) |
 | `apps/docs` (Rspress) | `docs/` (VitePress) |
 | `coze-editor` React bindings (`@coze-editor/editor/react`) | Monaco + Vue wrapper; public API aligned with the source package |
@@ -31,7 +35,7 @@ Semi (`@douyinfe/semi-ui`, `@douyinfe/semi-icons`) is not a dependency. Kernel n
 
 ## Completed (ported in place)
 
-Same folder and `@flowgram.ai/*` name as the source, welded off React:
+Same folder as the source; npm name is `@flowgram-vue/<pkg>` (source was `@flowgram.ai/<pkg>`), welded off React:
 
 - `packages/canvas-engine/{core,document,renderer,fixed-layout-core,free-layout-core}`
 - `packages/node-engine/{node,form,form-core}`

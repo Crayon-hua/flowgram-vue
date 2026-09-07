@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { definePluginCreator, PluginContext } from '@flowgram.ai/core';
+import { definePluginCreator, PluginContext } from '@flowgram-vue/core';
 
 import { Operation, OperationService } from './operation';
 import { HistoryContainerModule } from './history-container-module';

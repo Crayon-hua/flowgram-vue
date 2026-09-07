@@ -3,4 +3,4 @@
  * SPDX-License-Identifier: MIT
  */
 
-export { PlaygroundVueRenderer as EditorRenderer } from '@flowgram.ai/core';
+export { PlaygroundVueRenderer as EditorRenderer } from '@flowgram-vue/core';

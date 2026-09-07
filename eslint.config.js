@@ -1,1 +1,1 @@
-export { default } from '@flowgram.ai/eslint-config';
+export { default } from '@flowgram-vue/eslint-config';

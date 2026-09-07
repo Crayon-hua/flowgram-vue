@@ -1,12 +1,12 @@
 <script setup lang="ts">
-import { Command, PlaygroundVue, PlaygroundVueContent } from '@flowgram.ai/playground-vue';
-import type { PlaygroundVueProps } from '@flowgram.ai/playground-vue';
+import { Command, PlaygroundVue, PlaygroundVueContent } from '@flowgram-vue/playground-vue';
+import type { PlaygroundVueProps } from '@flowgram-vue/playground-vue';
 
 import DragableCard from './components/dragable-card.vue';
 import PlaygroundTools from './components/playground-tools.vue';
 import StaticCard from './components/static-card.vue';
 
-import '@flowgram.ai/playground-vue/index.css';
+import '@flowgram-vue/playground-vue/index.css';
 
 defineProps<{ className?: string }>();
 

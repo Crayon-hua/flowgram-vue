@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { EditorRenderer, FreeLayoutEditorProvider } from '@flowgram.ai/free-layout-editor';
-import '@flowgram.ai/free-layout-editor/index.css';
+import { EditorRenderer, FreeLayoutEditorProvider } from '@flowgram-vue/free-layout-editor';
+import '@flowgram-vue/free-layout-editor/index.css';
 
 import { useEditorProps } from './composables/use-editor-props';
 

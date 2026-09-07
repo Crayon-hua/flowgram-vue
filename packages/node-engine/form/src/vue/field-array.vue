@@ -5,8 +5,8 @@
  */
 import { defineComponent, h, onBeforeUnmount, provide, type PropType, type VNode } from 'vue';
 import { isFunction } from 'lodash-es';
-import { DisposableCollection, useRefresh } from '@flowgram.ai/utils';
-import { useReadonlyReactiveState } from '@flowgram.ai/reactive';
+import { DisposableCollection, useRefresh } from '@flowgram-vue/utils';
+import { useReadonlyReactiveState } from '@flowgram-vue/reactive';
 
 import {
   FieldArrayRenderProps,

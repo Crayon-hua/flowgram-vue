@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 
-import { BlurInput } from '@flowgram.ai/form-materials';
+import { BlurInput } from '@flowgram-vue/form-materials';
 
 const blurValue = ref('hello materials');
 </script>
@@ -12,7 +12,7 @@ const blurValue = ref('hello materials');
       <h1>form-materials gallery</h1>
       <p>
         Replaces Storybook + Semi. This Vite Vue page shows native CSS materials from
-        <code>@flowgram.ai/form-materials</code>.
+        <code>@flowgram-vue/form-materials</code>.
       </p>
     </header>
 

@@ -5,12 +5,12 @@
  */
 import { computed, type CSSProperties } from 'vue';
 import clx from 'clsx';
-import { WorkflowPortRender } from '@flowgram.ai/free-lines-plugin';
+import { WorkflowPortRender } from '@flowgram-vue/free-lines-plugin';
 import {
   type WorkflowNodeEntity,
   useNodeRender,
   type WorkflowPortEntity,
-} from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/free-layout-core';
 
 defineOptions({ name: 'WorkflowNodeRenderer' });
 

@@ -4,7 +4,7 @@
  */
 
 import { beforeEach, describe, expect, it } from 'vitest';
-import { IContainer, IEngine, IExecutor, WorkflowStatus } from '@flowgram.ai/runtime-interface';
+import { IContainer, IEngine, IExecutor, WorkflowStatus } from '@flowgram-vue/runtime-interface';
 
 import { LLMExecutor } from '../../../nodes/llm';
 import { snapshotsToVOData } from '../utils';

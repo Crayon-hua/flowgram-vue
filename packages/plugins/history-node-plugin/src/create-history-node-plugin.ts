@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowDocument } from '@flowgram.ai/document';
-import { bindContributions, definePluginCreator } from '@flowgram.ai/core';
-import { HistoryContainerModule, HistoryService, OperationContribution } from '@flowgram.ai/history';
+import { FlowDocument } from '@flowgram-vue/document';
+import { bindContributions, definePluginCreator } from '@flowgram-vue/core';
+import { HistoryContainerModule, HistoryService, OperationContribution } from '@flowgram-vue/history';
 
 import { attachFormValuesChange, getFormModelV2 } from './utils';
 import { HistoryNodeRegisters } from './history-node-registers';

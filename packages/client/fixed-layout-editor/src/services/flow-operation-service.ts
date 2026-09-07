@@ -13,7 +13,7 @@ import {
   FormModel,
   FormModelV2,
   isFormModelV2,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { FlowOperationService } from '../types';
 

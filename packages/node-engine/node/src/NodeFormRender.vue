@@ -5,7 +5,7 @@
  */
 import { defineComponent, h, type PropType } from 'vue';
 
-import { Form } from '@flowgram.ai/form';
+import { Form } from '@flowgram-vue/form';
 
 import { FormModelV2 } from './form-model-v2';
 

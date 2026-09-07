@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowNodeEntity } from '@flowgram.ai/free-layout-core';
-import { FlowNodeBaseType } from '@flowgram.ai/document';
+import { WorkflowNodeEntity } from '@flowgram-vue/free-layout-core';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
 
 import type {
   GetFollowNode,

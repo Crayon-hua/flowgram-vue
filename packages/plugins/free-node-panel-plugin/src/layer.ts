@@ -5,15 +5,15 @@
 
 import { defineComponent, Fragment, h, provide, type Component, type VNodeChild } from 'vue';
 import { inject } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
-import { nanoid } from '@flowgram.ai/free-layout-core';
+import { domUtils } from '@flowgram-vue/utils';
+import { nanoid } from '@flowgram-vue/free-layout-core';
 import {
   Layer,
   Playground,
   PlaygroundContainerFactory,
   PlaygroundVueContainerKey,
   PlaygroundVueRefKey,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import type {
   CallNodePanelParams,

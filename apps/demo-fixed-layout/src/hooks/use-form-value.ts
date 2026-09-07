@@ -5,7 +5,7 @@
 
 
 import { useEffect, useState } from '@/vue-hooks';
-import { FlowNodeEntity, FlowNodeFormData, FormModelV2 } from '@flowgram.ai/fixed-layout-editor';
+import { FlowNodeEntity, FlowNodeFormData, FormModelV2 } from '@flowgram-vue/fixed-layout-editor';
 
 export const useFormValue = <T = unknown>(params: {
   node?: FlowNodeEntity;

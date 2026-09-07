@@ -3,7 +3,7 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vitepress'
 
 const root = dirname(fileURLToPath(import.meta.url))
-const github = 'https://github.com/bytedance/flowgram.ai'
+const github = 'https://github.com/Crayon-hua/flowgram-vue'
 
 const zhNav = [
   { text: '指引', link: '/guide/getting-started' },

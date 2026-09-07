@@ -1,17 +1,17 @@
 # 脚手架
 
-用 `@flowgram.ai/create-app` 生成可运行的 Vue 3 + Vite 工程。
+用 `@flowgram-vue/create-app` 生成可运行的 Vue 3 + Vite 工程。
 
 ## 创建
 
 ```bash
-pnpm dlx @flowgram.ai/create-app@latest
+pnpm dlx @flowgram-vue/create-app@latest
 ```
 
 或指定模板：
 
 ```bash
-pnpm dlx @flowgram.ai/create-app@latest free-layout
+pnpm dlx @flowgram-vue/create-app@latest free-layout
 ```
 
 合法模板名：`free-layout`、`fixed-layout`、`vite`、`playground`。

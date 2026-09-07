@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Emitter } from '@flowgram.ai/utils';
+import { Emitter } from '@flowgram-vue/utils';
 
 interface Payload<T> {
   origin?: T;

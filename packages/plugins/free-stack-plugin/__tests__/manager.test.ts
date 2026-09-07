@@ -11,14 +11,14 @@ import {
   WorkflowDocument,
   WorkflowHoverService,
   WorkflowSelectService,
-} from '@flowgram.ai/free-layout-core';
-import { FlowNodeRenderData } from '@flowgram.ai/document';
+} from '@flowgram-vue/free-layout-core';
+import { FlowNodeRenderData } from '@flowgram-vue/document';
 import {
   EntityManager,
   PipelineRegistry,
   PipelineRenderer,
   PlaygroundConfigEntity,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { StackingContextManager } from '../src/manager';
 import { createWorkflowContainer, workflowJSON } from './utils.mock';

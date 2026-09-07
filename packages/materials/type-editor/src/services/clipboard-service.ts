@@ -4,7 +4,7 @@
  */
 
 import { injectable } from 'inversify';
-import { Event, Emitter } from '@flowgram.ai/utils';
+import { Event, Emitter } from '@flowgram-vue/utils';
 
 @injectable()
 export class ClipboardService {

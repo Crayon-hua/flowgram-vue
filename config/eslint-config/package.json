@@ -1,6 +1,6 @@
 {
-  "name": "@flowgram.ai/eslint-config",
-  "version": "0.1.8",
+  "name": "@flowgram-vue/eslint-config",
+  "version": "0.2.0",
   "description": "Shared ESLint flat config for FlowGram.vue (Vue 3, 2-space, semicolons)",
   "license": "MIT",
   "type": "module",
@@ -29,13 +29,14 @@
     "vue-eslint-parser": "^10.2.0"
   },
   "devDependencies": {
-    "@flowgram.ai/ts-config": "workspace:*",
+    "@flowgram-vue/ts-config": "workspace:*",
     "typescript": "^5.8.3"
   },
   "peerDependencies": {
     "eslint": "^9.0.0"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }

@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { HistoryContainerModule, OperationContribution } from '@flowgram.ai/history';
-import { bindContributions, definePluginCreator } from '@flowgram.ai/core';
+import { HistoryContainerModule, OperationContribution } from '@flowgram-vue/history';
+import { bindContributions, definePluginCreator } from '@flowgram-vue/core';
 
 import { type FreeHistoryPluginOptions } from './types';
 import { HistoryEntityManager } from './history-entity-manager';

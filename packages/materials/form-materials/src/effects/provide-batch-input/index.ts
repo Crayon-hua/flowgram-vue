@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { ASTFactory } from '@flowgram.ai/variable-core';
-import { createEffectFromVariableProvider } from '@flowgram.ai/node-variable-plugin';
-import { type FlowNodeRegistry } from '@flowgram.ai/document';
-import { type EffectOptions } from '@flowgram.ai/node';
+import { ASTFactory } from '@flowgram-vue/variable-core';
+import { createEffectFromVariableProvider } from '@flowgram-vue/node-variable-plugin';
+import { type FlowNodeRegistry } from '@flowgram-vue/document';
+import { type EffectOptions } from '@flowgram-vue/node';
 
 import { IFlowRefValue } from '@/shared';
 

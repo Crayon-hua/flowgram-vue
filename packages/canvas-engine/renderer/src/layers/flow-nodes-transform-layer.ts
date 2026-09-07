@@ -4,14 +4,14 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { Cache, type Disposable, domUtils } from '@flowgram.ai/utils';
+import { Cache, type Disposable, domUtils } from '@flowgram-vue/utils';
 import {
   FlowDocument,
   FlowDocumentTransformerEntity,
   FlowNodeEntity,
   FlowNodeTransformData,
-} from '@flowgram.ai/document';
-import { Layer, observeEntity, observeEntityDatas } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { Layer, observeEntity, observeEntityDatas } from '@flowgram-vue/core';
 // import { throttle } from 'lodash-es'
 
 import { FlowRendererResizeObserver } from '../flow-renderer-resize-observer';

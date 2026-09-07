@@ -12,7 +12,7 @@ import {
   IPort,
   NodeVariable,
   WorkflowPortType,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { traverseNodes } from '../../../../infrastructure';
 

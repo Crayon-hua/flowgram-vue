@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Compare, Disposable, domUtils, Emitter } from '@flowgram.ai/utils';
-import { EntityData } from '@flowgram.ai/core';
+import { Compare, Disposable, domUtils, Emitter } from '@flowgram-vue/utils';
+import { EntityData } from '@flowgram-vue/core';
 
 import { FlowNodeBaseType } from '../typings';
 import type { FlowNodeEntity } from '../entities';

@@ -5,9 +5,9 @@
 
 import { cloneDeep } from 'lodash-es';
 import { inject, injectable } from 'inversify';
-import { Disposable, Emitter } from '@flowgram.ai/utils';
-import { FlowNodeFormData, FormModel } from '@flowgram.ai/form-core';
-import { FlowDocument } from '@flowgram.ai/document';
+import { Disposable, Emitter } from '@flowgram-vue/utils';
+import { FlowNodeFormData, FormModel } from '@flowgram-vue/form-core';
+import { FlowDocument } from '@flowgram-vue/document';
 
 @injectable()
 export class FixedHistoryFormDataService implements Disposable {

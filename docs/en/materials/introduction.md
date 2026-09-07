@@ -1,21 +1,21 @@
 # Materials
 
-`@flowgram.ai/form-materials` ships variable selectors, condition rows, assigns, JSON Schema editors, and code/prompt editors as **Vue SFCs + native HTML/CSS**. No Antd or Semi.
+`@flowgram-vue/form-materials` ships variable selectors, condition rows, assigns, JSON Schema editors, and code/prompt editors as **Vue SFCs + native HTML/CSS**. No Antd or Semi.
 
 ## From the package
 
 ```bash
-pnpm add @flowgram.ai/form-materials
+pnpm add @flowgram-vue/form-materials
 ```
 
 ```ts
-import { VariableSelector, JsonSchemaEditor } from '@flowgram.ai/form-materials'
+import { VariableSelector, JsonSchemaEditor } from '@flowgram-vue/form-materials'
 ```
 
 ## Copy sources
 
 ```bash
-pnpm dlx @flowgram.ai/cli@latest materials
+pnpm dlx @flowgram-vue/cli@latest materials
 ```
 
 See [CLI](/en/guide/cli).

@@ -13,8 +13,8 @@ import {
   type VNode,
 } from 'vue';
 import { isFunction } from 'lodash-es';
-import { DisposableCollection, useRefresh } from '@flowgram.ai/utils';
-import { useReadonlyReactiveState } from '@flowgram.ai/reactive';
+import { DisposableCollection, useRefresh } from '@flowgram-vue/utils';
+import { useReadonlyReactiveState } from '@flowgram-vue/reactive';
 
 import { toField, toFieldState } from '../core/to-field';
 import { FieldModelState, FieldName, FieldRenderProps } from '../types/field';

@@ -20,7 +20,7 @@ import {
   WorkflowNodeMeta,
   WorkflowSelectService,
   Playground,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 import { WorkflowClipboardData, WorkflowClipboardRect } from '../type';
 import { FlowCommandId, WorkflowClipboardDataID } from '../constants';

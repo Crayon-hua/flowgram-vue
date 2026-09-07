@@ -5,8 +5,8 @@
 
 import { onBeforeUnmount, ref } from 'vue';
 
-import { useCurrentEntity } from '@flowgram.ai/free-layout-core';
-import { useService } from '@flowgram.ai/core';
+import { useCurrentEntity } from '@flowgram-vue/free-layout-core';
+import { useService } from '@flowgram-vue/core';
 
 import { NodeIntoContainerService, NodeIntoContainerType } from '../../../node-into-container';
 import { TipsGlobalStore } from './global-store';

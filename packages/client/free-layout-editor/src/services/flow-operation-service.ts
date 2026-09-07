@@ -4,7 +4,7 @@
  */
 
 import { injectable } from 'inversify';
-import { WorkflowOperationBaseServiceImpl } from '@flowgram.ai/free-layout-core';
+import { WorkflowOperationBaseServiceImpl } from '@flowgram-vue/free-layout-core';
 
 import { WorkflowOperationService } from '../types';
 

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { INode } from '@flowgram.ai/runtime-interface';
+import { INode } from '@flowgram-vue/runtime-interface';
 
 /**
  * Generic function to traverse a node graph

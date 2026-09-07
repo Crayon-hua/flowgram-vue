@@ -5,16 +5,16 @@
 
 import { inject, onBeforeUnmount, ref } from 'vue';
 
-import { useObserve } from '@flowgram.ai/reactive';
-import { getNodeForm } from '@flowgram.ai/node';
-import { FlowNodeRenderData } from '@flowgram.ai/document';
+import { useObserve } from '@flowgram-vue/reactive';
+import { getNodeForm } from '@flowgram-vue/node';
+import { FlowNodeRenderData } from '@flowgram-vue/document';
 import {
   MouseTouchEvent,
   PlaygroundEntityContextKey,
   useListenEvents,
   useRefresh,
   useService,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { WorkflowDragService, WorkflowSelectService } from '../service';
 import { type WorkflowNodeEntity } from '../entities';

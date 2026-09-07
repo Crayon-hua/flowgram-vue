@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { usePlayground, usePlaygroundDrag } from '@flowgram.ai/playground-vue';
+import { usePlayground, usePlaygroundDrag } from '@flowgram-vue/playground-vue';
 import { ref } from 'vue';
 
 const pos = ref({ x: 100, y: 50 });

@@ -6,7 +6,7 @@
 import type { StoreApi } from 'zustand';
 import { nanoid } from 'nanoid';
 import { injectable, interfaces } from 'inversify';
-import { Emitter } from '@flowgram.ai/utils';
+import { Emitter } from '@flowgram-vue/utils';
 
 import { Tap } from './tap';
 import type { TestRunPipelinePlugin } from './plugin';

@@ -5,7 +5,7 @@
  */
 
 import { computed } from 'vue';
-import { Editor, Placeholder, Renderer } from '@flowgram.ai/coze-editor';
+import { Editor, Placeholder, Renderer } from '@flowgram-vue/coze-editor';
 
 import type { CodeEditorPropsType } from './types';
 

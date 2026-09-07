@@ -4,9 +4,9 @@
  *
  * Re-export json-schema public types/runtime without `container-module.ts`.
  * That file currently fails `tsc` (inversify `bind().to()` variance) in
- * `@flowgram.ai/json-schema`; importing the package barrel would fail this
+ * `@flowgram-vue/json-schema`; importing the package barrel would fail this
  * package's ts-check. Consumers that need `jsonSchemaContainerModule` should
- * import it from `@flowgram.ai/json-schema` directly after that package is fixed.
+ * import it from `@flowgram-vue/json-schema` directly after that package is fixed.
  */
 
 export * from '../../../variable-engine/json-schema/src/json-schema';

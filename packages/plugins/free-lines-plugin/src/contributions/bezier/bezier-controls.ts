@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type IPoint } from '@flowgram.ai/utils';
-import { LinePoint, LinePointLocation } from '@flowgram.ai/free-layout-core';
+import { type IPoint } from '@flowgram-vue/utils';
+import { LinePoint, LinePointLocation } from '@flowgram-vue/free-layout-core';
 
 /**
  * Fork from: https://github.com/xyflow/xyflow/blob/main/packages/system/src/utils/edges/bezier-edge.ts

@@ -10,7 +10,7 @@ import {
   InvokeParams,
   IJsonSchema,
   FlowGramNode,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { JSONSchemaValidator } from '../../infrastructure';
 import { cycleDetection, edgeSourceTargetExist, startEndNode, schemaFormat } from './validators';

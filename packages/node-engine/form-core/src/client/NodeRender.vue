@@ -5,8 +5,8 @@
  */
 import { defineComponent, h, onBeforeUnmount, provide, type PropType } from 'vue';
 
-import { PlaygroundContext, useRefresh, useService, PluginContext } from '@flowgram.ai/core';
-import type { FlowNodeEntity } from '@flowgram.ai/document';
+import { PlaygroundContext, useRefresh, useService, PluginContext } from '@flowgram-vue/core';
+import type { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { NodeEngineVueContextKey } from '../node-vue/context/node-engine-vue-context';
 import { useNodeEngineContext } from '../node-vue';

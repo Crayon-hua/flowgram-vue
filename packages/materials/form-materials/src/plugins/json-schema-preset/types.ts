@@ -7,7 +7,7 @@ import type { Component } from 'vue';
 import {
   type IJsonSchema,
   JsonSchemaTypeRegistry as OriginJsonSchemaTypeRegistry,
-} from '@flowgram.ai/json-schema';
+} from '@flowgram-vue/json-schema';
 
 import { IConditionRule, IConditionRuleFactory } from '@/components/condition-context/types';
 

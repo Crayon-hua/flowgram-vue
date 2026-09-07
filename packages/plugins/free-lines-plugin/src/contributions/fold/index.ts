@@ -3,14 +3,14 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IPoint, Rectangle } from '@flowgram.ai/utils';
+import { IPoint, Rectangle } from '@flowgram-vue/utils';
 import {
   WorkflowLineEntity,
   WorkflowLineRenderContribution,
   LinePoint,
   LineCenterPoint,
-} from '@flowgram.ai/free-layout-core';
-import { LineType } from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/free-layout-core';
+import { LineType } from '@flowgram-vue/free-layout-core';
 
 import { posWithShrink, toRelative } from '../utils';
 import { FoldLine } from './fold-line';

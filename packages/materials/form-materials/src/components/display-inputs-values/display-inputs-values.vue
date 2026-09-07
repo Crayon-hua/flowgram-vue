@@ -6,7 +6,7 @@
 
 import { computed } from 'vue';
 import { isPlainObject } from 'lodash-es';
-import { useScopeAvailable } from '@flowgram.ai/variable-core';
+import { useScopeAvailable } from '@flowgram-vue/variable-core';
 
 import { type IInputsValues } from '@/shared/flow-value';
 import { FlowValueUtils } from '@/shared';

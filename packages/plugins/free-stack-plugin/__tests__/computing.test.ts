@@ -11,8 +11,8 @@ import {
   WorkflowLineEntity,
   WorkflowLinesManager,
   WorkflowSelectService,
-} from '@flowgram.ai/free-layout-core';
-import { EntityManager } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { EntityManager } from '@flowgram-vue/core';
 
 import { StackingComputing } from '../src/stacking-computing';
 import { StackingContextManager } from '../src/manager';

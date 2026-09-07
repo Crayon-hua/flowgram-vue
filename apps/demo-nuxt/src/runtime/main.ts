@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { WorkflowJSON } from '@flowgram.ai/free-layout-core';
+import type { WorkflowJSON } from '@flowgram-vue/free-layout-core';
 
 import { WorkflowRuntimeModel } from './models';
 

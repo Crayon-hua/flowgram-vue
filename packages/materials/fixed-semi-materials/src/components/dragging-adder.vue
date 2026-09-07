@@ -4,9 +4,9 @@
  * SPDX-License-Identifier: MIT
  */
 import { computed } from 'vue';
-import { usePlayground } from '@flowgram.ai/core';
-import { FlowDragLayer } from '@flowgram.ai/renderer';
-import type { FlowNodeEntity } from '@flowgram.ai/document';
+import { usePlayground } from '@flowgram-vue/core';
+import { FlowDragLayer } from '@flowgram-vue/renderer';
+import type { FlowNodeEntity } from '@flowgram-vue/document';
 
 defineOptions({ name: 'DraggingAdder' });
 

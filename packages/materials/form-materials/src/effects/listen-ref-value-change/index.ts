@@ -3,14 +3,14 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { BaseVariableField } from '@flowgram.ai/variable-core';
-import { getNodeScope } from '@flowgram.ai/variable-layout';
+import { BaseVariableField } from '@flowgram-vue/variable-core';
+import { getNodeScope } from '@flowgram-vue/variable-layout';
 import {
   DataEvent,
   type Effect,
   type EffectFuncProps,
   type EffectOptions,
-} from '@flowgram.ai/node';
+} from '@flowgram-vue/node';
 
 import { IFlowRefValue } from '@/shared';
 

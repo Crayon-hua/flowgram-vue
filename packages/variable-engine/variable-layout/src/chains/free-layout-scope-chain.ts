@@ -4,15 +4,15 @@
  */
 
 import { inject, optional, postConstruct } from 'inversify';
-import { Scope, ScopeChain } from '@flowgram.ai/variable-core';
-import { WorkflowNodeLinesData, WorkflowNodeMeta } from '@flowgram.ai/free-layout-core';
+import { Scope, ScopeChain } from '@flowgram-vue/variable-core';
+import { WorkflowNodeLinesData, WorkflowNodeMeta } from '@flowgram-vue/free-layout-core';
 import {
   FlowNodeEntity,
   FlowDocument,
   FlowVirtualTree,
   FlowNodeBaseType,
-} from '@flowgram.ai/document';
-import { EntityManager } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { EntityManager } from '@flowgram-vue/core';
 
 import { VariableChainConfig } from '../variable-chain-config';
 import { FlowNodeScope, FlowNodeScopeTypeEnum } from '../types';

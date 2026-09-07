@@ -4,9 +4,9 @@
  */
 
 import { find, mergeWith } from 'lodash-es';
-import { FormFeedback, FormPathService } from '@flowgram.ai/form-core';
-import type { FieldError, FieldWarning, FormValidateReturn } from '@flowgram.ai/form';
-import { type FieldModel, FieldName } from '@flowgram.ai/form';
+import { FormFeedback, FormPathService } from '@flowgram-vue/form-core';
+import type { FieldError, FieldWarning, FormValidateReturn } from '@flowgram-vue/form';
+import { type FieldModel, FieldName } from '@flowgram-vue/form';
 
 import { DataEvent, EffectOptions, EffectReturn } from './types';
 

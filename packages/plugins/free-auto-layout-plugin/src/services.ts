@@ -4,14 +4,14 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { Rectangle } from '@flowgram.ai/utils';
+import { Rectangle } from '@flowgram-vue/utils';
 import {
   WorkflowDocument,
   WorkflowLineEntity,
   WorkflowNodeEntity,
   WorkflowNodeLinesData,
-} from '@flowgram.ai/free-layout-core';
-import { Playground } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { Playground } from '@flowgram-vue/core';
 
 import { AutoLayoutOptions } from './type';
 import { LayoutConfig, LayoutEdge, LayoutNode } from './layout/type';

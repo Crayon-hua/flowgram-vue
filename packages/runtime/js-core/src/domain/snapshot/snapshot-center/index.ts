@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Snapshot, ISnapshotCenter, SnapshotData, ISnapshot } from '@flowgram.ai/runtime-interface';
+import { Snapshot, ISnapshotCenter, SnapshotData, ISnapshot } from '@flowgram-vue/runtime-interface';
 
 import { uuid } from '../../../infrastructure/utils';
 import { WorkflowRuntimeSnapshot } from '../snapshot-entity';

@@ -4,7 +4,7 @@
  */
 
 import { Subscription } from 'rxjs';
-import { Disposable } from '@flowgram.ai/utils';
+import { Disposable } from '@flowgram-vue/utils';
 
 /**
  * Convert rxjs subscription to disposable

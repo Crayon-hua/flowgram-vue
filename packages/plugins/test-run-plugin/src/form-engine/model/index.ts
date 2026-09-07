@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { ReactiveState } from '@flowgram.ai/reactive';
+import { ReactiveState } from '@flowgram-vue/reactive';
 
 import { getUniqueFieldName, mergeFieldPath } from '../utils';
 import { FormSchema, FormSchemaType, FormSchemaModelState } from '../types';

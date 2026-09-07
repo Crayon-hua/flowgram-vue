@@ -1,8 +1,8 @@
 {
-  "name": "@flowgram.ai/runtime-interface",
-  "version": "0.1.8",
+  "name": "@flowgram-vue/runtime-interface",
+  "version": "0.2.0",
   "homepage": "https://flowgram.ai/",
-  "repository": "https://github.com/bytedance/flowgram.ai",
+  "repository": "https://github.com/Crayon-hua/flowgram-vue",
   "license": "MIT",
   "type": "module",
   "exports": {
@@ -17,30 +17,42 @@
   ],
   "scripts": {
     "dev": "npm run watch",
-    "build": "npm run build:fast -- --dts-resolve",
-    "build:fast": "tsup src/index.ts --format cjs,esm --sourcemap --legacy-output",
-    "build:watch": "npm run build:fast -- --dts-resolve",
+    "build": "flowgram-build",
+    "build:fast": "flowgram-build --fast",
+    "build:watch": "flowgram-build --watch",
     "clean": "rimraf dist",
     "test": "exit 0",
     "test:cov": "exit 0",
     "ts-check": "tsc --noEmit",
     "watch": "npm run build:fast -- --dts-resolve --watch --ignore-watch dist",
     "lint": "eslint ./src --cache",
-    "lint:fix": "eslint ./src --fix"
+    "lint:fix": "eslint ./src --fix",
+    "prepack": "pnpm run build"
   },
   "dependencies": {
     "zod": "^3.24.4"
   },
   "devDependencies": {
-    "@flowgram.ai/eslint-config": "workspace:*",
-    "@flowgram.ai/ts-config": "workspace:*",
+    "@flowgram-vue/eslint-config": "workspace:*",
+    "@flowgram-vue/ts-config": "workspace:*",
     "eslint": "^9.0.0",
     "tsup": "^8.0.1",
     "typescript": "^5.8.3",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.4",
+    "@flowgram-vue/build-config": "workspace:*"
   },
   "publishConfig": {
     "access": "public",
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js",
+        "require": "./dist/index.cjs"
+      }
+    }
   }
 }

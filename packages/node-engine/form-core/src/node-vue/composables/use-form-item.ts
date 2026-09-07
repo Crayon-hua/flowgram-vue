@@ -5,8 +5,8 @@
 
 import { onBeforeUnmount } from 'vue';
 
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { useEntityFromContext, useRefresh } from '@flowgram.ai/core';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { useEntityFromContext, useRefresh } from '@flowgram-vue/core';
 
 import { FlowNodeFormData, FormModel, IFormItem } from '../../form';
 

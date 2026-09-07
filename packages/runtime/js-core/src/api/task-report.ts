@@ -8,7 +8,7 @@ import {
   TaskReportInput,
   TaskReportOutput,
   TaskReportDefine,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { WorkflowApplication } from '../application/workflow';
 

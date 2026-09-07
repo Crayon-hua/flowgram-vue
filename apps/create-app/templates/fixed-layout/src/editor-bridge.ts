@@ -19,4 +19,4 @@ export {
   useRefresh,
   useService,
   useStartDragNode,
-} from '@flowgram.ai/fixed-layout-editor';
+} from '@flowgram-vue/fixed-layout-editor';

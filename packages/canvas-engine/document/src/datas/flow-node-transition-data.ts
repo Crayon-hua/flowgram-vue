@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Point } from '@flowgram.ai/utils';
-import { EntityData } from '@flowgram.ai/core';
+import { Point } from '@flowgram-vue/utils';
+import { EntityData } from '@flowgram-vue/core';
 
 import {
   FlowNodeBaseType,

@@ -5,9 +5,9 @@
 
 import type { Component } from 'vue';
 
-import type { PositionSchema } from '@flowgram.ai/utils';
-import type { WorkflowNodeEntity, WorkflowPortEntity } from '@flowgram.ai/free-layout-core';
-import type { WorkflowNodeJSON } from '@flowgram.ai/free-layout-core';
+import type { PositionSchema } from '@flowgram-vue/utils';
+import type { WorkflowNodeEntity, WorkflowPortEntity } from '@flowgram-vue/free-layout-core';
+import type { WorkflowNodeJSON } from '@flowgram-vue/free-layout-core';
 
 export interface NodePanelCallParams {
   /** 唤起节点面板的位置 */

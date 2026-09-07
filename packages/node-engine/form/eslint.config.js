@@ -3,6 +3,6 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { defineFlatConfig } from '@flowgram.ai/eslint-config';
+import { defineFlatConfig } from '@flowgram-vue/eslint-config';
 
 export default defineFlatConfig();

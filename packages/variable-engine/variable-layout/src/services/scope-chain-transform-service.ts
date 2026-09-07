@@ -4,9 +4,9 @@
  */
 
 import { inject, injectable, optional } from 'inversify';
-import { Scope, VariableEngine } from '@flowgram.ai/variable-core';
-import { FlowDocument } from '@flowgram.ai/document';
-import { lazyInject } from '@flowgram.ai/core';
+import { Scope, VariableEngine } from '@flowgram-vue/variable-core';
+import { FlowDocument } from '@flowgram-vue/document';
+import { lazyInject } from '@flowgram-vue/core';
 
 import { VariableChainConfig } from '../variable-chain-config';
 import { FlowNodeScope } from '../types';

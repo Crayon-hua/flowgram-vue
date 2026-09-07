@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 import { interfaces } from 'inversify';
-import { HistoryService } from '@flowgram.ai/history';
+import { HistoryService } from '@flowgram-vue/history';
 import {
   FlowDocument,
   createPluginContextDefault,
@@ -12,7 +12,7 @@ import {
   ClipboardService,
   SelectionService,
   Playground,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 import { ref } from 'vue';
 
 import { FlowOperationService } from '../types';

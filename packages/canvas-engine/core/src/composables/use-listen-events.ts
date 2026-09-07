@@ -5,7 +5,7 @@
 
 import { onBeforeUnmount } from 'vue';
 
-import { DisposableCollection, type Event } from '@flowgram.ai/utils';
+import { DisposableCollection, type Event } from '@flowgram-vue/utils';
 
 import { useRefresh } from './use-refresh';
 

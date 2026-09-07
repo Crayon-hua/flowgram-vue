@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { ShortcutsHandler } from '@flowgram.ai/shortcuts-plugin';
-import { WorkflowSelectService } from '@flowgram.ai/free-layout-core';
-import { PluginContext } from '@flowgram.ai/core';
+import { ShortcutsHandler } from '@flowgram-vue/shortcuts-plugin';
+import { WorkflowSelectService } from '@flowgram-vue/free-layout-core';
+import { PluginContext } from '@flowgram-vue/core';
 
 import { WorkflowGroupService } from '../workflow-group-service';
 import { WorkflowGroupCommand } from '../constant';

@@ -4,9 +4,9 @@
  */
 
 import { injectable, inject } from 'inversify';
-import { type FormItem } from '@flowgram.ai/form-core';
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { Playground, PlaygroundConfigRevealOpts } from '@flowgram.ai/core';
+import { type FormItem } from '@flowgram-vue/form-core';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { Playground, PlaygroundConfigRevealOpts } from '@flowgram-vue/core';
 
 import { FocusNodeFormItemOptions, NodeClient } from './node-client';
 

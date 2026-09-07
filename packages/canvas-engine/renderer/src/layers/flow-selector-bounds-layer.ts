@@ -5,9 +5,9 @@
 
 import { h, type Component, type VNode } from 'vue';
 import { inject, injectable } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
-import { Rectangle } from '@flowgram.ai/utils';
-import { FlowNodeEntity, FlowNodeRenderData, FlowNodeTransformData } from '@flowgram.ai/document';
+import { domUtils } from '@flowgram-vue/utils';
+import { Rectangle } from '@flowgram-vue/utils';
+import { FlowNodeEntity, FlowNodeRenderData, FlowNodeTransformData } from '@flowgram-vue/document';
 import {
   CommandRegistry,
   EditorState,
@@ -18,7 +18,7 @@ import {
   PlaygroundContainerFactory,
   observeEntity,
   observeEntityDatas,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { wrapLayerRender } from '../layer-vue-provide';
 import { FlowRendererKey, FlowRendererRegistry } from '../flow-renderer-registry';

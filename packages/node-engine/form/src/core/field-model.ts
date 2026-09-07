@@ -5,8 +5,8 @@
 
 import { nanoid } from 'nanoid';
 import { get, groupBy, some } from 'lodash-es';
-import { Disposable, DisposableCollection, Emitter } from '@flowgram.ai/utils';
-import { ReactiveState } from '@flowgram.ai/reactive';
+import { Disposable, DisposableCollection, Emitter } from '@flowgram-vue/utils';
+import { ReactiveState } from '@flowgram-vue/reactive';
 
 import { toFeedback } from '../utils/validate';
 import { FieldModelState, FieldName, FieldValue, Ref } from '../types/field';

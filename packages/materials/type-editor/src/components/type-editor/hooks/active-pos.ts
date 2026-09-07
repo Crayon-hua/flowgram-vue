@@ -4,7 +4,7 @@
  */
 
 import { onBeforeUnmount, ref } from 'vue';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { TypeEditorService } from '../../../services';
 import { useService } from '../../../contexts';

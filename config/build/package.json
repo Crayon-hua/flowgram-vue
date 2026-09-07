@@ -1,0 +1,18 @@
+{
+  "name": "@flowgram-vue/build-config",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared tsup build for FlowGram.vue publishable packages",
+  "bin": {
+    "flowgram-build": "./build-package.mjs"
+  },
+  "files": [
+    "build-package.mjs"
+  ],
+  "dependencies": {
+    "tsup": "^8.0.1",
+    "unplugin-vue": "^6.0.0",
+    "vue": "^3.5.18"
+  }
+}

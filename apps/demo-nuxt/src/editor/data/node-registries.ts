@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowNodeRegistry } from '@flowgram.ai/free-layout-core';
+import { WorkflowNodeRegistry } from '@flowgram-vue/free-layout-core';
 
 /**
  * You can customize your own node registry

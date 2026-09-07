@@ -7,9 +7,9 @@ import {
   type AddOrDeleteFromNodeOperationValue,
   type FlowNodeEntity,
   OperationType,
-} from '@flowgram.ai/document';
-import { type PluginContext } from '@flowgram.ai/core';
-import { type OperationMeta } from '@flowgram.ai/history';
+} from '@flowgram-vue/document';
+import { type PluginContext } from '@flowgram-vue/core';
+import { type OperationMeta } from '@flowgram-vue/history';
 
 import { FixedHistoryConfig } from '../fixed-history-config';
 import { baseOperationMeta } from './base';

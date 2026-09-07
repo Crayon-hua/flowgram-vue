@@ -4,17 +4,17 @@
  */
 
 import { interfaces } from 'inversify';
-import { FlowNodeScope, getNodePrivateScope, getNodeScope } from '@flowgram.ai/variable-plugin';
-import { FlowRendererContainerModule, FlowRendererRegistry } from '@flowgram.ai/renderer';
-import { createReduxDevToolPlugin } from '@flowgram.ai/redux-devtool-plugin';
-import { createNodeVariablePlugin } from '@flowgram.ai/node-variable-plugin';
-import { createNodeCorePlugin } from '@flowgram.ai/node-core-plugin';
-import { getNodeForm, NodeFormProps } from '@flowgram.ai/node';
-import { createMaterialsPlugin } from '@flowgram.ai/materials-plugin';
-import { createI18nPlugin } from '@flowgram.ai/i18n-plugin';
-import { createHistoryNodePlugin } from '@flowgram.ai/history-node-plugin';
-import { FlowDocumentContainerModule } from '@flowgram.ai/document';
-import { createPlaygroundPlugin, Plugin, PluginsProvider } from '@flowgram.ai/core';
+import { FlowNodeScope, getNodePrivateScope, getNodeScope } from '@flowgram-vue/variable-plugin';
+import { FlowRendererContainerModule, FlowRendererRegistry } from '@flowgram-vue/renderer';
+import { createReduxDevToolPlugin } from '@flowgram-vue/redux-devtool-plugin';
+import { createNodeVariablePlugin } from '@flowgram-vue/node-variable-plugin';
+import { createNodeCorePlugin } from '@flowgram-vue/node-core-plugin';
+import { getNodeForm, NodeFormProps } from '@flowgram-vue/node';
+import { createMaterialsPlugin } from '@flowgram-vue/materials-plugin';
+import { createI18nPlugin } from '@flowgram-vue/i18n-plugin';
+import { createHistoryNodePlugin } from '@flowgram-vue/history-node-plugin';
+import { FlowDocumentContainerModule } from '@flowgram-vue/document';
+import { createPlaygroundPlugin, Plugin, PluginsProvider } from '@flowgram-vue/core';
 
 import { createFlowEditorClientPlugins } from '../clients/flow-editor-client-plugins';
 import { EditorPluginContext, EditorProps } from './editor-props';

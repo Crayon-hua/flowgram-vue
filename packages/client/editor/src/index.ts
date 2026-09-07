@@ -4,18 +4,18 @@
  */
 
 import 'reflect-metadata';
-import { FormModelV2 } from '@flowgram.ai/node';
+import { FormModelV2 } from '@flowgram-vue/node';
 
 /* 核心 模块导出 */
-export * from '@flowgram.ai/utils';
-export * from '@flowgram.ai/core';
-export * from '@flowgram.ai/document';
-export * from '@flowgram.ai/renderer';
-export * from '@flowgram.ai/variable-plugin';
-export * from '@flowgram.ai/shortcuts-plugin';
-export * from '@flowgram.ai/background-plugin';
-export * from '@flowgram.ai/node-core-plugin';
-export * from '@flowgram.ai/i18n-plugin';
+export * from '@flowgram-vue/utils';
+export * from '@flowgram-vue/core';
+export * from '@flowgram-vue/document';
+export * from '@flowgram-vue/renderer';
+export * from '@flowgram-vue/variable-plugin';
+export * from '@flowgram-vue/shortcuts-plugin';
+export * from '@flowgram-vue/background-plugin';
+export * from '@flowgram-vue/node-core-plugin';
+export * from '@flowgram-vue/i18n-plugin';
 export {
   ReactiveState,
   ReactiveBaseState,
@@ -24,7 +24,7 @@ export {
   useReadonlyReactiveState,
   useObserve,
   observe,
-} from '@flowgram.ai/reactive';
+} from '@flowgram-vue/reactive';
 export {
   type interfaces,
   injectable,
@@ -37,7 +37,7 @@ export {
   multiInject,
 } from 'inversify';
 
-export { FlowNodeFormData, NodeRender, type NodeRenderProps } from '@flowgram.ai/form-core';
+export { FlowNodeFormData, NodeRender, type NodeRenderProps } from '@flowgram-vue/form-core';
 
 export type {
   FormState,
@@ -55,7 +55,7 @@ export type {
   IForm,
   Errors,
   Warnings,
-} from '@flowgram.ai/form';
+} from '@flowgram-vue/form';
 
 export {
   Form,
@@ -69,8 +69,8 @@ export {
   useWatch,
   ValidateTrigger,
   FeedbackLevel,
-} from '@flowgram.ai/form';
-export * from '@flowgram.ai/node';
+} from '@flowgram-vue/form';
+export * from '@flowgram-vue/node';
 export { FormModelV2 as FormModel };
 
 /**
@@ -85,7 +85,7 @@ export * from './clients';
  * Plugin 导出
  */
 
-export * from '@flowgram.ai/node-variable-plugin';
+export * from '@flowgram-vue/node-variable-plugin';
 
 export {
   createPlaygroundVuePreset,
@@ -93,4 +93,4 @@ export {
   PlaygroundVueContent,
   type PlaygroundVueProps,
   type PlaygroundRef,
-} from '@flowgram.ai/playground-vue';
+} from '@flowgram-vue/playground-vue';

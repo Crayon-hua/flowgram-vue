@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import * as backgroundPlugin from '@flowgram.ai/background-plugin';
+import * as backgroundPlugin from '@flowgram-vue/background-plugin';
 import {
   createPlaygroundPlugin,
   PlaygroundConfig,
@@ -11,8 +11,8 @@ import {
   type Plugin,
   type PluginContext,
   type PluginsProvider,
-} from '@flowgram.ai/core';
-import * as shortcutsPlugin from '@flowgram.ai/shortcuts-plugin';
+} from '@flowgram-vue/core';
+import * as shortcutsPlugin from '@flowgram-vue/shortcuts-plugin';
 
 import type {
   BackgroundLayerOptions,

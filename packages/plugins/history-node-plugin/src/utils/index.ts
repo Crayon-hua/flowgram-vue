@@ -4,11 +4,11 @@
  */
 
 import { get } from 'lodash-es';
-import { FormModelV2, isFormModelV2 } from '@flowgram.ai/node';
-import { HistoryService, Operation } from '@flowgram.ai/history';
-import { StackOperation } from '@flowgram.ai/history';
-import { FlowNodeFormData } from '@flowgram.ai/form-core';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { FormModelV2, isFormModelV2 } from '@flowgram-vue/node';
+import { HistoryService, Operation } from '@flowgram-vue/history';
+import { StackOperation } from '@flowgram-vue/history';
+import { FlowNodeFormData } from '@flowgram-vue/form-core';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { ChangeFormValuesOperationValue, NodeOperationType } from '../types';
 

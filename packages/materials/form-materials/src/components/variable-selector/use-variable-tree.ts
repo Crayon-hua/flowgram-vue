@@ -9,8 +9,8 @@ import {
   JsonSchemaTypeManager,
   JsonSchemaUtils,
   useTypeManager,
-} from '@flowgram.ai/json-schema';
-import { ASTMatch, BaseVariableField, useAvailableVariables } from '@flowgram.ai/variable-core';
+} from '@flowgram-vue/json-schema';
+import { ASTMatch, BaseVariableField, useAvailableVariables } from '@flowgram-vue/variable-core';
 
 import type { FgTreeNode } from '@/ui';
 

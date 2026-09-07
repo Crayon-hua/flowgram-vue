@@ -4,7 +4,7 @@
  */
 
 import { describe, it, expect } from 'vitest';
-import { LinePoint } from '@flowgram.ai/free-layout-core';
+import { LinePoint } from '@flowgram-vue/free-layout-core';
 
 import { getBezierControlPoints } from '../contributions/bezier/bezier-controls';
 

@@ -6,10 +6,10 @@
 export { default as FreeLayoutEditorProvider } from './free-layout-editor-provider.vue';
 export { default as WorkflowNodeRenderer } from './workflow-node-renderer.vue';
 export { default as FreeLayoutEditor } from './free-layout-editor.vue';
-export * from '@flowgram.ai/free-stack-plugin';
+export * from '@flowgram-vue/free-stack-plugin';
 
 // WARNING: 这里用 export * 会有问题！
 export {
   WorkflowPortRender,
   type WorkflowPortRenderProps,
-} from '@flowgram.ai/free-lines-plugin';
+} from '@flowgram-vue/free-lines-plugin';

@@ -4,7 +4,7 @@
  */
 
 import type { CSSProperties, VNode } from 'vue';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 export interface VariableSelectorProps {
   value?: string[];

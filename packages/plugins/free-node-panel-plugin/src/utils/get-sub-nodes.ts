@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowNodeEntity, WorkflowLinesManager } from '@flowgram.ai/free-layout-core';
+import { WorkflowNodeEntity, WorkflowLinesManager } from '@flowgram-vue/free-layout-core';
 
 import { isContainer } from './is-container';
 

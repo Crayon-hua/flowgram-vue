@@ -10,8 +10,8 @@ import {
   FlowNodeEntity,
   type WorkflowEdgeJSON,
   WorkflowNodeMeta,
-} from '@flowgram.ai/free-layout-core';
-import { IFlowValue } from '@flowgram.ai/form-materials';
+} from '@flowgram-vue/free-layout-core';
+import { IFlowValue } from '@flowgram-vue/form-materials';
 import type { CSSProperties } from 'vue';
 
 import { type JsonSchema } from './json-schema';

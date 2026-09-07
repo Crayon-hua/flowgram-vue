@@ -6,7 +6,7 @@
 
 import { onBeforeUnmount, onMounted, ref } from 'vue';
 
-import type { PositionSchema } from '@flowgram.ai/utils';
+import type { PositionSchema } from '@flowgram-vue/utils';
 
 const props = defineProps<{
   onSelect: (nodeType: string | undefined) => void;

@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type PluginContext } from '@flowgram.ai/core';
-import { WorkflowDocument } from '@flowgram.ai/free-layout-core';
-import { type OperationMeta } from '@flowgram.ai/history';
+import { type PluginContext } from '@flowgram-vue/core';
+import { WorkflowDocument } from '@flowgram-vue/free-layout-core';
+import { type OperationMeta } from '@flowgram-vue/history';
 
 import { type AddOrDeleteWorkflowNodeOperationValue, FreeOperationType } from '../types';
 import { FreeHistoryConfig } from '../free-history-config';

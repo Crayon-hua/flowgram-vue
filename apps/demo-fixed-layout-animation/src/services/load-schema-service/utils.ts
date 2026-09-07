@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowDocumentJSON, FlowNodeJSON } from '@flowgram.ai/fixed-layout-editor';
+import { FlowDocumentJSON, FlowNodeJSON } from '@flowgram-vue/fixed-layout-editor';
 
 import { SchemaPatch, SchemaPatchData } from './type';
 

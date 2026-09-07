@@ -3,14 +3,14 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Disposable, type IPoint, Rectangle } from '@flowgram.ai/utils';
+import { Disposable, type IPoint, Rectangle } from '@flowgram-vue/utils';
 import {
   Bounds,
   EntityData,
   PositionSchema,
   type SizeSchema,
   TransformData,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import type { FlowNodeEntity } from '../entities';
 import { FlowNodeRenderData } from './flow-node-render-data';

@@ -8,7 +8,7 @@ import {
   FlowNodeBaseType,
   type FlowNodeRegistry,
   FlowTransitionLineEnum,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { TryCatchSpacings, TryCatchTypeEnum } from './constants';
 

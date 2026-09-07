@@ -5,7 +5,7 @@
 
 import { Fragment, h, type Component } from 'vue';
 import { inject, injectable } from 'inversify';
-import { FlowRendererRegistry } from '@flowgram.ai/renderer';
+import { FlowRendererRegistry } from '@flowgram-vue/renderer';
 import {
   FlowDocument,
   FlowDocumentTransformerEntity,
@@ -14,9 +14,9 @@ import {
   FlowNodeEntity,
   FlowNodeRenderData,
   FlowNodeTransformData,
-} from '@flowgram.ai/document';
-import { Layer, observeEntity, observeEntityDatas, PlaygroundContainerFactory } from '@flowgram.ai/core';
-import { domUtils } from '@flowgram.ai/utils';
+} from '@flowgram-vue/document';
+import { Layer, observeEntity, observeEntityDatas, PlaygroundContainerFactory } from '@flowgram-vue/core';
+import { domUtils } from '@flowgram-vue/utils';
 
 import { wrapLayerRender } from './layer-vue-provide';
 import { GroupsLayerOptions, IGroupBox } from './type';

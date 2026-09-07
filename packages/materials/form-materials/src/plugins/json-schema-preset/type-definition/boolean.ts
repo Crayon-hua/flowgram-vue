@@ -4,7 +4,7 @@
  */
 
 import { defineComponent, h } from 'vue';
-import { I18n } from '@flowgram.ai/i18n';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { FgSelect } from '@/ui';
 import { ConditionPresetOp } from '@/components/condition-context/op';

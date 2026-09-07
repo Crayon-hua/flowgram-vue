@@ -4,7 +4,7 @@
  */
 
 import { throttle } from 'lodash-es';
-import { type Disposable } from '@flowgram.ai/utils';
+import { type Disposable } from '@flowgram-vue/utils';
 
 // TODO 先用 throttle 替代
 export class PlaygroundSchedule implements Disposable {

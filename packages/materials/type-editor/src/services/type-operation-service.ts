@@ -5,7 +5,7 @@
 
 import { isEqual } from 'lodash-es';
 import { injectable } from 'inversify';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { MonitorData } from '../utils';
 

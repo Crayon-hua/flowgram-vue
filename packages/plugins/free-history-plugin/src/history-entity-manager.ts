@@ -6,8 +6,8 @@
 /* eslint-disable @typescript-eslint/naming-convention */
 import { cloneDeep, isEqual } from 'lodash-es';
 import { injectable } from 'inversify';
-import { type Disposable, DisposableCollection } from '@flowgram.ai/utils';
-import { type EntityData } from '@flowgram.ai/core';
+import { type Disposable, DisposableCollection } from '@flowgram-vue/utils';
+import { type EntityData } from '@flowgram-vue/core';
 
 @injectable()
 export class HistoryEntityManager implements Disposable {

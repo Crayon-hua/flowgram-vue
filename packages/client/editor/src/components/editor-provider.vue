@@ -3,12 +3,12 @@
  * Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
  * SPDX-License-Identifier: MIT
  */
-import { FlowDocument } from '@flowgram.ai/document';
+import { FlowDocument } from '@flowgram-vue/document';
 import {
   PlaygroundVueProvider,
   createPluginContextDefault,
   SelectionService,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 import type { interfaces } from 'inversify';
 import { ref } from 'vue';
 

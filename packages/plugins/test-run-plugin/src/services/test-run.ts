@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { Disposable, DisposableCollection, Emitter } from '@flowgram.ai/utils';
-import type { FlowNodeEntity, FlowNodeType } from '@flowgram.ai/document';
+import { Disposable, DisposableCollection, Emitter } from '@flowgram-vue/utils';
+import type { FlowNodeEntity, FlowNodeType } from '@flowgram-vue/document';
 
 import { TestRunPipelineFactory } from './pipeline/factory';
 import { TestRunFormManager } from './form';

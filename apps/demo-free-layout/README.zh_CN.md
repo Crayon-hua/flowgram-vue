@@ -5,7 +5,7 @@
 ## 安装
 
 ```shell
-npx @flowgram.ai/create-app@latest free-layout
+npx @flowgram-vue/create-app@latest free-layout
 ```
 
 ## 项目概览
@@ -20,18 +20,18 @@ npx @flowgram.ai/create-app@latest free-layout
 
 ### 核心依赖包
 
-- **@flowgram.ai/free-layout-editor**: 自由布局编辑器核心依赖
-- **@flowgram.ai/free-snap-plugin**: 自动对齐及辅助线插件
-- **@flowgram.ai/free-lines-plugin**: 连线渲染插件
-- **@flowgram.ai/free-node-panel-plugin**: 节点添加面板渲染插件
-- **@flowgram.ai/minimap-plugin**: 缩略图插件
-- **@flowgram.ai/export-plugin**: 下载导出插件
-- **@flowgram.ai/free-container-plugin**: 子画布插件
-- **@flowgram.ai/free-group-plugin**: 分组插件
-- **@flowgram.ai/form-materials**: 表单物料
-- **@flowgram.ai/runtime-interface**: 运行时接口
-- **@flowgram.ai/runtime-js**: js 运行时模块
-- **@flowgram.ai/panel-manager-plugin**:  侧边栏面板管理
+- **@flowgram-vue/free-layout-editor**: 自由布局编辑器核心依赖
+- **@flowgram-vue/free-snap-plugin**: 自动对齐及辅助线插件
+- **@flowgram-vue/free-lines-plugin**: 连线渲染插件
+- **@flowgram-vue/free-node-panel-plugin**: 节点添加面板渲染插件
+- **@flowgram-vue/minimap-plugin**: 缩略图插件
+- **@flowgram-vue/export-plugin**: 下载导出插件
+- **@flowgram-vue/free-container-plugin**: 子画布插件
+- **@flowgram-vue/free-group-plugin**: 分组插件
+- **@flowgram-vue/form-materials**: 表单物料
+- **@flowgram-vue/runtime-interface**: 运行时接口
+- **@flowgram-vue/runtime-js**: js 运行时模块
+- **@flowgram-vue/panel-manager-plugin**:  侧边栏面板管理
 
 ## 代码说明
 
@@ -346,7 +346,7 @@ createRuntimePlugin({
 ## 技术亮点
 
 ### 1. 自研编辑器框架
-基于 `@flowgram.ai/free-layout-editor` 自研框架，提供：
+基于 `@flowgram-vue/free-layout-editor` 自研框架，提供：
 - 自由布局的画布系统
 - 完整的撤销/重做功能
 - 节点和连线的生命周期管理

@@ -4,8 +4,8 @@
  */
 
 import { isArray, isObject, isPlainObject, uniq } from 'lodash-es';
-import { IJsonSchema, JsonSchemaUtils } from '@flowgram.ai/json-schema';
-import { Scope } from '@flowgram.ai/variable-core';
+import { IJsonSchema, JsonSchemaUtils } from '@flowgram-vue/json-schema';
+import { Scope } from '@flowgram-vue/variable-core';
 
 import {
   IFlowConstantValue,

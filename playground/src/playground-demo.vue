@@ -6,8 +6,8 @@ import {
   type FieldRenderProps,
   type WorkflowJSON,
   type WorkflowNodeRegistry,
-} from '@flowgram.ai/free-layout-editor';
-import '@flowgram.ai/free-layout-editor/index.css';
+} from '@flowgram-vue/free-layout-editor';
+import '@flowgram-vue/free-layout-editor/index.css';
 
 import DefaultNode from './default-node.vue';
 

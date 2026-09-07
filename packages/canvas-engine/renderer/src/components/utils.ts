@@ -11,7 +11,7 @@ import {
   type Vertex,
   DefaultSpacingKey,
   DEFAULT_SPACING,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { BASE_DEFAULT_COLOR } from '../hooks/use-base-color';
 

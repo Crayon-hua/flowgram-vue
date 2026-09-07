@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { PlaygroundConfigEntity } from '@flowgram.ai/core';
+import { PlaygroundConfigEntity } from '@flowgram-vue/core';
 
 import { createDocument, mountComposable } from '../mocks';
 import { usePlaygroundReadonlyState } from '../../src';

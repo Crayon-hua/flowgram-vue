@@ -1,6 +1,6 @@
 {
-  "name": "@flowgram.ai/json-schema",
-  "version": "0.1.8",
+  "name": "@flowgram-vue/json-schema",
+  "version": "0.2.0",
   "description": "json schema type manager",
   "keywords": [
     "flow",
@@ -9,7 +9,7 @@
     "engine"
   ],
   "homepage": "https://flowgram.ai/",
-  "repository": "https://github.com/bytedance/flowgram.ai",
+  "repository": "https://github.com/Crayon-hua/flowgram-vue",
   "license": "MIT",
   "type": "module",
   "exports": {
@@ -22,39 +22,51 @@
     "dist"
   ],
   "scripts": {
-    "build": "npm run build:fast -- --dts-resolve",
-    "build:fast": "tsup src/index.ts --format cjs,esm --sourcemap --legacy-output --external vue",
-    "build:watch": "npm run build:fast -- --dts-resolve",
+    "build": "flowgram-build",
+    "build:fast": "flowgram-build --fast",
+    "build:watch": "flowgram-build --watch",
     "clean": "rimraf dist",
     "test": "exit 0",
     "test:cov": "exit 0",
     "ts-check": "tsc --noEmit",
-    "watch": "npm run build:fast -- --dts-resolve --watch --ignore-watch dist"
+    "watch": "npm run build:fast -- --dts-resolve --watch --ignore-watch dist",
+    "prepack": "pnpm run build"
   },
   "dependencies": {
-    "@flowgram.ai/core": "workspace:*",
-    "@flowgram.ai/utils": "workspace:*",
-    "@flowgram.ai/variable-core": "workspace:*",
+    "@flowgram-vue/core": "workspace:*",
+    "@flowgram-vue/utils": "workspace:*",
+    "@flowgram-vue/variable-core": "workspace:*",
     "inversify": "^6.0.1",
     "lodash-es": "^4.17.21",
     "reflect-metadata": "~0.2.2"
   },
   "devDependencies": {
-    "@flowgram.ai/eslint-config": "workspace:*",
-    "@flowgram.ai/ts-config": "workspace:*",
+    "@flowgram-vue/eslint-config": "workspace:*",
+    "@flowgram-vue/ts-config": "workspace:*",
     "@types/lodash-es": "^4.17.12",
     "@vitest/coverage-v8": "^3.2.4",
     "eslint": "^9.0.0",
     "tsup": "^8.0.1",
     "typescript": "^5.8.3",
     "vitest": "^3.2.4",
-    "vue": "^3.5.13"
+    "vue": "^3.5.13",
+    "@flowgram-vue/build-config": "workspace:*"
   },
   "peerDependencies": {
     "vue": "^3.5.0"
   },
   "publishConfig": {
     "access": "public",
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js",
+        "require": "./dist/index.cjs"
+      }
+    }
   }
 }

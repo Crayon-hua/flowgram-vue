@@ -5,8 +5,8 @@
  */
 import { defineComponent, onBeforeUnmount, type PropType } from 'vue';
 
-import { useRefresh } from '@flowgram.ai/utils';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { useRefresh } from '@flowgram-vue/utils';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { FormModel } from './models';
 import { FlowNodeFormData } from './flow-node-form-data';

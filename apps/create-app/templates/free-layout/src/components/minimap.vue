@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { MinimapRender } from '@flowgram.ai/minimap-plugin';
+import { MinimapRender } from '@flowgram-vue/minimap-plugin';
 </script>
 
 <template>

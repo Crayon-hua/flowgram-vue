@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { ConditionOperator, WorkflowVariableType } from '@flowgram.ai/runtime-interface';
+import { ConditionOperator, WorkflowVariableType } from '@flowgram-vue/runtime-interface';
 
 import { ConditionRules } from './type';
 

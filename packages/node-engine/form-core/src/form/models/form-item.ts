@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { DisposableCollection, Emitter } from '@flowgram.ai/utils';
+import { DisposableCollection, Emitter } from '@flowgram-vue/utils';
 
 import { type FormItemDomRef, type IFormItemMeta } from '../types';
 import { type FormModel } from './form-model';

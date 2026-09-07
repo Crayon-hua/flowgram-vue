@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { VariableFieldKeyRenameService } from '@flowgram.ai/variable-core';
-import { DataEvent, type Effect, type EffectOptions } from '@flowgram.ai/node';
+import { VariableFieldKeyRenameService } from '@flowgram-vue/variable-core';
+import { DataEvent, type Effect, type EffectOptions } from '@flowgram-vue/node';
 
 import { IFlowRefValue, IFlowTemplateValue } from '@/shared';
 import { FlowValueUtils } from '@/shared';

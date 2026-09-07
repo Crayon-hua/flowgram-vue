@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { usePlayground } from '@flowgram.ai/core';
-import { FlowDragLayer } from '@flowgram.ai/renderer';
+import { usePlayground } from '@flowgram-vue/core';
+import { FlowDragLayer } from '@flowgram-vue/renderer';
 
 export function useStartDragNode() {
   const playground = usePlayground();

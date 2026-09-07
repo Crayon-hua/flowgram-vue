@@ -6,7 +6,7 @@
 
 ```typescript
 
-import { ReactiveState, Tracker } from '@flowgram.ai/reactive'
+import { ReactiveState, Tracker } from '@flowgram-vue/reactive'
 
 // 创建 数据
 const reactiveState = new ReactiveState<{ a: number, b: number }>({ a: 0, b: 0 })
@@ -29,7 +29,7 @@ reactiveState.value.b = 1
 ```vue
 <script setup lang="ts">
 import { h } from 'vue'
-import { useReactiveState, observe } from '@flowgram.ai/reactive'
+import { useReactiveState, observe } from '@flowgram-vue/reactive'
 
 const SomeComp = observe((props: { state: { a: number } }) => h('div', props.state.a))
 

@@ -15,7 +15,7 @@ import {
   Schema,
   TransformSchema,
   TransformSchemaDecoration,
-} from '@flowgram.ai/utils';
+} from '@flowgram-vue/utils';
 
 import { Bounds } from '../utils/bounds';
 import { EntityData } from '../entity-data';

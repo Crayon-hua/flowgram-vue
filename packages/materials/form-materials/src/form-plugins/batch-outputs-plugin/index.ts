@@ -4,17 +4,17 @@
  */
 
 import { set } from 'lodash-es';
-import { JsonSchemaUtils } from '@flowgram.ai/json-schema';
-import { ASTFactory } from '@flowgram.ai/variable-core';
+import { JsonSchemaUtils } from '@flowgram-vue/json-schema';
+import { ASTFactory } from '@flowgram-vue/variable-core';
 import {
   getNodePrivateScope,
   getNodeScope,
   ScopeChainTransformService,
   FlowNodeScopeType,
-} from '@flowgram.ai/variable-layout';
-import { createEffectFromVariableProvider } from '@flowgram.ai/node-variable-plugin';
-import { defineFormPluginCreator, type EffectOptions, type FormPluginCreator } from '@flowgram.ai/node';
-import { type FlowNodeRegistry } from '@flowgram.ai/document';
+} from '@flowgram-vue/variable-layout';
+import { createEffectFromVariableProvider } from '@flowgram-vue/node-variable-plugin';
+import { defineFormPluginCreator, type EffectOptions, type FormPluginCreator } from '@flowgram-vue/node';
+import { type FlowNodeRegistry } from '@flowgram-vue/document';
 
 import { IFlowRefValue } from '@/shared';
 

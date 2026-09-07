@@ -4,7 +4,7 @@
  */
 
 import { interfaces } from 'inversify';
-import { HistoryService } from '@flowgram.ai/fixed-history-plugin';
+import { HistoryService } from '@flowgram-vue/fixed-history-plugin';
 import {
   createPlaygroundContainer,
   Playground,
@@ -13,7 +13,7 @@ import {
   createPluginContextDefault,
   FlowDocument,
   EditorProps,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import {
   FixedLayoutPluginContext,

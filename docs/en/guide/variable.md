@@ -10,11 +10,11 @@ The variable engine adds scope constraints, structure inspection, and type infer
 
 ## Plugin
 
-Editor presets already register variable plugins. Custom playgrounds should add `@flowgram.ai/variable-plugin` explicitly.
+Editor presets already register variable plugins. Custom playgrounds should add `@flowgram-vue/variable-plugin` explicitly.
 
 ## Materials
 
-From `@flowgram.ai/form-materials`:
+From `@flowgram-vue/form-materials`:
 
 - `VariableSelector`
 - `provideJsonSchemaOutputs`

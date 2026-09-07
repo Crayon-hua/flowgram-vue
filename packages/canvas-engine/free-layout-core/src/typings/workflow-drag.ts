@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type PositionSchema } from '@flowgram.ai/utils';
-import { type FlowNodeEntity } from '@flowgram.ai/document';
-import { PlaygroundDrag, type PlaygroundDragEvent } from '@flowgram.ai/core';
+import { type PositionSchema } from '@flowgram-vue/utils';
+import { type FlowNodeEntity } from '@flowgram-vue/document';
+import { PlaygroundDrag, type PlaygroundDragEvent } from '@flowgram-vue/core';
 
 import { type WorkflowLineEntity, type WorkflowPortEntity } from '../entities';
 

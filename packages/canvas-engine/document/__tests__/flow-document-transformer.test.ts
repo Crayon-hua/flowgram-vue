@@ -4,7 +4,7 @@
  */
 
 import { beforeEach, describe, expect, it } from 'vitest';
-import { TransformData } from '@flowgram.ai/core';
+import { TransformData } from '@flowgram-vue/core';
 
 import { FlowDocument, FlowNodeTransformData } from '../src';
 import { baseMockAddNode } from './flow.mock';

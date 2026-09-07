@@ -5,7 +5,7 @@
 ## 安装
 
 ```shell
-npx @flowgram.ai/create-app@latest fixed-layout
+npx @flowgram-vue/create-app@latest fixed-layout
 ```
 
 ## 项目概览
@@ -21,12 +21,12 @@ npx @flowgram.ai/create-app@latest fixed-layout
 
 ### 核心依赖包
 
-- **@flowgram.ai/fixed-layout-editor**: 固定布局编辑器核心依赖
-- **@flowgram.ai/fixed-semi-materials**: native HTML + CSS 物料库
-- **@flowgram.ai/form-materials**: 表单物料库
-- **@flowgram.ai/group-plugin**: 分组插件
-- **@flowgram.ai/minimap-plugin**: 缩略图插件
-- **@flowgram.ai/export-plugin**: 下载/导出插件
+- **@flowgram-vue/fixed-layout-editor**: 固定布局编辑器核心依赖
+- **@flowgram-vue/fixed-semi-materials**: native HTML + CSS 物料库
+- **@flowgram-vue/form-materials**: 表单物料库
+- **@flowgram-vue/group-plugin**: 分组插件
+- **@flowgram-vue/minimap-plugin**: 缩略图插件
+- **@flowgram-vue/export-plugin**: 下载/导出插件
 
 ## 代码说明
 

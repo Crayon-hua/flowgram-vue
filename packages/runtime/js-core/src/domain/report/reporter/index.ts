@@ -12,7 +12,7 @@ import {
   NodeReport,
   WorkflowReports,
   IMessageCenter,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 import { WorkflowRuntimeReport } from '../report-value-object';
 

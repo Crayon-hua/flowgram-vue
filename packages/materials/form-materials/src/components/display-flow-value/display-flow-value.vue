@@ -5,8 +5,8 @@
  */
 
 import { computed, type VNode } from 'vue';
-import { JsonSchemaUtils } from '@flowgram.ai/json-schema';
-import { useScopeAvailable } from '@flowgram.ai/variable-core';
+import { JsonSchemaUtils } from '@flowgram-vue/json-schema';
+import { useScopeAvailable } from '@flowgram-vue/variable-core';
 
 import { type IFlowValue, FlowValueUtils } from '@/shared';
 import { DisplaySchemaTag } from '@/components/display-schema-tag';

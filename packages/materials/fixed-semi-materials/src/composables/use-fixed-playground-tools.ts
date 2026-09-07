@@ -9,14 +9,14 @@ import {
   usePlayground,
   usePlaygroundContainer,
   useService,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 import {
   FlowDocument,
   FlowLayoutDefault,
   FlowNodeRenderData,
-} from '@flowgram.ai/document';
-import { HistoryService } from '@flowgram.ai/history';
-import { DisposableCollection } from '@flowgram.ai/utils';
+} from '@flowgram-vue/document';
+import { HistoryService } from '@flowgram-vue/history';
+import { DisposableCollection } from '@flowgram-vue/utils';
 import { computed, onBeforeUnmount, reactive, ref } from 'vue';
 
 export interface FixedPlaygroundTools {

@@ -4,8 +4,8 @@
  */
 
 import z from 'zod';
-import { WorkflowRuntimeAPIs } from '@flowgram.ai/runtime-js';
-import { FlowGramAPIMethod, FlowGramAPIName, FlowGramAPIs } from '@flowgram.ai/runtime-interface';
+import { WorkflowRuntimeAPIs } from '@flowgram-vue/runtime-js';
+import { FlowGramAPIMethod, FlowGramAPIName, FlowGramAPIs } from '@flowgram-vue/runtime-interface';
 
 import { APIHandler } from './type';
 import { publicProcedure } from './trpc';

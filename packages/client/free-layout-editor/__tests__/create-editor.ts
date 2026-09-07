@@ -11,7 +11,7 @@ import {
   PluginContext,
   createPluginContextDefault,
   FlowDocument,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { FreeLayoutPluginContext, FreeLayoutProps, createFreeLayoutPreset } from '../src';
 

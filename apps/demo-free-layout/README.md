@@ -5,7 +5,7 @@ Best-practice demo for free layout
 ## Installation
 
 ```shell
-npx @flowgram.ai/create-app@latest free-layout
+npx @flowgram-vue/create-app@latest free-layout
 ```
 
 ## Project Overview
@@ -20,18 +20,18 @@ npx @flowgram.ai/create-app@latest free-layout
 
 ### Core Dependencies
 
-- **@flowgram.ai/free-layout-editor**: Core dependency for the free layout editor
-- **@flowgram.ai/free-snap-plugin**: Auto-alignment and guide-lines plugin
-- **@flowgram.ai/free-lines-plugin**: Connection line rendering plugin
-- **@flowgram.ai/free-node-panel-plugin**: Node add-panel rendering plugin
-- **@flowgram.ai/minimap-plugin**: Minimap plugin
-- **@flowgram.ai/export-plugin**: Download/export plugin
-- **@flowgram.ai/free-container-plugin**: Sub-canvas plugin
-- **@flowgram.ai/free-group-plugin**: Grouping plugin
-- **@flowgram.ai/form-materials**: Form materials
-- **@flowgram.ai/runtime-interface**: Runtime interfaces
-- **@flowgram.ai/runtime-js**: JS runtime module
-- **@flowgram.ai/panel-manager-plugin**:  Sidebar panel management
+- **@flowgram-vue/free-layout-editor**: Core dependency for the free layout editor
+- **@flowgram-vue/free-snap-plugin**: Auto-alignment and guide-lines plugin
+- **@flowgram-vue/free-lines-plugin**: Connection line rendering plugin
+- **@flowgram-vue/free-node-panel-plugin**: Node add-panel rendering plugin
+- **@flowgram-vue/minimap-plugin**: Minimap plugin
+- **@flowgram-vue/export-plugin**: Download/export plugin
+- **@flowgram-vue/free-container-plugin**: Sub-canvas plugin
+- **@flowgram-vue/free-group-plugin**: Grouping plugin
+- **@flowgram-vue/form-materials**: Form materials
+- **@flowgram-vue/runtime-interface**: Runtime interfaces
+- **@flowgram-vue/runtime-js**: JS runtime module
+- **@flowgram-vue/panel-manager-plugin**:  Sidebar panel management
 
 ## Code Guide
 
@@ -346,7 +346,7 @@ createRuntimePlugin({
 ## Technical Highlights
 
 ### 1. In-house Editor Framework
-Based on `@flowgram.ai/free-layout-editor`, providing:
+Based on `@flowgram-vue/free-layout-editor`, providing:
 - Free-layout canvas system
 - Full undo/redo functionality
 - Lifecycle management for nodes and connections

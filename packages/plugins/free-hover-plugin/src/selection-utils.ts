@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Rectangle } from '@flowgram.ai/utils';
-import { WorkflowNodeEntity } from '@flowgram.ai/free-layout-core';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
-import { type Entity } from '@flowgram.ai/core';
+import { Rectangle } from '@flowgram-vue/utils';
+import { WorkflowNodeEntity } from '@flowgram-vue/free-layout-core';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
+import { type Entity } from '@flowgram-vue/core';
 
 const BOUNDS_PADDING = 2;
 

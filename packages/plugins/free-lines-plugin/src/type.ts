@@ -5,13 +5,13 @@
 
 import type { Component, VNodeChild } from 'vue';
 
-import { type FlowRendererRegistry } from '@flowgram.ai/renderer';
+import { type FlowRendererRegistry } from '@flowgram-vue/renderer';
 import type {
   WorkflowLineEntity,
   WorkflowLineRenderContributionFactory,
   WorkflowLineUIState,
-} from '@flowgram.ai/free-layout-core';
-import { LineRenderType } from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/free-layout-core';
+import { LineRenderType } from '@flowgram-vue/free-layout-core';
 
 export interface LineRenderProps {
   key: string;

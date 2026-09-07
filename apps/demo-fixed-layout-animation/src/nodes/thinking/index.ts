@@ -4,7 +4,7 @@
  */
 import { Fragment, h } from 'vue';
 
-import type { FlowNodeMeta, FlowNodeRegistry } from '@flowgram.ai/document';
+import type { FlowNodeMeta, FlowNodeRegistry } from '@flowgram-vue/document';
 
 export const ThinkingNodeRegistry: FlowNodeRegistry<FlowNodeMeta> = {
   type: 'thinking',

@@ -5,7 +5,7 @@
 
 import { pick } from 'lodash-es';
 import { injectable, inject, postConstruct } from 'inversify';
-import { DisposableCollection, Emitter } from '@flowgram.ai/utils';
+import { DisposableCollection, Emitter } from '@flowgram-vue/utils';
 
 import { OperationService } from '../operation/operation-service';
 import { OperationMeta, OperationRegistry, PushOperationOptions } from '../operation';

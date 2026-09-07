@@ -3,14 +3,14 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IPoint, PositionSchema } from '@flowgram.ai/utils';
+import { IPoint, PositionSchema } from '@flowgram-vue/utils';
 import {
   WorkflowNodeEntity,
   WorkflowPortEntity,
   WorkflowDragService,
-} from '@flowgram.ai/free-layout-core';
-import { FreeOperationType, HistoryService } from '@flowgram.ai/free-history-plugin';
-import { TransformData } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { FreeOperationType, HistoryService } from '@flowgram-vue/free-history-plugin';
+import { TransformData } from '@flowgram-vue/core';
 
 import { getPortBox } from './get-port-box';
 

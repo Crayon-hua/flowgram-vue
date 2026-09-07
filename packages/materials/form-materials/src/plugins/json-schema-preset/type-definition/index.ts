@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { jsonSchemaTypeManager } from '@flowgram.ai/json-schema';
+import { jsonSchemaTypeManager } from '@flowgram-vue/json-schema';
 
 import { stringRegistry } from './string';
 import { objectRegistry } from './object';

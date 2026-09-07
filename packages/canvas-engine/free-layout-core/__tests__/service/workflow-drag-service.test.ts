@@ -4,10 +4,10 @@
  */
 
 import { interfaces } from 'inversify';
-import { IPoint } from '@flowgram.ai/utils';
-import { FlowNodeBaseType } from '@flowgram.ai/document';
-import { PlaygroundConfigEntity, PositionData } from '@flowgram.ai/core';
-import { TransformData } from '@flowgram.ai/core';
+import { IPoint } from '@flowgram-vue/utils';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
+import { PlaygroundConfigEntity, PositionData } from '@flowgram-vue/core';
+import { TransformData } from '@flowgram-vue/core';
 
 import { createWorkflowContainer, baseJSON, nestJSON } from '../mocks';
 import {

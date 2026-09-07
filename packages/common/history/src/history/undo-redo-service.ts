@@ -4,7 +4,7 @@
  */
 
 import { injectable } from 'inversify';
-import { Emitter, DisposableCollection } from '@flowgram.ai/utils';
+import { Emitter, DisposableCollection } from '@flowgram-vue/utils';
 
 import {
   IUndoRedoElement,

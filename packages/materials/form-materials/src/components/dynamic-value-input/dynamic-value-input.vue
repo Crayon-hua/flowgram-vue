@@ -10,7 +10,7 @@ import {
   IJsonSchema,
   useTypeManager,
   type JsonSchemaTypeManager,
-} from '@flowgram.ai/json-schema';
+} from '@flowgram-vue/json-schema';
 
 import { IFlowConstantRefValue, IFlowConstantValue } from '@/shared';
 import { InjectVariableSelector } from '@/components/variable-selector';

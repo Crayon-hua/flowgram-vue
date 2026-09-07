@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type WorkflowLineEntity } from '@flowgram.ai/free-layout-core';
-import { WorkflowContentChangeType } from '@flowgram.ai/free-layout-core';
+import { type WorkflowLineEntity } from '@flowgram-vue/free-layout-core';
+import { WorkflowContentChangeType } from '@flowgram-vue/free-layout-core';
 
 import {
   type AddLineOperation,

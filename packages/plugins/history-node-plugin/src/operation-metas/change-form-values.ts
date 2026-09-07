@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type OperationMeta } from '@flowgram.ai/history';
-import { FlowDocument } from '@flowgram.ai/document';
-import { type PluginContext } from '@flowgram.ai/core';
+import { type OperationMeta } from '@flowgram-vue/history';
+import { FlowDocument } from '@flowgram-vue/document';
+import { type PluginContext } from '@flowgram-vue/core';
 
 import { getFormModelV2, shouldChangeFormValuesMerge } from '../utils';
 import { ChangeFormValuesOperationValue, NodeOperationType } from '../types';

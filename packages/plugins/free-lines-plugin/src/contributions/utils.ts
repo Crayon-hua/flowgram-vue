@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IPoint, Rectangle } from '@flowgram.ai/utils';
-import { LinePointLocation } from '@flowgram.ai/free-layout-core';
+import { IPoint, Rectangle } from '@flowgram-vue/utils';
+import { LinePointLocation } from '@flowgram-vue/free-layout-core';
 
 import { LINE_PADDING } from '../constants/lines';
 

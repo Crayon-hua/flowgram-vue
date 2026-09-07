@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowJSON } from '@flowgram.ai/free-layout-core';
+import { WorkflowJSON } from '@flowgram-vue/free-layout-core';
 
 export const mockJSON: WorkflowJSON = {
   nodes: [

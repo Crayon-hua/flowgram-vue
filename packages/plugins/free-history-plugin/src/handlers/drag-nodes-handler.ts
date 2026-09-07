@@ -5,9 +5,9 @@
 
 /* eslint-disable @typescript-eslint/naming-convention */
 import { injectable, inject } from 'inversify';
-import { HistoryService } from '@flowgram.ai/history';
-import { type NodesDragEndEvent } from '@flowgram.ai/free-layout-core';
-import { TransformData } from '@flowgram.ai/core';
+import { HistoryService } from '@flowgram-vue/history';
+import { type NodesDragEndEvent } from '@flowgram-vue/free-layout-core';
+import { TransformData } from '@flowgram-vue/core';
 
 import { FreeOperationType, type IHandler } from '../types';
 

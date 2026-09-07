@@ -19,8 +19,8 @@ import {
 } from 'rxjs';
 import { flatten } from 'lodash-es';
 import { shallowEqual } from 'fast-equals';
-import { Disposable } from '@flowgram.ai/utils';
-import { Emitter } from '@flowgram.ai/utils';
+import { Disposable } from '@flowgram-vue/utils';
+import { Emitter } from '@flowgram-vue/utils';
 
 import { IVariableTable } from '../types';
 import { type Scope } from '../scope';

@@ -5,8 +5,8 @@
 
 import { mapValues } from 'lodash-es';
 import { inject, injectable, multiInject, optional, postConstruct } from 'inversify';
-import { Emitter } from '@flowgram.ai/utils';
-import { injectPlaygroundContext, PlaygroundContext } from '@flowgram.ai/core';
+import { Emitter } from '@flowgram-vue/utils';
+import { injectPlaygroundContext, PlaygroundContext } from '@flowgram-vue/core';
 
 import { AbilityClass, FormItemAbility } from '../models/form-item-ability';
 import { FormAbilityExtensionRegistry, FormModel } from '../models';

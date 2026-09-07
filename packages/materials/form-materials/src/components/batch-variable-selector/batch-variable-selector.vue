@@ -4,8 +4,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { PrivateScopeProvider } from '@flowgram.ai/node-variable-plugin';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { PrivateScopeProvider } from '@flowgram-vue/node-variable-plugin';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { VariableSelector, type VariableSelectorProps } from '@/components/variable-selector';
 

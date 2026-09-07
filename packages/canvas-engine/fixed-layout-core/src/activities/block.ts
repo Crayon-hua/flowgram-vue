@@ -12,7 +12,7 @@ import {
   type FlowTransitionLine,
   FlowTransitionLineEnum,
   LABEL_SIDE_TYPE,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 /**
  * block, block 的输入输出点由子节点决定

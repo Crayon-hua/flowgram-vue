@@ -4,9 +4,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { useCurrentEntity } from '@flowgram.ai/free-layout-core';
-import { useService } from '@flowgram.ai/core';
-import { BackgroundConfig, type BackgroundLayerOptions } from '@flowgram.ai/background-plugin';
+import { useCurrentEntity } from '@flowgram-vue/free-layout-core';
+import { useService } from '@flowgram-vue/core';
+import { BackgroundConfig, type BackgroundLayerOptions } from '@flowgram-vue/background-plugin';
 
 const node = useCurrentEntity();
 

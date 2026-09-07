@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowDocument, delay } from '@flowgram.ai/free-layout-core';
+import { WorkflowDocument, delay } from '@flowgram-vue/free-layout-core';
 
 /** 生成连线 */
 export const createBatchFunctionLines = async (params: {

@@ -4,7 +4,7 @@
  */
 
 import { ref, type Ref } from 'vue';
-import { FormModel, type FormItemDomRef } from '@flowgram.ai/form-core';
+import { FormModel, type FormItemDomRef } from '@flowgram-vue/form-core';
 
 interface HighlightProps {
   form: FormModel;

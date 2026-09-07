@@ -10,8 +10,8 @@ import {
   SelectionService,
   TransformData,
   type PlaygroundConfigRevealOpts,
-} from '@flowgram.ai/core';
-import { type Event, Rectangle, SizeSchema } from '@flowgram.ai/utils';
+} from '@flowgram-vue/core';
+import { type Event, Rectangle, SizeSchema } from '@flowgram-vue/utils';
 
 import { delay } from '../utils';
 import { WorkflowNodeEntity } from '../entities';

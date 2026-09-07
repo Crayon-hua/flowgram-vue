@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IPoint, Point, Rectangle } from '@flowgram.ai/utils';
+import { IPoint, Point, Rectangle } from '@flowgram-vue/utils';
 import {
   WorkflowLineEntity,
   WorkflowLineRenderContribution,
@@ -11,7 +11,7 @@ import {
   LineCenterPoint,
   getLineCenter,
   LineType,
-} from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/free-layout-core';
 
 import { LINE_PADDING } from '../../constants/lines';
 import { projectPointOnLine } from './point-on-line';

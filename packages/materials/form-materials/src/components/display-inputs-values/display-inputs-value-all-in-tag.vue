@@ -5,7 +5,7 @@
  */
 
 import { computed } from 'vue';
-import { useScopeAvailable } from '@flowgram.ai/variable-core';
+import { useScopeAvailable } from '@flowgram-vue/variable-core';
 
 import { type IInputsValues } from '@/shared/flow-value';
 import { FlowValueUtils } from '@/shared';

@@ -6,7 +6,7 @@
 import { h, type Component, type VNode } from 'vue';
 import { nanoid } from 'nanoid';
 import { injectable, inject } from 'inversify';
-import { Emitter } from '@flowgram.ai/utils';
+import { Emitter } from '@flowgram-vue/utils';
 
 import { TestRunConfig } from '../config';
 import { FormSchema, FormEngine, type FormInstance, type FormEngineProps } from '../../form-engine';

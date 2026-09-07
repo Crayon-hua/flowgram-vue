@@ -5,7 +5,7 @@
 
 import type { Component, VNode } from 'vue';
 
-import type { Validate, FieldState } from '@flowgram.ai/form';
+import type { Validate, FieldState } from '@flowgram-vue/form';
 
 /** field type */
 export type FormSchemaType = 'string' | 'number' | 'boolean' | 'object' | string;

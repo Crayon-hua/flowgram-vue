@@ -6,14 +6,14 @@
 
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 
-import { delay, type Disposable, type Rectangle } from '@flowgram.ai/utils';
+import { delay, type Disposable, type Rectangle } from '@flowgram-vue/utils';
 import {
   FlowDocument,
   FlowGroupController,
   FlowNodeEntity,
   FlowNodeRenderData,
-} from '@flowgram.ai/document';
-import { useEntityFromContext, useService } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { useEntityFromContext, useService } from '@flowgram-vue/core';
 
 import type { IGroupBoxHeader, IGroupNode } from '../type';
 

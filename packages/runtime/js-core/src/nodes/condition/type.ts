@@ -7,7 +7,7 @@ import {
   WorkflowVariableType,
   ConditionOperator,
   ConditionItem,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 export type Conditions = ConditionItem[];
 

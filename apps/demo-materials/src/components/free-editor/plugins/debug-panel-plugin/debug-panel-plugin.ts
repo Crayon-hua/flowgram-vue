@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { definePluginCreator } from '@flowgram.ai/free-layout-editor';
+import { definePluginCreator } from '@flowgram-vue/free-layout-editor';
 
 import { DebugPanelLayer } from './debug-panel-layer';
 

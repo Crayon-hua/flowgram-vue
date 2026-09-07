@@ -4,7 +4,7 @@
  */
 
 import { isNil } from 'lodash-es';
-import { ConditionOperator } from '@flowgram.ai/runtime-interface';
+import { ConditionOperator } from '@flowgram-vue/runtime-interface';
 
 import { ConditionHandler } from '../type';
 

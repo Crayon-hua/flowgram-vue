@@ -18,7 +18,7 @@ import {
   WorkflowNodeJSON,
   WorkflowNodeMeta,
   WorkflowSelectService,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 import type {
   WorkflowClipboardRect,

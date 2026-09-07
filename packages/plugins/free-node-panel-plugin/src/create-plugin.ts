@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { definePluginCreator, type PluginBindConfig, type PluginContext } from '@flowgram.ai/core';
+import { definePluginCreator, type PluginBindConfig, type PluginContext } from '@flowgram-vue/core';
 
 import { NodePanelPluginOptions } from './type';
 import { WorkflowNodePanelService } from './service';

@@ -8,8 +8,8 @@ import {
   ASTFactory,
   ScopeChain,
   VariableContainerModule,
-} from '@flowgram.ai/variable-core';
-import { createPlaygroundContainer } from '@flowgram.ai/core';
+} from '@flowgram-vue/variable-core';
+import { createPlaygroundContainer } from '@flowgram-vue/core';
 import {
   FreeLayoutScopeChain,
   FixedLayoutScopeChain,
@@ -19,13 +19,13 @@ import {
   bindGlobalScope,
   ScopeChainTransformService,
 } from '../src';
-import { EntityManager } from '@flowgram.ai/core';
-import { VariableEngine } from '@flowgram.ai/variable-core';
+import { EntityManager } from '@flowgram-vue/core';
+import { VariableEngine } from '@flowgram-vue/variable-core';
 import {
   FlowDocument,
   FlowDocumentContainerModule,
-} from '@flowgram.ai/document';
-import { WorkflowDocumentContainerModule } from '@flowgram.ai/free-layout-core';
+} from '@flowgram-vue/document';
+import { WorkflowDocumentContainerModule } from '@flowgram-vue/free-layout-core';
 
 export interface TestConfig extends VariableChainConfig {
   enableGlobalScope?: boolean;

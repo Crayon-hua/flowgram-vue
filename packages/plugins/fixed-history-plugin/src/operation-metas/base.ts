@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowOperation, FlowOperationBaseService } from '@flowgram.ai/document';
-import { PluginContext } from '@flowgram.ai/core';
-import { OperationMeta } from '@flowgram.ai/history';
+import { FlowOperation, FlowOperationBaseService } from '@flowgram-vue/document';
+import { PluginContext } from '@flowgram-vue/core';
+import { OperationMeta } from '@flowgram-vue/history';
 
 import { FixedHistoryOperationService } from '../services';
 

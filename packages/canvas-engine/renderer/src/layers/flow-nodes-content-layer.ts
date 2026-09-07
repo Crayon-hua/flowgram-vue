@@ -5,21 +5,21 @@
 
 import { defineComponent, Fragment, h, onMounted, provide, Teleport, type Component } from 'vue';
 import { inject, injectable } from 'inversify';
-import { Cache, type CacheOriginItem, domUtils } from '@flowgram.ai/utils';
+import { Cache, type CacheOriginItem, domUtils } from '@flowgram-vue/utils';
 import {
   FlowDocument,
   FlowDocumentTransformerEntity,
   FlowNodeEntity,
   FlowNodeRenderData,
   FlowNodeTransformData,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 import {
   Layer,
   observeEntity,
   observeEntityDatas,
   PlaygroundContainerFactory,
   PlaygroundEntityContextKey,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { wrapLayerRender } from '../layer-vue-provide';
 import { FlowRendererKey, FlowRendererRegistry } from '../flow-renderer-registry';

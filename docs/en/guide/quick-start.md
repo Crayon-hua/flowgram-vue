@@ -1,17 +1,17 @@
 # Scaffold
 
-`@flowgram.ai/create-app` generates a Vue 3 + Vite app.
+`@flowgram-vue/create-app` generates a Vue 3 + Vite app.
 
 ## Create
 
 ```bash
-pnpm dlx @flowgram.ai/create-app@latest
+pnpm dlx @flowgram-vue/create-app@latest
 ```
 
 Or pass a template:
 
 ```bash
-pnpm dlx @flowgram.ai/create-app@latest free-layout
+pnpm dlx @flowgram-vue/create-app@latest free-layout
 ```
 
 Valid ids: `free-layout`, `fixed-layout`, `vite`, `playground`.

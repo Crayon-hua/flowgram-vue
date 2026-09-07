@@ -4,9 +4,9 @@
  */
 
 import { cloneDeep } from 'lodash-es';
-import { type OperationMeta } from '@flowgram.ai/history';
-import { WorkflowDocument, type WorkflowNodeJSON } from '@flowgram.ai/free-layout-core';
-import { type PluginContext } from '@flowgram.ai/core';
+import { type OperationMeta } from '@flowgram-vue/history';
+import { WorkflowDocument, type WorkflowNodeJSON } from '@flowgram-vue/free-layout-core';
+import { type PluginContext } from '@flowgram-vue/core';
 
 import { type AddOrDeleteWorkflowNodeOperationValue, FreeOperationType } from '../types';
 import { FreeHistoryConfig } from '../free-history-config';

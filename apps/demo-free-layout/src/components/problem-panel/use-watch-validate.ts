@@ -7,7 +7,7 @@ import { useCallback, useEffect, useMemo, useState } from '@/vue-hooks';
 
 
 import { debounce } from 'lodash-es';
-import { useService, WorkflowDocument } from '@flowgram.ai/free-layout-editor';
+import { useService, WorkflowDocument } from '@flowgram-vue/free-layout-editor';
 
 import { ValidateService, type ValidateResult } from '../../services/validate-service';
 

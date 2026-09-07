@@ -10,20 +10,20 @@ Playground（`:5200`）没有侧栏加节点，本套件以 simple demo 为准�
 
 ```bash
 pnpm install
-pnpm --filter @flowgram.ai/e2e-free-layout exec playwright install chromium
-pnpm --filter @flowgram.ai/e2e-free-layout e2e:test
+pnpm --filter @flowgram-vue/e2e-free-layout exec playwright install chromium
+pnpm --filter @flowgram-vue/e2e-free-layout e2e:test
 ```
 
 若 `:5174` 已被占用，可指定端口：
 
 ```bash
 # PowerShell
-$env:E2E_PORT='4174'; pnpm --filter @flowgram.ai/e2e-free-layout e2e:test
+$env:E2E_PORT='4174'; pnpm --filter @flowgram-vue/e2e-free-layout e2e:test
 ```
 
 调试 / 更新截图：
 
 ```bash
-pnpm --filter @flowgram.ai/e2e-free-layout e2e:debug
-pnpm --filter @flowgram.ai/e2e-free-layout e2e:update-screenshot
+pnpm --filter @flowgram-vue/e2e-free-layout e2e:debug
+pnpm --filter @flowgram-vue/e2e-free-layout e2e:update-screenshot
 ```

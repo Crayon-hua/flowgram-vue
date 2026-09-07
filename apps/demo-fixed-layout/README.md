@@ -5,7 +5,7 @@ Best practices demo for fixed layout
 ## Installation
 
 ```shell
-npx @flowgram.ai/create-app@latest fixed-layout
+npx @flowgram-vue/create-app@latest fixed-layout
 ```
 
 ## Project Overview
@@ -21,12 +21,12 @@ npx @flowgram.ai/create-app@latest fixed-layout
 
 ### Core Dependencies
 
-- @flowgram.ai/fixed-layout-editor: Core dependency for the fixed-layout editor
-- @flowgram.ai/fixed-semi-materials: native HTML + CSS materials library
-- @flowgram.ai/form-materials: Form materials library
-- @flowgram.ai/group-plugin: Group plugin
-- @flowgram.ai/minimap-plugin: Minimap plugin
-- @flowgram.ai/export-plugin: Download/export plugin
+- @flowgram-vue/fixed-layout-editor: Core dependency for the fixed-layout editor
+- @flowgram-vue/fixed-semi-materials: native HTML + CSS materials library
+- @flowgram-vue/form-materials: Form materials library
+- @flowgram-vue/group-plugin: Group plugin
+- @flowgram-vue/minimap-plugin: Minimap plugin
+- @flowgram-vue/export-plugin: Download/export plugin
 
 ## Code Overview
 

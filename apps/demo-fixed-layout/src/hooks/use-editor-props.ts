@@ -5,10 +5,10 @@
 
 
 import { debounce } from 'lodash-es';
-import { createPanelManagerPlugin } from '@flowgram.ai/panel-manager-plugin';
-import { createMinimapPlugin } from '@flowgram.ai/minimap-plugin';
-import { createGroupPlugin } from '@flowgram.ai/group-plugin';
-import { defaultFixedSemiMaterials } from '@flowgram.ai/fixed-semi-materials';
+import { createPanelManagerPlugin } from '@flowgram-vue/panel-manager-plugin';
+import { createMinimapPlugin } from '@flowgram-vue/minimap-plugin';
+import { createGroupPlugin } from '@flowgram-vue/group-plugin';
+import { defaultFixedSemiMaterials } from '@flowgram-vue/fixed-semi-materials';
 import {
   FixedLayoutProps,
   FlowDocumentJSON,
@@ -16,8 +16,8 @@ import {
   FlowRendererKey,
   ShortcutsRegistry,
   ConstantKeys,
-} from '@flowgram.ai/fixed-layout-editor';
-import { createDownloadPlugin } from '@flowgram.ai/export-plugin';
+} from '@flowgram-vue/fixed-layout-editor';
+import { createDownloadPlugin } from '@flowgram-vue/export-plugin';
 
 import { type FlowNodeRegistry } from '../typings';
 import { shortcutGetter } from '../shortcuts';

@@ -7,7 +7,7 @@ import {
   definePluginCreator,
   FixedLayoutPluginContext,
   PluginCreator,
-} from '@flowgram.ai/fixed-layout-editor';
+} from '@flowgram-vue/fixed-layout-editor';
 
 import { readData } from '../../shortcuts/utils';
 

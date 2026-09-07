@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { useEntityFromContext } from '@flowgram.ai/core';
+import { useEntityFromContext } from '@flowgram-vue/core';
 
 import { type WorkflowNodeEntity } from '../entities';
 

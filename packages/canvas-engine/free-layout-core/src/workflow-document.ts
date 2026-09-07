@@ -5,21 +5,21 @@
 
 import { customAlphabet } from 'nanoid';
 import { inject, injectable, optional, postConstruct } from 'inversify';
-import { Emitter, type IPoint } from '@flowgram.ai/utils';
-import { NodeEngineContext } from '@flowgram.ai/form-core';
+import { Emitter, type IPoint } from '@flowgram-vue/utils';
+import { NodeEngineContext } from '@flowgram-vue/form-core';
 import {
   AddNodeData,
   FlowDocument,
   FlowNodeBaseType,
   FlowNodeTransformData,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 import {
   injectPlaygroundContext,
   PlaygroundConfigEntity,
   PlaygroundContext,
   PositionData,
   TransformData,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { WorkflowLinesManager } from './workflow-lines-manager';
 import {

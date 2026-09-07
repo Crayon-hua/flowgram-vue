@@ -4,7 +4,7 @@
  */
 
 import { describe, expect, it } from 'vitest';
-import { WorkflowSchema } from '@flowgram.ai/runtime-interface';
+import { WorkflowSchema } from '@flowgram-vue/runtime-interface';
 
 import { schemaFormat } from './schema-format';
 

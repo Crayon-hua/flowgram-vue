@@ -5,8 +5,8 @@
 
 import { get, omit, set } from 'lodash-es';
 import { Immer } from 'immer';
-import { getNodePrivateScope, getNodeScope } from '@flowgram.ai/variable-layout';
-import { defineFormPluginCreator } from '@flowgram.ai/node';
+import { getNodePrivateScope, getNodeScope } from '@flowgram-vue/variable-layout';
+import { defineFormPluginCreator } from '@flowgram-vue/node';
 
 import { FlowValueUtils } from '@/shared';
 

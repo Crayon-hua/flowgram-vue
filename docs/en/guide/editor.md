@@ -1,13 +1,13 @@
 # Editor
 
-Free layout: `@flowgram.ai/free-layout-editor`. Fixed layout: `@flowgram.ai/fixed-layout-editor`. Both sit on `@flowgram.ai/editor` and `@flowgram.ai/playground-vue`.
+Free layout: `@flowgram-vue/free-layout-editor`. Fixed layout: `@flowgram-vue/fixed-layout-editor`. Both sit on `@flowgram-vue/editor` and `@flowgram-vue/playground-vue`.
 
 ## Free layout
 
 ```vue
 <script setup lang="ts">
-import { EditorRenderer, FreeLayoutEditorProvider } from '@flowgram.ai/free-layout-editor'
-import '@flowgram.ai/free-layout-editor/index.css'
+import { EditorRenderer, FreeLayoutEditorProvider } from '@flowgram-vue/free-layout-editor'
+import '@flowgram-vue/free-layout-editor/index.css'
 </script>
 
 <template>
@@ -33,8 +33,8 @@ import '@flowgram.ai/free-layout-editor/index.css'
 
 ```vue
 <script setup lang="ts">
-import { EditorRenderer, FixedLayoutEditorProvider } from '@flowgram.ai/fixed-layout-editor'
-import '@flowgram.ai/fixed-layout-editor/index.css'
+import { EditorRenderer, FixedLayoutEditorProvider } from '@flowgram-vue/fixed-layout-editor'
+import '@flowgram-vue/fixed-layout-editor/index.css'
 </script>
 
 <template>
@@ -49,5 +49,5 @@ Node position comes from structure (sequence, branch, loop), not free coordinate
 ## CSS
 
 ```ts
-import '@flowgram.ai/free-layout-editor/index.css'
+import '@flowgram-vue/free-layout-editor/index.css'
 ```

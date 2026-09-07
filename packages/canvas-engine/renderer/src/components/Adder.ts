@@ -10,8 +10,8 @@ import {
   type FlowNodeTransitionData,
   type FlowNodeEntity,
   FlowDragService,
-} from '@flowgram.ai/document';
-import { useService } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { useService } from '@flowgram-vue/core';
 
 import { FlowRendererKey, type FlowRendererRegistry } from '../flow-renderer-registry';
 import { getTransitionLabelHoverHeight, getTransitionLabelHoverWidth } from './utils';

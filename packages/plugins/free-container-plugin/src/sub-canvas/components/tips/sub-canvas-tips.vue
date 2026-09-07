@@ -6,7 +6,7 @@
 
 import { defineComponent, h, type PropType, type VNode } from 'vue';
 
-import { I18n } from '@flowgram.ai/i18n';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { useControlTips } from './use-control';
 import { isMacOS } from './is-mac-os';

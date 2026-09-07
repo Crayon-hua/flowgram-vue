@@ -6,9 +6,9 @@
 import { computed, defineComponent, h, inject } from 'vue';
 import type { Component } from 'vue';
 import { isNil } from 'lodash-es';
-import { Point } from '@flowgram.ai/utils';
-import { type FlowTransitionLine } from '@flowgram.ai/document';
-import { PlaygroundVueContainerKey } from '@flowgram.ai/core';
+import { Point } from '@flowgram-vue/utils';
+import { type FlowTransitionLine } from '@flowgram-vue/document';
+import { PlaygroundVueContainerKey } from '@flowgram-vue/core';
 
 import { useBaseColor } from '../hooks/use-base-color';
 import { DEFAULT_LINE_ATTRS, DEFAULT_RADIUS, getHorizontalVertices, getVertices } from './utils';

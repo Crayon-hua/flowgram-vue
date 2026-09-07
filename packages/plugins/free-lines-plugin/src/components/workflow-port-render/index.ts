@@ -19,9 +19,9 @@ import {
   type WorkflowPortEntity,
   usePlaygroundReadonlyState,
   WorkflowLinesManager,
-} from '@flowgram.ai/free-layout-core';
-import { MouseTouchEvent, useService } from '@flowgram.ai/core';
-import type { Disposable } from '@flowgram.ai/utils';
+} from '@flowgram-vue/free-layout-core';
+import { MouseTouchEvent, useService } from '@flowgram-vue/core';
+import type { Disposable } from '@flowgram-vue/utils';
 
 import { PORT_BG_CLASS_NAME } from '../../constants/points';
 import CrossHair from './cross-hair';

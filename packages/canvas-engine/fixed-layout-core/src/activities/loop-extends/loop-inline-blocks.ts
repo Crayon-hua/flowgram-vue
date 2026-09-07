@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Point } from '@flowgram.ai/utils';
-import { FlowTextKey } from '@flowgram.ai/renderer';
+import { Point } from '@flowgram-vue/utils';
+import { FlowTextKey } from '@flowgram-vue/renderer';
 import {
   FlowNodeBaseType,
   type FlowNodeRegistry,
@@ -14,7 +14,7 @@ import {
   FlowTransitionLineEnum,
   getDefaultSpacing,
   ConstantKeys,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { LoopSpacings } from './constants';
 

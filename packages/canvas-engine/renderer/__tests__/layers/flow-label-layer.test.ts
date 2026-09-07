@@ -11,12 +11,12 @@ import {
   FlowDocument,
   FlowDocumentContainerModule,
   FlowDocumentContribution,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 import {
   createDefaultPlaygroundConfig,
   PlaygroundConfig,
   PlaygroundContainerModule,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { FlowLabelsLayer } from '../../src/layers/flow-labels-layer';
 import { FlowRendererRegistry, FlowTextKey } from '../../src/flow-renderer-registry';
@@ -76,7 +76,7 @@ describe('flow-label-layer', () => {
   });
 
   it('test render', () => {
-    vi.mock('@flowgram.ai/core', async (importOriginal) => {
+    vi.mock('@flowgram-vue/core', async (importOriginal) => {
       const contextMaker = {
         makeFormItemMaterialContext: vi.fn().mockReturnValue('mock-context'),
         isDragBranch: true,

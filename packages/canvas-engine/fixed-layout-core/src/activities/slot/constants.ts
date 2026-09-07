@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowRendererKey } from '@flowgram.ai/renderer';
+import { FlowRendererKey } from '@flowgram-vue/renderer';
 
 export const RENDER_SLOT_ADDER_KEY: string = FlowRendererKey.SLOT_ADDER;
 export const RENDER_SLOT_LABEL_KEY: string = FlowRendererKey.SLOT_LABEL;

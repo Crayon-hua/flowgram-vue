@@ -5,7 +5,7 @@
 
 import { defineComponent, h, type PropType, type VNode } from 'vue';
 
-import { Form } from '@flowgram.ai/form';
+import { Form } from '@flowgram-vue/form';
 
 import { FormSchema, FormComponents } from '../types';
 import { useCreateForm, type UseCreateFormOptions } from '../hooks';

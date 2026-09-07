@@ -5,7 +5,7 @@
 
 import type { CSSProperties } from 'vue';
 
-import type { IPoint, Rectangle } from '@flowgram.ai/utils';
+import type { IPoint, Rectangle } from '@flowgram-vue/utils';
 
 export interface MinimapCanvasStyle {
   canvasWidth: number;

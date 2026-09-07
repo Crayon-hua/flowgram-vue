@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Point } from '@flowgram.ai/utils';
-import { FlowRendererKey } from '@flowgram.ai/renderer';
+import { Point } from '@flowgram-vue/utils';
+import { FlowRendererKey } from '@flowgram-vue/renderer';
 import {
   DEFAULT_SPACING,
   FlowNodeBaseType,
@@ -16,7 +16,7 @@ import {
   FlowLayoutDefault,
   ConstantKeys,
   getDefaultSpacing,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 /**
  * 水平 Block 的偏移

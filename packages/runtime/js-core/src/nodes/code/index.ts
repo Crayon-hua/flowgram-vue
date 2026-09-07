@@ -11,7 +11,7 @@ import {
   FlowGramNode,
   INode,
   INodeExecutor,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 export interface CodeExecutorInputs {
   params: Record<string, any>;

@@ -5,7 +5,7 @@
 
 import { watch } from 'vue';
 
-import { useCurrentEntity } from '@flowgram.ai/free-layout-core';
+import { useCurrentEntity } from '@flowgram-vue/free-layout-core';
 
 import { NodeSize } from './use-node-size';
 

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowNodeEntity } from '@flowgram.ai/free-layout-editor';
+import { WorkflowNodeEntity } from '@flowgram-vue/free-layout-editor';
 
 const HeightCollapsed = 54;
 const HeightExpanded = 225;

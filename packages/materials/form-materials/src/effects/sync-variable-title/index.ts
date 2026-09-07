@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeVariableData } from '@flowgram.ai/variable-layout';
-import { type FlowNodeRegistry } from '@flowgram.ai/document';
-import { DataEvent, type Effect, type EffectOptions } from '@flowgram.ai/node';
+import { FlowNodeVariableData } from '@flowgram-vue/variable-layout';
+import { type FlowNodeRegistry } from '@flowgram-vue/document';
+import { DataEvent, type Effect, type EffectOptions } from '@flowgram-vue/node';
 
 export const syncVariableTitle: EffectOptions[] = [
   {

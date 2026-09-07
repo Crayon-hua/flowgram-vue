@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { definePluginCreator } from '@flowgram.ai/core';
+import { definePluginCreator } from '@flowgram-vue/core';
 
 import { BackgroundConfig, BackgroundLayer, BackgroundLayerOptions } from './background-layer';
 

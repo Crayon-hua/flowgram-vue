@@ -4,8 +4,8 @@
  */
 
 import { describe, it, expect } from 'vitest';
-import { WorkflowDocument } from '@flowgram.ai/free-layout-core';
-import { HistoryService } from '@flowgram.ai/free-history-plugin';
+import { WorkflowDocument } from '@flowgram-vue/free-layout-core';
+import { HistoryService } from '@flowgram-vue/free-history-plugin';
 
 import { mockJSON } from '../__mocks__/flow.mocks';
 import { createEditor } from './create-editor';

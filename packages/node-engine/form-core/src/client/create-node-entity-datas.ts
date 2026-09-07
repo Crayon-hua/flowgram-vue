@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { EntityDataRegistry } from '@flowgram.ai/core';
+import { EntityDataRegistry } from '@flowgram-vue/core';
 
 import { FlowNodeFormData } from '../form';
 import { FlowNodeErrorData } from '../error';

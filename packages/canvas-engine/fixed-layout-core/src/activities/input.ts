@@ -10,7 +10,7 @@ import {
   FlowTransitionLineEnum,
   LABEL_SIDE_TYPE,
   FlowTransitionLabelEnum,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 /**
  * 输入节点

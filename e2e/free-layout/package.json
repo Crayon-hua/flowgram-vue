@@ -1,5 +1,5 @@
 {
-  "name": "@flowgram.ai/e2e-free-layout",
+  "name": "@flowgram-vue/e2e-free-layout",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -15,7 +15,7 @@
     "e2e:update-screenshot": "playwright test --update-snapshots"
   },
   "devDependencies": {
-    "@flowgram.ai/eslint-config": "workspace:*",
+    "@flowgram-vue/eslint-config": "workspace:*",
     "@playwright/test": "^1.55.1",
     "@types/node": "^20",
     "eslint": "^9.0.0",

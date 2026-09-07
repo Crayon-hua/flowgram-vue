@@ -1,11 +1,10 @@
 {
-  "name": "@flowgram.ai/free-layout-editor",
-  "version": "0.1.8",
-  "private": true,
+  "name": "@flowgram-vue/free-layout-editor",
+  "version": "0.2.0",
   "type": "module",
   "license": "MIT",
   "homepage": "https://flowgram.ai/",
-  "repository": "https://github.com/bytedance/flowgram.ai",
+  "repository": "https://github.com/Crayon-hua/flowgram-vue",
   "description": "Vue free-layout editor for FlowGram.",
   "exports": {
     ".": "./src/index.ts",
@@ -20,24 +19,27 @@
     "index.css"
   ],
   "scripts": {
-    "build": "tsc --noEmit",
+    "build": "flowgram-build",
     "test": "vitest run",
     "test:cov": "vitest run --coverage",
     "lint": "eslint .",
     "ts-check": "tsc --noEmit",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "build:fast": "flowgram-build --fast",
+    "build:watch": "flowgram-build --watch",
+    "prepack": "pnpm run build"
   },
   "dependencies": {
-    "@flowgram.ai/editor": "workspace:*",
-    "@flowgram.ai/free-auto-layout-plugin": "workspace:*",
-    "@flowgram.ai/free-history-plugin": "workspace:*",
-    "@flowgram.ai/free-hover-plugin": "workspace:*",
-    "@flowgram.ai/free-layout-core": "workspace:*",
-    "@flowgram.ai/free-lines-plugin": "workspace:*",
-    "@flowgram.ai/free-stack-plugin": "workspace:*",
-    "@flowgram.ai/history": "workspace:*",
-    "@flowgram.ai/select-box-plugin": "workspace:*",
-    "@flowgram.ai/utils": "workspace:*",
+    "@flowgram-vue/editor": "workspace:*",
+    "@flowgram-vue/free-auto-layout-plugin": "workspace:*",
+    "@flowgram-vue/free-history-plugin": "workspace:*",
+    "@flowgram-vue/free-hover-plugin": "workspace:*",
+    "@flowgram-vue/free-layout-core": "workspace:*",
+    "@flowgram-vue/free-lines-plugin": "workspace:*",
+    "@flowgram-vue/free-stack-plugin": "workspace:*",
+    "@flowgram-vue/history": "workspace:*",
+    "@flowgram-vue/select-box-plugin": "workspace:*",
+    "@flowgram-vue/utils": "workspace:*",
     "clsx": "^1.1.1",
     "inversify": "^6.0.1",
     "reflect-metadata": "~0.2.2"
@@ -46,8 +48,8 @@
     "vue": "^3.3.0"
   },
   "devDependencies": {
-    "@flowgram.ai/eslint-config": "workspace:*",
-    "@flowgram.ai/ts-config": "workspace:*",
+    "@flowgram-vue/eslint-config": "workspace:*",
+    "@flowgram-vue/ts-config": "workspace:*",
     "@types/bezier-js": "4.1.3",
     "@types/lodash-es": "^4.17.12",
     "@types/node": "^20",
@@ -58,10 +60,22 @@
     "jsdom": "^26.1.0",
     "typescript": "^5.8.3",
     "vitest": "^3.2.4",
-    "vue": "^3.5.18"
+    "vue": "^3.5.18",
+    "@flowgram-vue/build-config": "workspace:*"
   },
   "publishConfig": {
     "access": "public",
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js",
+        "require": "./dist/index.cjs"
+      },
+      "./index.css": "./index.css"
+    }
   }
 }

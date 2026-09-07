@@ -3,11 +3,11 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowRendererKey } from '@flowgram.ai/renderer';
+import { FlowRendererKey } from '@flowgram-vue/renderer';
 
 import { defaultFixedSemiMaterials, PlaygroundTools } from '../src';
 
-describe('@flowgram.ai/fixed-semi-materials', () => {
+describe('@flowgram-vue/fixed-semi-materials', () => {
   test('registers native Vue chrome for add/collapse keys', () => {
     expect(defaultFixedSemiMaterials[FlowRendererKey.ADDER]).toBeTruthy();
     expect(defaultFixedSemiMaterials[FlowRendererKey.COLLAPSE]).toBeTruthy();

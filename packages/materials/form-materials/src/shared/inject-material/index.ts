@@ -4,8 +4,8 @@
  */
 
 import { defineComponent, h, type Component } from 'vue';
-import { FlowRendererComponentType, FlowRendererRegistry } from '@flowgram.ai/renderer';
-import { usePlaygroundContainer } from '@flowgram.ai/core';
+import { FlowRendererComponentType, FlowRendererRegistry } from '@flowgram-vue/renderer';
+import { usePlaygroundContainer } from '@flowgram-vue/core';
 
 type WithRenderKey<T> = T & { renderKey?: string };
 

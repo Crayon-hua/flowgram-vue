@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeBaseType } from '@flowgram.ai/document';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
 
 export enum SlotNodeType {
   Slot = FlowNodeBaseType.SLOT,

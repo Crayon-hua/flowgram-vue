@@ -9,7 +9,7 @@ import {
   WorkflowInputs,
   WorkflowOutputs,
   WorkflowStatus,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 import {
   injectable,
   inject,
@@ -18,7 +18,7 @@ import {
   WorkflowLineEntity,
   WorkflowNodeEntity,
   Emitter,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 import { WorkflowRuntimeClient } from '../client';
 import { GetGlobalVariableSchema } from '../../variable-panel-plugin';

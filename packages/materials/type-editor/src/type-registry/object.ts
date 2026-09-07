@@ -4,7 +4,7 @@
  */
 
 import { h } from 'vue';
-import { JsonSchemaTypeRegistryCreator } from '@flowgram.ai/json-schema';
+import { JsonSchemaTypeRegistryCreator } from '@flowgram-vue/json-schema';
 
 export const objectRegistryCreator: JsonSchemaTypeRegistryCreator = () => ({
   type: 'object',

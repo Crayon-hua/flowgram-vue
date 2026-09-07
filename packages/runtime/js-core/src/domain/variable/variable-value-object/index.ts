@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { IVariable, VOData } from '@flowgram.ai/runtime-interface';
+import { IVariable, VOData } from '@flowgram-vue/runtime-interface';
 
 import { uuid } from '../../../infrastructure/utils';
 

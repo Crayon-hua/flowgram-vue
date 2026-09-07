@@ -5,14 +5,14 @@
 
 import type { VNode } from 'vue';
 
-import { FormModel, IFormMeta, NodeContext } from '@flowgram.ai/form-core';
-import { FieldName, FieldValue } from '@flowgram.ai/form';
+import { FormModel, IFormMeta, NodeContext } from '@flowgram-vue/form-core';
+import { FieldName, FieldValue } from '@flowgram-vue/form';
 import {
   FormRenderProps,
   IForm,
   Validate as FormValidate,
   ValidateTrigger,
-} from '@flowgram.ai/form';
+} from '@flowgram-vue/form';
 
 import { FormPlugin } from './form-plugin';
 import { FormModelV2 } from './form-model-v2';

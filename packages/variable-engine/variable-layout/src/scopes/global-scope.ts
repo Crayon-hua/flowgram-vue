@@ -4,7 +4,7 @@
  */
 
 import { injectable, interfaces } from 'inversify';
-import { Scope, VariableEngine } from '@flowgram.ai/variable-core';
+import { Scope, VariableEngine } from '@flowgram-vue/variable-core';
 
 /**
  * Global Scope stores all variables that are not scoped to any node.

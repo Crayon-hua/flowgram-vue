@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { Emitter } from '@flowgram.ai/utils';
-import { EntityManager } from '@flowgram.ai/core';
+import { Emitter } from '@flowgram-vue/utils';
+import { EntityManager } from '@flowgram-vue/core';
 
 import { FlowGroupUtils } from './flow-group-service/flow-group-utils';
 import {

@@ -5,11 +5,11 @@
 
 import { throttle } from 'lodash-es';
 import { inject, injectable } from 'inversify';
-import { Disposable, DisposableCollection, IPoint, Rectangle } from '@flowgram.ai/utils';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
-import { FlowNodeBaseType } from '@flowgram.ai/document';
-import { FlowDocument } from '@flowgram.ai/document';
-import { MouseTouchEvent, PlaygroundConfigEntity } from '@flowgram.ai/core';
+import { Disposable, DisposableCollection, IPoint, Rectangle } from '@flowgram-vue/utils';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
+import { FlowDocument } from '@flowgram-vue/document';
+import { MouseTouchEvent, PlaygroundConfigEntity } from '@flowgram-vue/core';
 
 import type { MinimapRenderContext, MinimapServiceOptions, MinimapCanvasStyle } from './type';
 import { MinimapDraw } from './draw';

@@ -4,10 +4,10 @@
  */
 import { Fragment, h } from 'vue';
 
-import { Field } from '@flowgram.ai/form';
-import type { FieldRenderProps } from '@flowgram.ai/form';
-import { createMinimapPlugin } from '@flowgram.ai/minimap-plugin';
-import { defaultFixedSemiMaterials } from '@flowgram.ai/fixed-semi-materials';
+import { Field } from '@flowgram-vue/form';
+import type { FieldRenderProps } from '@flowgram-vue/form';
+import { createMinimapPlugin } from '@flowgram-vue/minimap-plugin';
+import { defaultFixedSemiMaterials } from '@flowgram-vue/fixed-semi-materials';
 
 import { initialData } from '../initial-data';
 import { nodeRegistries } from '../node-registries';

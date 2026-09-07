@@ -9,7 +9,7 @@ import {
   type FieldRenderProps,
   type FormMeta,
   type FormRenderProps,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 export const render = (_props: FormRenderProps<FormData>) => {
   return h(

@@ -4,13 +4,13 @@
  */
 
 import { h, type CSSProperties, type Component, type VNode } from 'vue';
-import { type IPoint, Rectangle } from '@flowgram.ai/utils';
+import { type IPoint, Rectangle } from '@flowgram-vue/utils';
 import {
   type CustomLabelProps,
   type FlowNodeTransitionData,
   type FlowTransitionLabel,
   FlowTransitionLabelEnum,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { type FlowRendererRegistry } from '../flow-renderer-registry';
 import CollapseAdder from './CollapseAdder';

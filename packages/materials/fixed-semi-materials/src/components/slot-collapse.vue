@@ -8,7 +8,7 @@ import {
   FlowNodeRenderData,
   FlowNodeTransformData,
   type FlowNodeEntity,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import Collapse from './collapse.vue';
 

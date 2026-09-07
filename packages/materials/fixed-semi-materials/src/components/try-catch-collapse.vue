@@ -8,9 +8,9 @@ import {
   FlowNodeEntity,
   FlowNodeRenderData,
   FlowNodeTransformData,
-} from '@flowgram.ai/document';
-import { FlowRendererRegistry, FlowTextKey, useBaseColor } from '@flowgram.ai/renderer';
-import { usePlayground } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { FlowRendererRegistry, FlowTextKey, useBaseColor } from '@flowgram-vue/renderer';
+import { usePlayground } from '@flowgram-vue/core';
 
 import { IconChevronLeft } from '../assets';
 

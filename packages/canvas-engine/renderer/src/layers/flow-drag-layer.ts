@@ -6,7 +6,7 @@
 import { h, Teleport } from 'vue';
 import type { Component } from 'vue';
 import { inject, injectable } from 'inversify';
-import { Rectangle, Xor } from '@flowgram.ai/utils';
+import { Rectangle, Xor } from '@flowgram-vue/utils';
 import {
   FlowDocument,
   FlowNodeBaseType,
@@ -18,7 +18,7 @@ import {
   type LABEL_SIDE_TYPE,
   FlowDragService,
   FlowNodeJSON,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 import {
   EditorState,
   EditorStateConfigEntity,
@@ -28,7 +28,7 @@ import {
   PlaygroundConfigEntity,
   PlaygroundContainerFactory,
   PlaygroundDrag,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { wrapLayerRender } from '../layer-vue-provide';
 import {

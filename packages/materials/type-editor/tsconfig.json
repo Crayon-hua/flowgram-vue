@@ -1,9 +1,9 @@
 {
-  "extends": "@flowgram.ai/ts-config/tsconfig.flow.path.json",
+  "extends": "@flowgram-vue/ts-config/tsconfig.flow.path.json",
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-      "@flowgram.ai/json-schema": ["./src/json-schema-exports.ts"]
+      "@flowgram-vue/json-schema": ["./src/json-schema-exports.ts"]
     },
     "types": ["vitest/globals", "node"]
   },

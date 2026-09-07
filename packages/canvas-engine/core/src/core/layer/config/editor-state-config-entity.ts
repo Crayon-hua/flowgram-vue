@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Disposable, Emitter } from '@flowgram.ai/utils';
+import { Disposable, Emitter } from '@flowgram-vue/utils';
 import { ConfigEntity, EntityOpts } from '../../../common';
 import type { PlaygroundConfigEntity } from './playground-config-entity';
 

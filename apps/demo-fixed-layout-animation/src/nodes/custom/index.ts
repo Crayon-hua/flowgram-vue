@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeMeta, FlowNodeRegistry } from '@flowgram.ai/document';
+import { FlowNodeMeta, FlowNodeRegistry } from '@flowgram-vue/document';
 
 export const CustomNodeRegistry: FlowNodeRegistry<FlowNodeMeta> = {
   type: 'custom',

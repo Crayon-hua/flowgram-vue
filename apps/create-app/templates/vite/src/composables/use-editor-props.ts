@@ -4,10 +4,10 @@
  */
 import { Fragment, h } from 'vue';
 
-import { Field } from '@flowgram.ai/form';
-import type { FieldRenderProps } from '@flowgram.ai/form';
-import { createFreeSnapPlugin } from '@flowgram.ai/free-snap-plugin';
-import { createMinimapPlugin } from '@flowgram.ai/minimap-plugin';
+import { Field } from '@flowgram-vue/form';
+import type { FieldRenderProps } from '@flowgram-vue/form';
+import { createFreeSnapPlugin } from '@flowgram-vue/free-snap-plugin';
+import { createMinimapPlugin } from '@flowgram-vue/minimap-plugin';
 
 import DefaultNode from '../components/default-node.vue';
 import { initialData } from '../initial-data';

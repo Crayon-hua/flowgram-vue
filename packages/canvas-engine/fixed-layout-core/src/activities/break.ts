@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeBaseType, type FlowNodeRegistry } from '@flowgram.ai/document';
+import { FlowNodeBaseType, type FlowNodeRegistry } from '@flowgram-vue/document';
 
 /**
  * Break 节点, 用于分支断开

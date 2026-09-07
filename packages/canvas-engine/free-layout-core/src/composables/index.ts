@@ -14,7 +14,7 @@ export {
   useEntityFromContext,
   useEntityDataFromContext,
   useRefresh,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 export * from './typings';
 export * from './use-node-render';
 export * from './use-node-render-context';

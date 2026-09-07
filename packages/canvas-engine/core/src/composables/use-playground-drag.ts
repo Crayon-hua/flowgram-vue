@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Disposable } from '@flowgram.ai/utils';
+import { Disposable } from '@flowgram-vue/utils';
 
 import { PlaygroundDragOptions, PlaygroundDrag } from '../core';
 import { usePlayground } from './use-playground';

@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowDocument, FlowNodeEntity } from '@flowgram.ai/document';
-import { TransformData } from '@flowgram.ai/core';
+import { FlowDocument, FlowNodeEntity } from '@flowgram-vue/document';
+import { TransformData } from '@flowgram-vue/core';
 
 const getNodesRect = (nodes: FlowNodeEntity[]) => {
   const rects = nodes

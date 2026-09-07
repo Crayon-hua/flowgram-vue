@@ -15,7 +15,7 @@ import {
 import { nanoid } from 'nanoid';
 import { isNil, omitBy } from 'lodash-es';
 import { shallowEqual } from 'fast-equals';
-import { Disposable, DisposableCollection } from '@flowgram.ai/utils';
+import { Disposable, DisposableCollection } from '@flowgram-vue/utils';
 
 import { subsToDisposable } from '../utils/toDisposable';
 import { updateChildNodeHelper } from './utils/helpers';

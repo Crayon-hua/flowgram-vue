@@ -19,7 +19,7 @@ export async function syncMaterial(cliOpts: MaterialCliOptions) {
   const { refreshProjectImports, targetMaterialRootDir } = cliOpts;
 
   // materialName can be undefined
-  console.log(chalk.bold('🚀 Welcome to @flowgram.ai form-materials CLI!'));
+  console.log(chalk.bold('🚀 Welcome to @flowgram-vue/form-materials CLI!'));
 
   const project = await Project.getSingleton();
   project.printInfo();
@@ -32,12 +32,12 @@ export async function syncMaterial(cliOpts: MaterialCliOptions) {
   if (!project.flowgramVersion) {
     throw new Error(
       chalk.red(
-        '❌ Please install @flowgram.ai/fixed-layout-editor or @flowgram.ai/free-layout-editor'
+        '❌ Please install @flowgram-vue/fixed-layout-editor or @flowgram-vue/free-layout-editor'
       )
     );
   }
 
-  const formMaterialPkg = await loadNpm('@flowgram.ai/form-materials');
+  const formMaterialPkg = await loadNpm('@flowgram-vue/form-materials');
 
   let selectedMaterials: Material[] = await getSelectedMaterials(cliOpts, formMaterialPkg);
 

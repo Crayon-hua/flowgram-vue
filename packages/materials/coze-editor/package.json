@@ -1,11 +1,10 @@
 {
-  "name": "@flowgram.ai/coze-editor",
-  "version": "0.1.8",
-  "private": true,
+  "name": "@flowgram-vue/coze-editor",
+  "version": "0.2.0",
   "type": "module",
   "license": "MIT",
   "homepage": "https://flowgram.ai/",
-  "repository": "https://github.com/bytedance/flowgram.ai",
+  "repository": "https://github.com/Crayon-hua/flowgram-vue",
   "description": "Monaco-based code editor Vue wrapper. Public API aligned with @coze-editor/editor/react.",
   "exports": {
     ".": "./src/index.ts",
@@ -32,11 +31,14 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc --noEmit",
+    "build": "flowgram-build",
     "test": "vitest run",
     "lint": "eslint .",
     "ts-check": "tsc --noEmit",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "build:fast": "flowgram-build --fast",
+    "build:watch": "flowgram-build --watch",
+    "prepack": "pnpm run build"
   },
   "dependencies": {
     "@guolao/vue-monaco-editor": "^1.5.5",
@@ -46,8 +48,8 @@
     "vue": "^3.3.0"
   },
   "devDependencies": {
-    "@flowgram.ai/eslint-config": "workspace:*",
-    "@flowgram.ai/ts-config": "workspace:*",
+    "@flowgram-vue/eslint-config": "workspace:*",
+    "@flowgram-vue/ts-config": "workspace:*",
     "@types/node": "^20",
     "@vitejs/plugin-vue": "^6.0.1",
     "@vue/test-utils": "^2.4.6",
@@ -55,10 +57,91 @@
     "jsdom": "^26.1.0",
     "typescript": "^5.8.3",
     "vitest": "^3.2.4",
-    "vue": "^3.5.18"
+    "vue": "^3.5.18",
+    "@flowgram-vue/build-config": "workspace:*"
   },
   "publishConfig": {
     "access": "public",
-    "registry": "https://registry.npmjs.org/"
+    "registry": "https://registry.npmjs.org/",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.js",
+        "require": "./dist/index.cjs"
+      },
+      "./vue": {
+        "types": "./dist/vue.d.ts",
+        "import": "./dist/vue.js",
+        "require": "./dist/vue.cjs"
+      },
+      "./react": {
+        "types": "./dist/react.d.ts",
+        "import": "./dist/react.js",
+        "require": "./dist/react.cjs"
+      },
+      "./preset-code": {
+        "types": "./dist/preset-code.d.ts",
+        "import": "./dist/preset-code.js",
+        "require": "./dist/preset-code.cjs"
+      },
+      "./preset-none": {
+        "types": "./dist/preset-none.d.ts",
+        "import": "./dist/preset-none.js",
+        "require": "./dist/preset-none.cjs"
+      },
+      "./preset-expression": {
+        "types": "./dist/preset-expression.d.ts",
+        "import": "./dist/preset-expression.js",
+        "require": "./dist/preset-expression.cjs"
+      },
+      "./preset-prompt": {
+        "types": "./dist/preset-prompt.d.ts",
+        "import": "./dist/preset-prompt.js",
+        "require": "./dist/preset-prompt.cjs"
+      },
+      "./preset-universal": {
+        "types": "./dist/preset-universal.d.ts",
+        "import": "./dist/preset-universal.js",
+        "require": "./dist/preset-universal.cjs"
+      },
+      "./preset-variable": {
+        "types": "./dist/preset-variable.d.ts",
+        "import": "./dist/preset-variable.js",
+        "require": "./dist/preset-variable.cjs"
+      },
+      "./language-json": {
+        "types": "./dist/language-json.d.ts",
+        "import": "./dist/language-json.js",
+        "require": "./dist/language-json.cjs"
+      },
+      "./language-python": {
+        "types": "./dist/language-python.d.ts",
+        "import": "./dist/language-python.js",
+        "require": "./dist/language-python.cjs"
+      },
+      "./language-shell": {
+        "types": "./dist/language-shell.d.ts",
+        "import": "./dist/language-shell.js",
+        "require": "./dist/language-shell.cjs"
+      },
+      "./language-sql": {
+        "types": "./dist/language-sql.d.ts",
+        "import": "./dist/language-sql.js",
+        "require": "./dist/language-sql.cjs"
+      },
+      "./language-typescript": {
+        "types": "./dist/language-typescript.d.ts",
+        "import": "./dist/language-typescript.js",
+        "require": "./dist/language-typescript.cjs"
+      },
+      "./language-typescript/worker": {
+        "types": "./dist/language-typescript/worker.d.ts",
+        "import": "./dist/language-typescript/worker.js",
+        "require": "./dist/language-typescript/worker.cjs"
+      }
+    }
   }
 }

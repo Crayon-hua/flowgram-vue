@@ -9,10 +9,14 @@ import { getLatestVersion } from '../utils/npm';
 import { traverseRecursiveFiles } from '../utils/file';
 
 export async function updateFlowgramVersion(inputVersion?: string) {
-  console.log(chalk.bold('🚀 Welcome to @flowgram.ai update-version helper'));
+  console.log(chalk.bold('🚀 Welcome to @flowgram-vue update-version helper'));
 
-  // Get latest version
-  const latestVersion = await getLatestVersion('@flowgram.ai/editor');
+  let latestVersion: string;
+  try {
+    latestVersion = await getLatestVersion('@flowgram-vue/editor');
+  } catch {
+    latestVersion = '0.2.0';
+  }
   const currentPath = process.cwd();
   console.log('- Latest flowgram version: ', latestVersion);
   console.log('- Current Path: ', currentPath);
@@ -27,7 +31,7 @@ export async function updateFlowgramVersion(inputVersion?: string) {
       const json = JSON.parse(file.content);
       if (json.dependencies) {
         for (const key in json.dependencies) {
-          if (key.startsWith('@flowgram.ai/')) {
+          if (key.startsWith('@flowgram-vue/')) {
             updated = true;
             json.dependencies[key] = flowgramVersion;
             console.log(`- Update ${key} to ${flowgramVersion}`);
@@ -36,7 +40,7 @@ export async function updateFlowgramVersion(inputVersion?: string) {
       }
       if (json.devDependencies) {
         for (const key in json.devDependencies) {
-          if (key.startsWith('@flowgram.ai/')) {
+          if (key.startsWith('@flowgram-vue/')) {
             updated = true;
             json.devDependencies[key] = flowgramVersion;
             console.log(`- Update ${key} to ${flowgramVersion}`);

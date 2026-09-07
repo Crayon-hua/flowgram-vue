@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { createOrUngroupValue, OperationType } from '@flowgram.ai/document';
-import { PluginContext } from '@flowgram.ai/core';
-import { OperationMeta } from '@flowgram.ai/history';
+import { createOrUngroupValue, OperationType } from '@flowgram-vue/document';
+import { PluginContext } from '@flowgram-vue/core';
+import { OperationMeta } from '@flowgram-vue/history';
 
 import { baseOperationMeta } from './base';
 

@@ -5,7 +5,7 @@
 
 import type { Component } from 'vue';
 
-import { WorkflowNodeEntity, WorkflowNodeJSON } from '@flowgram.ai/free-layout-core';
+import { WorkflowNodeEntity, WorkflowNodeJSON } from '@flowgram-vue/free-layout-core';
 
 export interface WorkflowGroupPluginOptions {
   groupNodeRender: Component;

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowGramAPINames } from '@flowgram.ai/runtime-interface';
+import { FlowGramAPINames } from '@flowgram-vue/runtime-interface';
 
 import { APIRouter } from './type';
 import { router } from './trpc';

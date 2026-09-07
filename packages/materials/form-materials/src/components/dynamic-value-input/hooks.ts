@@ -4,8 +4,8 @@
  */
 
 import { computed, ref, watch } from 'vue';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
-import { useScopeAvailable } from '@flowgram.ai/variable-core';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
+import { useScopeAvailable } from '@flowgram-vue/variable-core';
 
 import { IFlowConstantRefValue } from '@/shared';
 

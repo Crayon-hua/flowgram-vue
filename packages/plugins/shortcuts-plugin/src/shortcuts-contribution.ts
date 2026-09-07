@@ -4,7 +4,7 @@
  */
 
 import { inject, injectable, named, optional, postConstruct } from 'inversify';
-import { Command, CommandRegistry, ContributionProvider } from '@flowgram.ai/core';
+import { Command, CommandRegistry, ContributionProvider } from '@flowgram-vue/core';
 
 export interface ShortcutsHandler {
   commandId: string;

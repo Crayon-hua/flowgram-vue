@@ -10,7 +10,7 @@ import {
   PlaygroundVueContainerKey,
   PlaygroundVueRefKey,
   type PlaygroundContainerFactory,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 /**
  * 给 Layer 独立 createApp 注入 playground 容器，使子组件里的 useService / usePlayground 可用。

@@ -8,7 +8,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { FlowNodeRegistry } from '@flowgram.ai/document';
+import type { FlowNodeRegistry } from '@flowgram-vue/document';
 
 export const EndNodeRegistry: FlowNodeRegistry = {
   type: 'end',

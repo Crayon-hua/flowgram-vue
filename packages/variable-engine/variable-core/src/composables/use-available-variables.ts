@@ -5,7 +5,7 @@
 
 import { computed, onScopeDispose, shallowRef, type ComputedRef } from 'vue';
 
-import { useService } from '@flowgram.ai/core';
+import { useService } from '@flowgram-vue/core';
 
 import { VariableDeclaration } from '../ast';
 import { VariableEngine } from '../variable-engine';

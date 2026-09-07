@@ -3,13 +3,13 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Point } from '@flowgram.ai/utils';
-import { DefaultSpacingKey, getDefaultSpacing } from '@flowgram.ai/document';
+import { Point } from '@flowgram-vue/utils';
+import { DefaultSpacingKey, getDefaultSpacing } from '@flowgram-vue/document';
 import {
   FlowNodeBaseType,
   type FlowNodeRegistry,
   FlowTransitionLabelEnum,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 /**
  * 图标占位节点，如条件分支的菱形图标

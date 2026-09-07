@@ -4,13 +4,13 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { Disposable, Emitter, Rectangle } from '@flowgram.ai/utils';
-import { IPoint } from '@flowgram.ai/utils';
-import { WorkflowNodeEntity, WorkflowDocument } from '@flowgram.ai/free-layout-core';
-import { WorkflowDragService } from '@flowgram.ai/free-layout-core';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
-import { FlowNodeBaseType } from '@flowgram.ai/document';
-import { EntityManager, PlaygroundConfigEntity, TransformData } from '@flowgram.ai/core';
+import { Disposable, Emitter, Rectangle } from '@flowgram-vue/utils';
+import { IPoint } from '@flowgram-vue/utils';
+import { WorkflowNodeEntity, WorkflowDocument } from '@flowgram-vue/free-layout-core';
+import { WorkflowDragService } from '@flowgram-vue/free-layout-core';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
+import { FlowNodeBaseType } from '@flowgram-vue/document';
+import { EntityManager, PlaygroundConfigEntity, TransformData } from '@flowgram-vue/core';
 
 import { isEqual, isGreaterThan, isLessThan, isLessThanOrEqual, isNumber } from './utils';
 import type {

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { FlowNodeVariableData } from './flow-node-variable-data';
 

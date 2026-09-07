@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import type { FlowNodeType, FlowNodeEntity } from '@flowgram.ai/document';
+import type { FlowNodeType, FlowNodeEntity } from '@flowgram-vue/document';
 
 import type { MaybePromise } from '../types';
 import type { FormSchema, FormComponents } from '../form-engine';

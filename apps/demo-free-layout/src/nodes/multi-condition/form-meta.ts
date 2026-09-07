@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 import { Fragment, h } from 'vue';
-import { Field } from '@flowgram.ai/form';
-import type { FieldRenderProps } from '@flowgram.ai/form';
+import { Field } from '@flowgram-vue/form';
+import type { FieldRenderProps } from '@flowgram-vue/form';
 
 export const formMeta = {
   render: () =>

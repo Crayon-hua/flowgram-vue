@@ -1,5 +1,5 @@
 {
-  "name": "@flowgram.ai/demo-vite",
+  "name": "@flowgram-vue/demo-vite",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -18,16 +18,16 @@
     "test": "node -e \"process.exit(0)\""
   },
   "dependencies": {
-    "@flowgram.ai/form": "workspace:*",
-    "@flowgram.ai/free-layout-core": "workspace:*",
-    "@flowgram.ai/free-layout-editor": "workspace:*",
-    "@flowgram.ai/free-snap-plugin": "workspace:*",
-    "@flowgram.ai/minimap-plugin": "workspace:*",
+    "@flowgram-vue/form": "workspace:*",
+    "@flowgram-vue/free-layout-core": "workspace:*",
+    "@flowgram-vue/free-layout-editor": "workspace:*",
+    "@flowgram-vue/free-snap-plugin": "workspace:*",
+    "@flowgram-vue/minimap-plugin": "workspace:*",
     "vue": "^3.5.18"
   },
   "devDependencies": {
-    "@flowgram.ai/eslint-config": "workspace:*",
-    "@flowgram.ai/ts-config": "workspace:*",
+    "@flowgram-vue/eslint-config": "workspace:*",
+    "@flowgram-vue/ts-config": "workspace:*",
     "@types/node": "^20",
     "@vitejs/plugin-vue": "^6.0.1",
     "eslint": "^9.0.0",

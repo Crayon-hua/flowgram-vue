@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type Xor } from '@flowgram.ai/utils';
-import { FlowDragLayer } from '@flowgram.ai/renderer';
-import { FlowNodeEntity, FlowNodeJSON } from '@flowgram.ai/document';
-import { definePluginCreator, PluginContext } from '@flowgram.ai/core';
+import { type Xor } from '@flowgram-vue/utils';
+import { FlowDragLayer } from '@flowgram-vue/renderer';
+import { FlowNodeEntity, FlowNodeJSON } from '@flowgram-vue/document';
+import { definePluginCreator, PluginContext } from '@flowgram-vue/core';
 
 // import { SelectorBounds } from './selector-bounds';
 

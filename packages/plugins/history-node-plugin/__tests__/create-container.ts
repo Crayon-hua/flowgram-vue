@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FormModel } from '@flowgram.ai/form';
-import { FlowDocumentContainerModule } from '@flowgram.ai/document';
-import { loadPlugins, Playground, PlaygroundMockTools } from '@flowgram.ai/core';
-import { createHistoryPlugin, HistoryService } from '@flowgram.ai/history';
+import { FormModel } from '@flowgram-vue/form';
+import { FlowDocumentContainerModule } from '@flowgram-vue/document';
+import { loadPlugins, Playground, PlaygroundMockTools } from '@flowgram-vue/core';
+import { createHistoryPlugin, HistoryService } from '@flowgram-vue/history';
 
 import { attachFormValuesChange } from '../src/utils';
 import { createHistoryNodePlugin } from '../src';

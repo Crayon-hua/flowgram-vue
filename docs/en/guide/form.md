@@ -18,8 +18,8 @@ Configure `formMeta` on each node registry:
 
 ```ts
 import { h } from 'vue'
-import { Field, ValidateTrigger } from '@flowgram.ai/form'
-import type { FieldRenderProps } from '@flowgram.ai/form'
+import { Field, ValidateTrigger } from '@flowgram-vue/form'
+import type { FieldRenderProps } from '@flowgram-vue/form'
 
 formMeta: {
   validateTrigger: ValidateTrigger.onChange,
@@ -45,7 +45,7 @@ import {
   useNodeRender,
   WorkflowNodeRenderer,
   type WorkflowNodeEntity,
-} from '@flowgram.ai/free-layout-editor'
+} from '@flowgram-vue/free-layout-editor'
 
 export default defineComponent({
   name: 'DefaultNode',

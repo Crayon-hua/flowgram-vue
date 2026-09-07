@@ -4,7 +4,7 @@
  */
 
 import type { Component, VNode } from 'vue';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { TypeEditorRegistryManager } from '../services/type-registry-manager';
 import { type TypeEditorService } from '../services';

@@ -5,10 +5,10 @@
 
 import { h, type VNode } from 'vue';
 
-import { Disposable, Event } from '@flowgram.ai/utils';
-import { FlowNodeFormData, NodeRender, OnFormValuesChangePayload } from '@flowgram.ai/form-core';
-import { FieldName, FieldValue, FormState } from '@flowgram.ai/form';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { Disposable, Event } from '@flowgram-vue/utils';
+import { FlowNodeFormData, NodeRender, OnFormValuesChangePayload } from '@flowgram-vue/form-core';
+import { FieldName, FieldValue, FormState } from '@flowgram-vue/form';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { onFormValueChangeInPayload } from './types';
 import { FormModelV2 } from './form-model-v2';

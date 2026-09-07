@@ -5,9 +5,9 @@
  */
 
 import { computed, onBeforeUnmount, onMounted, type CSSProperties } from 'vue';
-import { IJsonSchema, JsonSchemaUtils } from '@flowgram.ai/json-schema';
-import { useCurrentScope } from '@flowgram.ai/variable-core';
-import { useRefresh } from '@flowgram.ai/utils';
+import { IJsonSchema, JsonSchemaUtils } from '@flowgram-vue/json-schema';
+import { useCurrentScope } from '@flowgram-vue/variable-core';
+import { useRefresh } from '@flowgram-vue/utils';
 
 import { DisplaySchemaTag } from '@/components/display-schema-tag';
 

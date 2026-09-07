@@ -5,7 +5,7 @@
 
 import { defineComponent, h, provide, type PropType } from 'vue';
 
-import { Field, type FieldRenderProps } from '@flowgram.ai/form';
+import { Field, type FieldRenderProps } from '@flowgram-vue/form';
 
 import { ReactiveField } from './reactive-field';
 import type { FormSchemaModel } from '../model';

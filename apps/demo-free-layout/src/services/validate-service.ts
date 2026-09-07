@@ -11,7 +11,7 @@ import {
   FlowNodeFormData,
   FormModelV2,
   WorkflowDocument,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 export interface ValidateResult {
   node: FlowNodeEntity;

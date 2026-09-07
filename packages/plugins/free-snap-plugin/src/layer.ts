@@ -5,11 +5,11 @@
 
 import { Fragment, h, type VNode } from 'vue';
 import { inject, injectable } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
-import { Rectangle } from '@flowgram.ai/utils';
-import { WorkflowDocument } from '@flowgram.ai/free-layout-core';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
-import { Layer } from '@flowgram.ai/core';
+import { domUtils } from '@flowgram-vue/utils';
+import { Rectangle } from '@flowgram-vue/utils';
+import { WorkflowDocument } from '@flowgram-vue/free-layout-core';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
+import { Layer } from '@flowgram-vue/core';
 
 import { isEqual, isGreaterThan, isNumber } from './utils';
 import { AlignRect, SnapEvent, WorkflowSnapLayerOptions } from './type';

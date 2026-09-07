@@ -4,7 +4,7 @@
  */
 
 import { nanoid } from 'nanoid';
-import { FlowNodeRegistry } from '@flowgram.ai/document';
+import { FlowNodeRegistry } from '@flowgram-vue/document';
 
 /**
  * 自定义节点注册

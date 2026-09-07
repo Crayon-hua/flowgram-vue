@@ -1,4 +1,4 @@
 {
-  "extends": "@flowgram.ai/ts-config/tsconfig.flow.path.json",
+  "extends": "@flowgram-vue/ts-config/tsconfig.flow.path.json",
   "include": ["./src"]
 }

@@ -4,7 +4,7 @@
  */
 
 import { describe, expect, it } from 'vitest';
-import { IJsonSchema } from '@flowgram.ai/runtime-interface';
+import { IJsonSchema } from '@flowgram-vue/runtime-interface';
 
 import { JSONSchemaValidator } from './json-schema-validator';
 

@@ -5,8 +5,8 @@
 
 import { inject, onBeforeUnmount } from 'vue';
 
-import { useObserve } from '@flowgram.ai/reactive';
-import { useStartDragNode } from '@flowgram.ai/fixed-drag-plugin';
+import { useObserve } from '@flowgram-vue/reactive';
+import { useStartDragNode } from '@flowgram-vue/fixed-drag-plugin';
 import {
   usePlayground,
   FlowNodeBaseType,
@@ -17,7 +17,7 @@ import {
   PlaygroundEntityContextKey,
   type NodeFormProps,
   getNodeForm,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { FlowOperationService } from '../types';
 

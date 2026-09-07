@@ -7,14 +7,14 @@ import { beforeEach, afterEach, describe, expect, it } from 'vitest';
 import { defineComponent, h } from 'vue';
 import { mount, type VueWrapper } from '@vue/test-utils';
 import { type interfaces } from 'inversify';
-import { delay } from '@flowgram.ai/utils';
+import { delay } from '@flowgram-vue/utils';
 import {
   WorkflowDocument,
   InteractiveType,
   EditorCursorState,
   LineType,
-} from '@flowgram.ai/free-layout-core';
-import { Playground, PositionData } from '@flowgram.ai/editor';
+} from '@flowgram-vue/free-layout-core';
+import { Playground, PositionData } from '@flowgram-vue/editor';
 
 import { type PlaygroundTools, usePlaygroundTools } from '../src';
 import { createDocument, createHookWrapper, nestJSON, createSubCanvasNodes } from './utils.mock';

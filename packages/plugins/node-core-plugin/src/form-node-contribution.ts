@@ -4,7 +4,7 @@
  */
 
 import { injectable } from 'inversify';
-import { NodeContribution, NodeManager, PLUGIN_KEY } from '@flowgram.ai/form-core';
+import { NodeContribution, NodeManager, PLUGIN_KEY } from '@flowgram-vue/form-core';
 
 import { formPluginRender } from './form-render';
 

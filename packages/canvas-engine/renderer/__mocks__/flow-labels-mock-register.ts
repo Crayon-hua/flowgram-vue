@@ -6,7 +6,7 @@
 import {
   type FlowNodeRegistry,
   FlowTransitionLabelEnum,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 import { FlowTextKey } from '../src/flow-renderer-registry';
 
 /**

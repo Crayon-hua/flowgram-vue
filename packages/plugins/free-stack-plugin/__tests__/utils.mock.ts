@@ -8,9 +8,9 @@ import {
   WorkflowJSON,
   WorkflowDocumentContainerModule,
   // WorkflowLinesManager,
-} from '@flowgram.ai/free-layout-core';
-import { FlowDocumentContainerModule } from '@flowgram.ai/document';
-import { PlaygroundMockTools } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { FlowDocumentContainerModule } from '@flowgram-vue/document';
+import { PlaygroundMockTools } from '@flowgram-vue/core';
 
 export function createWorkflowContainer(): interfaces.Container {
   const container = PlaygroundMockTools.createContainer([

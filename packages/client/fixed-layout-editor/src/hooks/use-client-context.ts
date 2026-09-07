@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { useService, PluginContext } from '@flowgram.ai/editor';
+import { useService, PluginContext } from '@flowgram-vue/editor';
 
 import { FixedLayoutPluginContext } from '../preset';
 

@@ -5,9 +5,9 @@
  */
 
 import { computed, unref, type CSSProperties } from 'vue';
-import { JsonSchemaUtils } from '@flowgram.ai/json-schema';
-import { I18n } from '@flowgram.ai/i18n';
-import { useScopeAvailable } from '@flowgram.ai/variable-core';
+import { JsonSchemaUtils } from '@flowgram-vue/json-schema';
+import { I18n } from '@flowgram-vue/i18n';
+import { useScopeAvailable } from '@flowgram-vue/variable-core';
 
 import { InjectVariableSelector } from '@/components/variable-selector';
 import { InjectDynamicValueInput } from '@/components/dynamic-value-input';

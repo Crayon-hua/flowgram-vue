@@ -4,9 +4,9 @@
  */
 import { h } from 'vue';
 
-import { Field } from '@flowgram.ai/form';
-import type { FieldRenderProps } from '@flowgram.ai/form';
-import { ValidateTrigger } from '@flowgram.ai/form';
+import { Field } from '@flowgram-vue/form';
+import type { FieldRenderProps } from '@flowgram-vue/form';
+import { ValidateTrigger } from '@flowgram-vue/form';
 
 import FieldWrapper from './components/field-wrapper.vue';
 

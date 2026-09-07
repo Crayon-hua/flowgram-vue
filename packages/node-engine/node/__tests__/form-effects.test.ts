@@ -4,7 +4,7 @@
  */
 
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { DataEvent } from '../src/types';
 import { FormModelV2 } from '../src/form-model-v2';

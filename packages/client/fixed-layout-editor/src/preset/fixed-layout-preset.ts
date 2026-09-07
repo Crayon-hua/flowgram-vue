@@ -3,10 +3,10 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { createSelectBoxPlugin } from '@flowgram.ai/select-box-plugin';
-import { FixedLayoutContainerModule } from '@flowgram.ai/fixed-layout-core';
-import { FixedHistoryService, createFixedHistoryPlugin } from '@flowgram.ai/fixed-history-plugin';
-import { createFixedDragPlugin } from '@flowgram.ai/fixed-drag-plugin';
+import { createSelectBoxPlugin } from '@flowgram-vue/select-box-plugin';
+import { FixedLayoutContainerModule } from '@flowgram-vue/fixed-layout-core';
+import { FixedHistoryService, createFixedHistoryPlugin } from '@flowgram-vue/fixed-history-plugin';
+import { createFixedDragPlugin } from '@flowgram-vue/fixed-drag-plugin';
 import {
   PluginsProvider,
   createDefaultPreset,
@@ -25,7 +25,7 @@ import {
   FlowScrollBarLayer,
   FlowScrollLimitLayer,
   createPlaygroundVuePreset,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { compose } from '../utils/compose';
 import { FlowOperationService } from '../types';

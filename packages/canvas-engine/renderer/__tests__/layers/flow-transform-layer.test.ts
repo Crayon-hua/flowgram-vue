@@ -9,12 +9,12 @@ import {
   FlowDocument,
   FlowDocumentContainerModule,
   FlowDocumentContribution,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 import {
   createDefaultPlaygroundConfig,
   PlaygroundConfig,
   PlaygroundContainerModule,
-} from '@flowgram.ai/core';
+} from '@flowgram-vue/core';
 
 import { FlowRendererRegistry } from '../../src/flow-renderer-registry';
 import { FlowRendererContribution } from '../../src/flow-renderer-contribution';

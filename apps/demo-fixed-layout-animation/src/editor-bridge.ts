@@ -10,4 +10,4 @@ export {
   useNodeRender,
   usePlaygroundTools,
   useService,
-} from '@flowgram.ai/fixed-layout-editor';
+} from '@flowgram-vue/fixed-layout-editor';

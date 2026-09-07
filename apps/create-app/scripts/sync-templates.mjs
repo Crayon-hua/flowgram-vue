@@ -61,8 +61,8 @@ function rewritePackageJson(dest, npmName, description) {
   for (const field of ['dependencies', 'devDependencies']) {
     const deps = pkg[field];
     if (!deps) continue;
-    delete deps['@flowgram.ai/eslint-config'];
-    delete deps['@flowgram.ai/ts-config'];
+    delete deps['@flowgram-vue/eslint-config'];
+    delete deps['@flowgram-vue/ts-config'];
     for (const [name, version] of Object.entries(deps)) {
       if (typeof version === 'string' && version.startsWith('workspace:')) {
         deps[name] = '0.1.8';
@@ -115,7 +115,7 @@ for (const [srcRel, templateId, description] of MAPPING) {
     recursive: true,
     filter: (entry) => shouldCopy(entry),
   });
-  rewritePackageJson(dest, `@flowgram.ai/demo-${templateId}`, description);
+  rewritePackageJson(dest, `@flowgram-vue/demo-${templateId}`, description);
   writeFileSync(join(dest, 'tsconfig.json'), standaloneTsconfig);
   rewriteViteConfig(dest);
   writeFileSync(

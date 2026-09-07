@@ -17,10 +17,10 @@ importers:
       '@eslint/js':
         specifier: ^9.32.0
         version: 9.39.5
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:config/ts-config
       eslint:
@@ -63,10 +63,10 @@ importers:
         specifier: 7.4.3
         version: 7.4.3
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/fs-extra':
@@ -103,10 +103,10 @@ importers:
         specifier: ^12.9.4
         version: 12.11.1(@types/node@18.19.130)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/fs-extra':
@@ -130,31 +130,31 @@ importers:
 
   apps/demo-fixed-layout:
     dependencies:
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/document
-      '@flowgram.ai/export-plugin':
+      '@flowgram-vue/export-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/export-plugin
-      '@flowgram.ai/fixed-layout-editor':
+      '@flowgram-vue/fixed-layout-editor':
         specifier: workspace:*
         version: link:../../packages/client/fixed-layout-editor
-      '@flowgram.ai/fixed-semi-materials':
+      '@flowgram-vue/fixed-semi-materials':
         specifier: workspace:*
         version: link:../../packages/materials/fixed-semi-materials
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../packages/node-engine/form
-      '@flowgram.ai/form-materials':
+      '@flowgram-vue/form-materials':
         specifier: workspace:*
         version: link:../../packages/materials/form-materials
-      '@flowgram.ai/group-plugin':
+      '@flowgram-vue/group-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/group-plugin
-      '@flowgram.ai/minimap-plugin':
+      '@flowgram-vue/minimap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/minimap-plugin
-      '@flowgram.ai/panel-manager-plugin':
+      '@flowgram-vue/panel-manager-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/panel-manager-plugin
       lodash-es:
@@ -167,10 +167,10 @@ importers:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/lodash-es':
@@ -194,29 +194,29 @@ importers:
 
   apps/demo-fixed-layout-animation:
     dependencies:
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/document
-      '@flowgram.ai/fixed-layout-editor':
+      '@flowgram-vue/fixed-layout-editor':
         specifier: workspace:*
         version: link:../../packages/client/fixed-layout-editor
-      '@flowgram.ai/fixed-semi-materials':
+      '@flowgram-vue/fixed-semi-materials':
         specifier: workspace:*
         version: link:../../packages/materials/fixed-semi-materials
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../packages/node-engine/form
-      '@flowgram.ai/minimap-plugin':
+      '@flowgram-vue/minimap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/minimap-plugin
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/node':
@@ -240,19 +240,19 @@ importers:
 
   apps/demo-fixed-layout-simple:
     dependencies:
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/document
-      '@flowgram.ai/fixed-layout-editor':
+      '@flowgram-vue/fixed-layout-editor':
         specifier: workspace:*
         version: link:../../packages/client/fixed-layout-editor
-      '@flowgram.ai/fixed-semi-materials':
+      '@flowgram-vue/fixed-semi-materials':
         specifier: workspace:*
         version: link:../../packages/materials/fixed-semi-materials
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../packages/node-engine/form
-      '@flowgram.ai/minimap-plugin':
+      '@flowgram-vue/minimap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/minimap-plugin
       nanoid:
@@ -262,10 +262,10 @@ importers:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/node':
@@ -286,49 +286,49 @@ importers:
 
   apps/demo-free-layout:
     dependencies:
-      '@flowgram.ai/export-plugin':
+      '@flowgram-vue/export-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/export-plugin
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../packages/node-engine/form
-      '@flowgram.ai/form-materials':
+      '@flowgram-vue/form-materials':
         specifier: workspace:*
         version: link:../../packages/materials/form-materials
-      '@flowgram.ai/free-container-plugin':
+      '@flowgram-vue/free-container-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-container-plugin
-      '@flowgram.ai/free-group-plugin':
+      '@flowgram-vue/free-group-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-group-plugin
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/free-layout-core
-      '@flowgram.ai/free-layout-editor':
+      '@flowgram-vue/free-layout-editor':
         specifier: workspace:*
         version: link:../../packages/client/free-layout-editor
-      '@flowgram.ai/free-lines-plugin':
+      '@flowgram-vue/free-lines-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-lines-plugin
-      '@flowgram.ai/free-node-panel-plugin':
+      '@flowgram-vue/free-node-panel-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-node-panel-plugin
-      '@flowgram.ai/free-snap-plugin':
+      '@flowgram-vue/free-snap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-snap-plugin
-      '@flowgram.ai/free-stack-plugin':
+      '@flowgram-vue/free-stack-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-stack-plugin
-      '@flowgram.ai/minimap-plugin':
+      '@flowgram-vue/minimap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/minimap-plugin
-      '@flowgram.ai/panel-manager-plugin':
+      '@flowgram-vue/panel-manager-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/panel-manager-plugin
-      '@flowgram.ai/runtime-interface':
+      '@flowgram-vue/runtime-interface':
         specifier: workspace:*
         version: link:../../packages/runtime/interface
-      '@flowgram.ai/runtime-js':
+      '@flowgram-vue/runtime-js':
         specifier: workspace:*
         version: link:../../packages/runtime/js-core
       lodash-es:
@@ -341,10 +341,10 @@ importers:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/lodash-es':
@@ -368,34 +368,34 @@ importers:
 
   apps/demo-free-layout-simple:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/document
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../packages/node-engine/form
-      '@flowgram.ai/free-container-plugin':
+      '@flowgram-vue/free-container-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-container-plugin
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/free-layout-core
-      '@flowgram.ai/free-layout-editor':
+      '@flowgram-vue/free-layout-editor':
         specifier: workspace:*
         version: link:../../packages/client/free-layout-editor
-      '@flowgram.ai/free-snap-plugin':
+      '@flowgram-vue/free-snap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-snap-plugin
-      '@flowgram.ai/minimap-plugin':
+      '@flowgram-vue/minimap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/minimap-plugin
-      '@flowgram.ai/node':
+      '@flowgram-vue/node':
         specifier: workspace:*
         version: link:../../packages/node-engine/node
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../packages/common/utils
       nanoid:
@@ -405,10 +405,10 @@ importers:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/node':
@@ -429,17 +429,17 @@ importers:
 
   apps/demo-materials:
     dependencies:
-      '@flowgram.ai/form-materials':
+      '@flowgram-vue/form-materials':
         specifier: workspace:*
         version: link:../../packages/materials/form-materials
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/node':
@@ -460,29 +460,29 @@ importers:
 
   apps/demo-node-form:
     dependencies:
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../packages/node-engine/form
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/free-layout-core
-      '@flowgram.ai/free-layout-editor':
+      '@flowgram-vue/free-layout-editor':
         specifier: workspace:*
         version: link:../../packages/client/free-layout-editor
-      '@flowgram.ai/free-snap-plugin':
+      '@flowgram-vue/free-snap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-snap-plugin
-      '@flowgram.ai/minimap-plugin':
+      '@flowgram-vue/minimap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/minimap-plugin
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/node':
@@ -503,28 +503,28 @@ importers:
 
   apps/demo-nuxt:
     dependencies:
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../packages/node-engine/form
-      '@flowgram.ai/free-container-plugin':
+      '@flowgram-vue/free-container-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-container-plugin
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/free-layout-core
-      '@flowgram.ai/free-layout-editor':
+      '@flowgram-vue/free-layout-editor':
         specifier: workspace:*
         version: link:../../packages/client/free-layout-editor
-      '@flowgram.ai/free-lines-plugin':
+      '@flowgram-vue/free-lines-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-lines-plugin
-      '@flowgram.ai/free-node-panel-plugin':
+      '@flowgram-vue/free-node-panel-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-node-panel-plugin
-      '@flowgram.ai/free-snap-plugin':
+      '@flowgram-vue/free-snap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-snap-plugin
-      '@flowgram.ai/minimap-plugin':
+      '@flowgram-vue/minimap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/minimap-plugin
       nuxt:
@@ -534,10 +534,10 @@ importers:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/node':
@@ -552,17 +552,17 @@ importers:
 
   apps/demo-playground:
     dependencies:
-      '@flowgram.ai/playground-vue':
+      '@flowgram-vue/playground-vue':
         specifier: workspace:*
         version: link:../../packages/client/playground-vue
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/node':
@@ -583,29 +583,29 @@ importers:
 
   apps/demo-vite:
     dependencies:
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../packages/node-engine/form
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../packages/canvas-engine/free-layout-core
-      '@flowgram.ai/free-layout-editor':
+      '@flowgram-vue/free-layout-editor':
         specifier: workspace:*
         version: link:../../packages/client/free-layout-editor
-      '@flowgram.ai/free-snap-plugin':
+      '@flowgram-vue/free-snap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/free-snap-plugin
-      '@flowgram.ai/minimap-plugin':
+      '@flowgram-vue/minimap-plugin':
         specifier: workspace:*
         version: link:../../packages/plugins/minimap-plugin
       vue:
         specifier: ^3.5.18
         version: 3.5.42(typescript@5.9.3)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../config/ts-config
       '@types/node':
@@ -623,6 +623,18 @@ importers:
       vite:
         specifier: ^7.1.11
         version: 7.3.6(@types/node@20.19.43)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0)
+
+  config/build:
+    dependencies:
+      tsup:
+        specifier: ^8.0.1
+        version: 8.5.1(jiti@2.7.0)(postcss@8.5.28)(tsx@4.19.4)(typescript@5.9.3)(yaml@2.9.0)
+      unplugin-vue:
+        specifier: ^6.0.0
+        version: 6.2.0(@types/node@26.4.1)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(vue@3.5.42(typescript@5.9.3))(yaml@2.9.0)
+      vue:
+        specifier: ^3.5.18
+        version: 3.5.42(typescript@5.9.3)
 
   config/eslint-config:
     dependencies:
@@ -657,7 +669,7 @@ importers:
         specifier: ^10.2.0
         version: 10.4.1(eslint@9.39.5(jiti@2.7.0))
     devDependencies:
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../ts-config
       typescript:
@@ -681,7 +693,7 @@ importers:
 
   e2e/fixed-layout:
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
       '@playwright/test':
@@ -699,7 +711,7 @@ importers:
 
   e2e/free-layout:
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../config/eslint-config
       '@playwright/test':
@@ -717,10 +729,10 @@ importers:
 
   packages/canvas-engine/core:
     dependencies:
-      '@flowgram.ai/command':
+      '@flowgram-vue/command':
         specifier: workspace:*
         version: link:../../common/command
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       '@phosphor/messaging':
@@ -742,10 +754,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -781,10 +796,10 @@ importers:
 
   packages/canvas-engine/document:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -800,10 +815,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -827,16 +845,16 @@ importers:
 
   packages/canvas-engine/fixed-layout-core:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../document
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../renderer
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -849,10 +867,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -876,22 +897,22 @@ importers:
 
   packages/canvas-engine/free-layout-core:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../document
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../../node-engine/form-core
-      '@flowgram.ai/node':
+      '@flowgram-vue/node':
         specifier: workspace:*
         version: link:../../node-engine/node
-      '@flowgram.ai/reactive':
+      '@flowgram-vue/reactive':
         specifier: workspace:*
         version: link:../../common/reactive
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -907,10 +928,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -949,16 +973,16 @@ importers:
 
   packages/canvas-engine/renderer:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../document
-      '@flowgram.ai/i18n':
+      '@flowgram-vue/i18n':
         specifier: workspace:*
         version: link:../../common/i18n
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -971,10 +995,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1010,61 +1037,61 @@ importers:
 
   packages/client/editor:
     dependencies:
-      '@flowgram.ai/background-plugin':
+      '@flowgram-vue/background-plugin':
         specifier: workspace:*
         version: link:../../plugins/background-plugin
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../node-engine/form
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../../node-engine/form-core
-      '@flowgram.ai/history':
+      '@flowgram-vue/history':
         specifier: workspace:*
         version: link:../../common/history
-      '@flowgram.ai/history-node-plugin':
+      '@flowgram-vue/history-node-plugin':
         specifier: workspace:*
         version: link:../../plugins/history-node-plugin
-      '@flowgram.ai/i18n-plugin':
+      '@flowgram-vue/i18n-plugin':
         specifier: workspace:*
         version: link:../../plugins/i18n-plugin
-      '@flowgram.ai/materials-plugin':
+      '@flowgram-vue/materials-plugin':
         specifier: workspace:*
         version: link:../../plugins/materials-plugin
-      '@flowgram.ai/node':
+      '@flowgram-vue/node':
         specifier: workspace:*
         version: link:../../node-engine/node
-      '@flowgram.ai/node-core-plugin':
+      '@flowgram-vue/node-core-plugin':
         specifier: workspace:*
         version: link:../../plugins/node-core-plugin
-      '@flowgram.ai/node-variable-plugin':
+      '@flowgram-vue/node-variable-plugin':
         specifier: workspace:*
         version: link:../../plugins/node-variable-plugin
-      '@flowgram.ai/playground-vue':
+      '@flowgram-vue/playground-vue':
         specifier: workspace:*
         version: link:../playground-vue
-      '@flowgram.ai/reactive':
+      '@flowgram-vue/reactive':
         specifier: workspace:*
         version: link:../../common/reactive
-      '@flowgram.ai/redux-devtool-plugin':
+      '@flowgram-vue/redux-devtool-plugin':
         specifier: workspace:*
         version: link:../../plugins/redux-devtool-plugin
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
-      '@flowgram.ai/shortcuts-plugin':
+      '@flowgram-vue/shortcuts-plugin':
         specifier: workspace:*
         version: link:../../plugins/shortcuts-plugin
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
-      '@flowgram.ai/variable-plugin':
+      '@flowgram-vue/variable-plugin':
         specifier: workspace:*
         version: link:../../plugins/variable-plugin
       inversify:
@@ -1074,10 +1101,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -1110,31 +1140,31 @@ importers:
 
   packages/client/fixed-layout-editor:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/editor':
+      '@flowgram-vue/editor':
         specifier: workspace:*
         version: link:../editor
-      '@flowgram.ai/fixed-drag-plugin':
+      '@flowgram-vue/fixed-drag-plugin':
         specifier: workspace:*
         version: link:../../plugins/fixed-drag-plugin
-      '@flowgram.ai/fixed-history-plugin':
+      '@flowgram-vue/fixed-history-plugin':
         specifier: workspace:*
         version: link:../../plugins/fixed-history-plugin
-      '@flowgram.ai/fixed-layout-core':
+      '@flowgram-vue/fixed-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/fixed-layout-core
-      '@flowgram.ai/history':
+      '@flowgram-vue/history':
         specifier: workspace:*
         version: link:../../common/history
-      '@flowgram.ai/reactive':
+      '@flowgram-vue/reactive':
         specifier: workspace:*
         version: link:../../common/reactive
-      '@flowgram.ai/select-box-plugin':
+      '@flowgram-vue/select-box-plugin':
         specifier: workspace:*
         version: link:../../plugins/select-box-plugin
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -1144,10 +1174,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -1186,34 +1219,34 @@ importers:
 
   packages/client/free-layout-editor:
     dependencies:
-      '@flowgram.ai/editor':
+      '@flowgram-vue/editor':
         specifier: workspace:*
         version: link:../editor
-      '@flowgram.ai/free-auto-layout-plugin':
+      '@flowgram-vue/free-auto-layout-plugin':
         specifier: workspace:*
         version: link:../../plugins/free-auto-layout-plugin
-      '@flowgram.ai/free-history-plugin':
+      '@flowgram-vue/free-history-plugin':
         specifier: workspace:*
         version: link:../../plugins/free-history-plugin
-      '@flowgram.ai/free-hover-plugin':
+      '@flowgram-vue/free-hover-plugin':
         specifier: workspace:*
         version: link:../../plugins/free-hover-plugin
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/free-lines-plugin':
+      '@flowgram-vue/free-lines-plugin':
         specifier: workspace:*
         version: link:../../plugins/free-lines-plugin
-      '@flowgram.ai/free-stack-plugin':
+      '@flowgram-vue/free-stack-plugin':
         specifier: workspace:*
         version: link:../../plugins/free-stack-plugin
-      '@flowgram.ai/history':
+      '@flowgram-vue/history':
         specifier: workspace:*
         version: link:../../common/history
-      '@flowgram.ai/select-box-plugin':
+      '@flowgram-vue/select-box-plugin':
         specifier: workspace:*
         version: link:../../plugins/select-box-plugin
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       clsx:
@@ -1226,10 +1259,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -1268,16 +1304,16 @@ importers:
 
   packages/client/playground-vue:
     dependencies:
-      '@flowgram.ai/background-plugin':
+      '@flowgram-vue/background-plugin':
         specifier: workspace:*
         version: link:../../plugins/background-plugin
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/shortcuts-plugin':
+      '@flowgram-vue/shortcuts-plugin':
         specifier: workspace:*
         version: link:../../plugins/shortcuts-plugin
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -1287,10 +1323,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -1323,7 +1362,7 @@ importers:
 
   packages/common/command:
     dependencies:
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../utils
       inversify:
@@ -1333,10 +1372,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1354,10 +1396,10 @@ importers:
 
   packages/common/history:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../utils
       inversify:
@@ -1373,10 +1415,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1400,13 +1445,13 @@ importers:
 
   packages/common/history-storage:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/history':
+      '@flowgram-vue/history':
         specifier: workspace:*
         version: link:../history
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../utils
       dexie:
@@ -1425,10 +1470,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1458,17 +1506,20 @@ importers:
 
   packages/common/i18n:
     dependencies:
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../utils
       i18n-js:
         specifier: ^4.5.1
         version: 4.5.3
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1489,14 +1540,17 @@ importers:
 
   packages/common/reactive:
     dependencies:
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../utils
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -1539,10 +1593,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@vitest/coverage-v8':
@@ -1576,10 +1633,13 @@ importers:
         specifier: ^0.52.2
         version: 0.52.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -1609,19 +1669,19 @@ importers:
 
   packages/materials/fixed-semi-materials:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/history':
+      '@flowgram-vue/history':
         specifier: workspace:*
         version: link:../../common/history
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -1634,10 +1694,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -1667,43 +1730,43 @@ importers:
 
   packages/materials/form-materials:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/coze-editor':
+      '@flowgram-vue/coze-editor':
         specifier: workspace:*
         version: link:../coze-editor
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../node-engine/form
-      '@flowgram.ai/i18n':
+      '@flowgram-vue/i18n':
         specifier: workspace:*
         version: link:../../common/i18n
-      '@flowgram.ai/json-schema':
+      '@flowgram-vue/json-schema':
         specifier: workspace:*
         version: link:../../variable-engine/json-schema
-      '@flowgram.ai/node':
+      '@flowgram-vue/node':
         specifier: workspace:*
         version: link:../../node-engine/node
-      '@flowgram.ai/node-variable-plugin':
+      '@flowgram-vue/node-variable-plugin':
         specifier: workspace:*
         version: link:../../plugins/node-variable-plugin
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
-      '@flowgram.ai/variable-core':
+      '@flowgram-vue/variable-core':
         specifier: workspace:*
         version: link:../../variable-engine/variable-core
-      '@flowgram.ai/variable-layout':
+      '@flowgram-vue/variable-layout':
         specifier: workspace:*
         version: link:../../variable-engine/variable-layout
-      '@flowgram.ai/variable-plugin':
+      '@flowgram-vue/variable-plugin':
         specifier: workspace:*
         version: link:../../plugins/variable-plugin
       date-fns:
@@ -1722,10 +1785,13 @@ importers:
         specifier: ^3.24.4
         version: 3.25.76
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1761,10 +1827,10 @@ importers:
 
   packages/materials/type-editor:
     dependencies:
-      '@flowgram.ai/json-schema':
+      '@flowgram-vue/json-schema':
         specifier: workspace:*
         version: link:../../variable-engine/json-schema
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       classnames:
@@ -1783,10 +1849,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1819,10 +1888,10 @@ importers:
 
   packages/node-engine/form:
     dependencies:
-      '@flowgram.ai/reactive':
+      '@flowgram-vue/reactive':
         specifier: workspace:*
         version: link:../../common/reactive
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       fast-equals:
@@ -1835,10 +1904,13 @@ importers:
         specifier: ^5.0.9
         version: 5.1.16
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1874,13 +1946,13 @@ importers:
 
   packages/node-engine/form-core:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -1893,10 +1965,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1932,19 +2007,19 @@ importers:
 
   packages/node-engine/node:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../form
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../form-core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -1960,10 +2035,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -1999,10 +2077,10 @@ importers:
 
   packages/plugins/background-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2012,10 +2090,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -2036,13 +2117,13 @@ importers:
 
   packages/plugins/export-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2064,10 +2145,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/js-yaml':
@@ -2097,16 +2181,16 @@ importers:
 
   packages/plugins/fixed-drag-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2116,10 +2200,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -2146,19 +2233,19 @@ importers:
 
   packages/plugins/fixed-history-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../../node-engine/form-core
-      '@flowgram.ai/history':
+      '@flowgram-vue/history':
         specifier: workspace:*
         version: link:../../common/history
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2171,10 +2258,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -2207,16 +2297,16 @@ importers:
       '@dagrejs/graphlib':
         specifier: 2.2.2
         version: 2.2.2
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2226,10 +2316,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2259,25 +2352,25 @@ importers:
 
   packages/plugins/free-container-plugin:
     dependencies:
-      '@flowgram.ai/background-plugin':
+      '@flowgram-vue/background-plugin':
         specifier: workspace:*
         version: link:../background-plugin
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/free-history-plugin':
+      '@flowgram-vue/free-history-plugin':
         specifier: workspace:*
         version: link:../free-history-plugin
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/i18n':
+      '@flowgram-vue/i18n':
         specifier: workspace:*
         version: link:../../common/i18n
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2290,10 +2383,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2332,28 +2428,28 @@ importers:
 
   packages/plugins/free-group-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/free-container-plugin':
+      '@flowgram-vue/free-container-plugin':
         specifier: workspace:*
         version: link:../free-container-plugin
-      '@flowgram.ai/free-history-plugin':
+      '@flowgram-vue/free-history-plugin':
         specifier: workspace:*
         version: link:../free-history-plugin
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
-      '@flowgram.ai/shortcuts-plugin':
+      '@flowgram-vue/shortcuts-plugin':
         specifier: workspace:*
         version: link:../shortcuts-plugin
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2363,10 +2459,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2402,22 +2501,22 @@ importers:
 
   packages/plugins/free-history-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../../node-engine/form-core
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/history':
+      '@flowgram-vue/history':
         specifier: workspace:*
         version: link:../../common/history
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2430,10 +2529,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -2469,19 +2571,19 @@ importers:
 
   packages/plugins/free-hover-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2491,10 +2593,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2521,19 +2626,19 @@ importers:
 
   packages/plugins/free-lines-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/free-stack-plugin':
+      '@flowgram-vue/free-stack-plugin':
         specifier: workspace:*
         version: link:../free-stack-plugin
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       bezier-js:
@@ -2549,10 +2654,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2585,19 +2693,19 @@ importers:
 
   packages/plugins/free-node-panel-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/free-history-plugin':
+      '@flowgram-vue/free-history-plugin':
         specifier: workspace:*
         version: link:../free-history-plugin
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2607,10 +2715,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2646,16 +2757,16 @@ importers:
 
   packages/plugins/free-snap-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2665,10 +2776,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2692,16 +2806,16 @@ importers:
 
   packages/plugins/free-stack-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2714,10 +2828,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2753,16 +2870,16 @@ importers:
 
   packages/plugins/group-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2772,10 +2889,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -2808,22 +2928,22 @@ importers:
 
   packages/plugins/history-node-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../node-engine/form
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../../node-engine/form-core
-      '@flowgram.ai/history':
+      '@flowgram-vue/history':
         specifier: workspace:*
         version: link:../../common/history
-      '@flowgram.ai/node':
+      '@flowgram-vue/node':
         specifier: workspace:*
         version: link:../../node-engine/node
       inversify:
@@ -2836,10 +2956,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -2872,17 +2995,20 @@ importers:
 
   packages/plugins/i18n-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/i18n':
+      '@flowgram-vue/i18n':
         specifier: workspace:*
         version: link:../../common/i18n
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -2906,10 +3032,10 @@ importers:
 
   packages/plugins/materials-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
       inversify:
@@ -2919,10 +3045,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -2946,13 +3075,13 @@ importers:
 
   packages/plugins/minimap-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -2965,10 +3094,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/bezier-js':
@@ -2995,16 +3127,16 @@ importers:
 
   packages/plugins/node-core-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../../node-engine/form-core
-      '@flowgram.ai/node':
+      '@flowgram-vue/node':
         specifier: workspace:*
         version: link:../../node-engine/node
       inversify:
@@ -3014,10 +3146,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -3050,22 +3185,22 @@ importers:
 
   packages/plugins/node-variable-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../../node-engine/form-core
-      '@flowgram.ai/node':
+      '@flowgram-vue/node':
         specifier: workspace:*
         version: link:../../node-engine/node
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
-      '@flowgram.ai/variable-plugin':
+      '@flowgram-vue/variable-plugin':
         specifier: workspace:*
         version: link:../variable-plugin
       inversify:
@@ -3075,10 +3210,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -3105,10 +3243,10 @@ importers:
 
   packages/plugins/panel-manager-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       clsx:
@@ -3124,10 +3262,13 @@ importers:
         specifier: ^4.5.5
         version: 4.5.7(immer@10.1.3)(react@19.2.8)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -3154,10 +3295,10 @@ importers:
 
   packages/plugins/redux-devtool-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/variable-core':
+      '@flowgram-vue/variable-core':
         specifier: workspace:*
         version: link:../../variable-engine/variable-core
       inversify:
@@ -3167,10 +3308,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -3191,10 +3335,10 @@ importers:
 
   packages/plugins/select-box-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/renderer':
+      '@flowgram-vue/renderer':
         specifier: workspace:*
         version: link:../../canvas-engine/renderer
       inversify:
@@ -3204,10 +3348,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -3228,7 +3375,7 @@ importers:
 
   packages/plugins/shortcuts-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
       inversify:
@@ -3238,10 +3385,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -3262,22 +3412,22 @@ importers:
 
   packages/plugins/test-run-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/form':
+      '@flowgram-vue/form':
         specifier: workspace:*
         version: link:../../node-engine/form
-      '@flowgram.ai/form-core':
+      '@flowgram-vue/form-core':
         specifier: workspace:*
         version: link:../../node-engine/form-core
-      '@flowgram.ai/reactive':
+      '@flowgram-vue/reactive':
         specifier: workspace:*
         version: link:../../common/reactive
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       inversify:
@@ -3290,10 +3440,13 @@ importers:
         specifier: ^4.5.5
         version: 4.5.7(immer@10.1.3)(react@19.2.8)
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/node':
@@ -3326,16 +3479,16 @@ importers:
 
   packages/plugins/variable-plugin:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/variable-core':
+      '@flowgram-vue/variable-core':
         specifier: workspace:*
         version: link:../../variable-engine/variable-core
-      '@flowgram.ai/variable-layout':
+      '@flowgram-vue/variable-layout':
         specifier: workspace:*
         version: link:../../variable-engine/variable-layout
       inversify:
@@ -3345,10 +3498,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@vitest/coverage-v8':
@@ -3373,10 +3529,13 @@ importers:
         specifier: ^3.24.4
         version: 3.25.76
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       eslint:
@@ -3394,7 +3553,7 @@ importers:
 
   packages/runtime/js-core:
     dependencies:
-      '@flowgram.ai/runtime-interface':
+      '@flowgram-vue/runtime-interface':
         specifier: workspace:*
         version: link:../interface
       '@langchain/core':
@@ -3416,10 +3575,13 @@ importers:
         specifier: ^3.24.4
         version: 3.25.76
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -3461,10 +3623,10 @@ importers:
       '@fastify/websocket':
         specifier: ^10.0.1
         version: 10.0.1
-      '@flowgram.ai/runtime-interface':
+      '@flowgram-vue/runtime-interface':
         specifier: workspace:*
         version: link:../interface
-      '@flowgram.ai/runtime-js':
+      '@flowgram-vue/runtime-js':
         specifier: workspace:*
         version: link:../js-core
       '@trpc/server':
@@ -3480,10 +3642,13 @@ importers:
         specifier: ^3.24.4
         version: 3.25.76
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/cors':
@@ -3525,13 +3690,13 @@ importers:
 
   packages/variable-engine/json-schema:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
-      '@flowgram.ai/variable-core':
+      '@flowgram-vue/variable-core':
         specifier: workspace:*
         version: link:../variable-core
       inversify:
@@ -3544,10 +3709,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -3574,10 +3742,10 @@ importers:
 
   packages/variable-engine/variable-core:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/utils':
+      '@flowgram-vue/utils':
         specifier: workspace:*
         version: link:../../common/utils
       fast-equals:
@@ -3599,10 +3767,13 @@ importers:
         specifier: ^7.8.2
         version: 7.8.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@types/lodash-es':
@@ -3629,16 +3800,16 @@ importers:
 
   packages/variable-engine/variable-layout:
     dependencies:
-      '@flowgram.ai/core':
+      '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
-      '@flowgram.ai/document':
+      '@flowgram-vue/document':
         specifier: workspace:*
         version: link:../../canvas-engine/document
-      '@flowgram.ai/free-layout-core':
+      '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core
-      '@flowgram.ai/variable-core':
+      '@flowgram-vue/variable-core':
         specifier: workspace:*
         version: link:../variable-core
       inversify:
@@ -3648,10 +3819,13 @@ importers:
         specifier: ~0.2.2
         version: 0.2.2
     devDependencies:
-      '@flowgram.ai/eslint-config':
+      '@flowgram-vue/build-config':
+        specifier: workspace:*
+        version: link:../../../config/build
+      '@flowgram-vue/eslint-config':
         specifier: workspace:*
         version: link:../../../config/eslint-config
-      '@flowgram.ai/ts-config':
+      '@flowgram-vue/ts-config':
         specifier: workspace:*
         version: link:../../../config/ts-config
       '@vitest/coverage-v8':
@@ -3672,7 +3846,7 @@ importers:
 
   playground:
     dependencies:
-      '@flowgram.ai/free-layout-editor':
+      '@flowgram-vue/free-layout-editor':
         specifier: workspace:*
         version: link:../packages/client/free-layout-editor
       vue:
@@ -9694,6 +9868,12 @@ packages:
       vue-router:
         optional: true
 
+  unplugin-vue@6.2.0:
+    resolution: {integrity: sha512-/FRiRuBu8AFzeF9qetgMLrDJtBGvJTOn/TqA0DiURIYT8IMAttXajjMO7UM2oK07R5ZX3mFW+OGe/reYEq9wSQ==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      vue: ^3.2.25
+
   unplugin@2.3.11:
     resolution: {integrity: sha512-5uKD0nqiYVzlmCRs01Fhs2BdkEgBS3SAVP6ndrBsuK42iC2+JHyxM05Rm9G8+5mkmRtzMZGY8Ct5+mliZxU/Ww==}
     engines: {node: '>=18.12.0'}
@@ -9940,6 +10120,46 @@ packages:
       sugarss:
         optional: true
       terser:
+        optional: true
+
+  vite@6.4.3:
+    resolution: {integrity: sha512-NTKlcQjlAK7MlQoyb6LgaqHc8sso/pVyUJYWMws3jg21uTJw/LddqIFPcPqP6PzpgbIcZyKI85sFE4HBrQDA8A==}
+    engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
+    hasBin: true
+    peerDependencies:
+      '@types/node': ^18.0.0 || ^20.0.0 || >=22.0.0
+      jiti: '>=1.21.0'
+      less: '*'
+      lightningcss: ^1.21.0
+      sass: '*'
+      sass-embedded: '*'
+      stylus: '*'
+      sugarss: '*'
+      terser: ^5.16.0
+      tsx: ^4.8.1
+      yaml: ^2.4.2
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+      jiti:
+        optional: true
+      less:
+        optional: true
+      lightningcss:
+        optional: true
+      sass:
+        optional: true
+      sass-embedded:
+        optional: true
+      stylus:
+        optional: true
+      sugarss:
+        optional: true
+      terser:
+        optional: true
+      tsx:
+        optional: true
+      yaml:
         optional: true
 
   vite@7.3.6:
@@ -16911,6 +17131,27 @@ snapshots:
     transitivePeerDependencies:
       - vue
 
+  unplugin-vue@6.2.0(@types/node@26.4.1)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(vue@3.5.42(typescript@5.9.3))(yaml@2.9.0):
+    dependencies:
+      '@vue/reactivity': 3.5.42
+      debug: 4.4.3
+      unplugin: 2.3.11
+      vite: 6.4.3(@types/node@26.4.1)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0)
+      vue: 3.5.42(typescript@5.9.3)
+    transitivePeerDependencies:
+      - '@types/node'
+      - jiti
+      - less
+      - lightningcss
+      - sass
+      - sass-embedded
+      - stylus
+      - sugarss
+      - supports-color
+      - terser
+      - tsx
+      - yaml
+
   unplugin@2.3.11:
     dependencies:
       '@jridgewell/remapping': 2.3.5
@@ -17138,6 +17379,23 @@ snapshots:
       fsevents: 2.3.3
       less: 4.9.1
       terser: 5.51.2
+
+  vite@6.4.3(@types/node@26.4.1)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0):
+    dependencies:
+      esbuild: 0.25.12
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
+      postcss: 8.5.28
+      rollup: 4.63.1
+      tinyglobby: 0.2.17
+    optionalDependencies:
+      '@types/node': 26.4.1
+      fsevents: 2.3.3
+      jiti: 2.7.0
+      less: 4.9.1
+      terser: 5.51.2
+      tsx: 4.19.4
+      yaml: 2.9.0
 
   vite@7.3.6(@types/node@18.19.130)(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)(tsx@4.19.4)(yaml@2.9.0):
     dependencies:

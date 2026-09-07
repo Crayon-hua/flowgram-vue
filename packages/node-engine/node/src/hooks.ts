@@ -5,11 +5,11 @@
 
 import { onBeforeUnmount } from 'vue';
 
-import { useRefresh } from '@flowgram.ai/utils';
-import { FlowNodeFormData } from '@flowgram.ai/form-core';
-import { Errors, Warnings } from '@flowgram.ai/form';
-import { FormState, useFormErrors, useFormState, useFormWarnings } from '@flowgram.ai/form';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { useRefresh } from '@flowgram-vue/utils';
+import { FlowNodeFormData } from '@flowgram-vue/form-core';
+import { Errors, Warnings } from '@flowgram-vue/form';
+import { FormState, useFormErrors, useFormState, useFormWarnings } from '@flowgram-vue/form';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { FormModelV2 } from './form-model-v2';
 

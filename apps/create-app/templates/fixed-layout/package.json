@@ -1,5 +1,5 @@
 {
-  "name": "@flowgram.ai/demo-fixed-layout",
+  "name": "@flowgram-vue/demo-fixed-layout",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -18,11 +18,11 @@
     "test": "node -e \"process.exit(0)\""
   },
   "dependencies": {
-    "@flowgram.ai/document": "0.1.8",
-    "@flowgram.ai/fixed-layout-editor": "0.1.8",
-    "@flowgram.ai/fixed-semi-materials": "0.1.8",
-    "@flowgram.ai/form": "0.1.8",
-    "@flowgram.ai/minimap-plugin": "0.1.8",
+    "@flowgram-vue/document": "0.2.0",
+    "@flowgram-vue/fixed-layout-editor": "0.2.0",
+    "@flowgram-vue/fixed-semi-materials": "0.2.0",
+    "@flowgram-vue/form": "0.2.0",
+    "@flowgram-vue/minimap-plugin": "0.2.0",
     "nanoid": "^5.0.9",
     "vue": "^3.5.18"
   },

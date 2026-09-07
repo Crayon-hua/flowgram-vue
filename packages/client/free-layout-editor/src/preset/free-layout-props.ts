@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { SelectBoxPluginOptions } from '@flowgram.ai/select-box-plugin';
-import { HistoryService } from '@flowgram.ai/history';
+import { SelectBoxPluginOptions } from '@flowgram-vue/select-box-plugin';
+import { HistoryService } from '@flowgram-vue/history';
 import {
   LineColor,
   LineRenderType,
@@ -18,8 +18,8 @@ import {
   WorkflowNodeEntity,
   WorkflowNodeRegistry,
   WorkflowPortEntity,
-} from '@flowgram.ai/free-layout-core';
-import { FreeHistoryPluginOptions } from '@flowgram.ai/free-history-plugin';
+} from '@flowgram-vue/free-layout-core';
+import { FreeHistoryPluginOptions } from '@flowgram-vue/free-history-plugin';
 import {
   ClipboardService,
   EditorPluginContext,
@@ -27,7 +27,7 @@ import {
   SelectionService,
   PluginContext,
   FlowNodeType,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { WorkflowOperationService } from '../types';
 import { AutoLayoutResetFn, AutoLayoutToolOptions } from '../tools';

@@ -15,7 +15,7 @@ import {
   useCurrentEntity,
   usePlayground,
   useService,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 import { CommentEditorFormField } from '../constant';
 

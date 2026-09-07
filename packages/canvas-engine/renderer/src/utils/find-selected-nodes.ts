@@ -4,7 +4,7 @@
  */
 
 import { uniq } from 'lodash-es';
-import { type FlowNodeEntity } from '@flowgram.ai/document';
+import { type FlowNodeEntity } from '@flowgram-vue/document';
 
 function getNodePath(node: FlowNodeEntity): FlowNodeEntity[] {
   const path: FlowNodeEntity[] = [node];

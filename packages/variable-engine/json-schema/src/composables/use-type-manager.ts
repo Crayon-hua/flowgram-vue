@@ -14,7 +14,7 @@ import {
   type PropType,
 } from 'vue';
 
-import { usePlaygroundContainer } from '@flowgram.ai/core';
+import { usePlaygroundContainer } from '@flowgram-vue/core';
 
 import { BaseTypeManager, TypeRegistryCreator } from '../base';
 import {

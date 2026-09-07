@@ -1,0 +1,57 @@
+name: Publish npm
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: npm-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: npm
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.6.5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+      - run: npm install -g npm@11
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm assert-no-react
+      - run: pnpm lint:all
+      - run: pnpm type-check
+      - run: pnpm test
+      - run: pnpm build
+      - name: Build CLI packages
+        run: pnpm --filter @flowgram-vue/cli --filter @flowgram-vue/create-app run build
+      - name: Check tag matches package version
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          PKG="$(node -p "require('./packages/canvas-engine/core/package.json').version")"
+          if [ "$TAG" != "$PKG" ]; then
+            echo "tag v$TAG does not match @flowgram-vue/core version $PKG"
+            exit 1
+          fi
+      - name: Publish @flowgram-vue packages
+        run: >
+          pnpm
+          --filter "./packages/**"
+          --filter "./apps/cli"
+          --filter "./apps/create-app"
+          --filter "./config/eslint-config"
+          --filter "./config/ts-config"
+          -r publish --access public --no-git-checks --provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

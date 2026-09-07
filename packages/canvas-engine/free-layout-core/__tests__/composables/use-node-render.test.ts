@@ -6,9 +6,9 @@
 import { defineComponent, h } from 'vue';
 import { mount } from '@vue/test-utils';
 import { interfaces } from 'inversify';
-import { delay } from '@flowgram.ai/utils';
-import { FlowNodeRenderData } from '@flowgram.ai/document';
-import { PositionData } from '@flowgram.ai/core';
+import { delay } from '@flowgram-vue/utils';
+import { FlowNodeRenderData } from '@flowgram-vue/document';
+import { PositionData } from '@flowgram-vue/core';
 
 import { createDocument, mountComposable } from '../mocks';
 import {

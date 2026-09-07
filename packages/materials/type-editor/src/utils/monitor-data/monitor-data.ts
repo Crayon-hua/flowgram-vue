@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Emitter, type Event } from '@flowgram.ai/utils';
+import { Emitter, type Event } from '@flowgram-vue/utils';
 
 /**
  * 定义用于在 service 的一些需要被监听 onChange 的 data

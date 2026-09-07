@@ -9,7 +9,7 @@ import { defineComponent, h } from 'vue';
 import { Editor, Renderer, useEditor } from '../src/vue';
 import presetCode from '../src/preset-code';
 
-describe('@flowgram.ai/coze-editor vue wrapper', () => {
+describe('@flowgram-vue/coze-editor vue wrapper', () => {
   test('Editor + Renderer mount and expose value API', async () => {
     const Probe = defineComponent({
       setup() {

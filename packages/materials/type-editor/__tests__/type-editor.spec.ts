@@ -7,7 +7,7 @@ import { mount } from '@vue/test-utils';
 
 import { TypeEditor, TypeEditorColumnType } from '../src';
 
-describe('@flowgram.ai/type-editor', () => {
+describe('@flowgram-vue/type-editor', () => {
   test('renders object properties as native table rows', async () => {
     const wrapper = mount(TypeEditor, {
       props: {

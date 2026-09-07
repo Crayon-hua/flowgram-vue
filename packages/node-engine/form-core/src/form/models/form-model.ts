@@ -4,8 +4,8 @@
  */
 
 import { injectable } from 'inversify';
-import { DisposableCollection, Event, MaybePromise } from '@flowgram.ai/utils';
-import { type FlowNodeEntity } from '@flowgram.ai/document';
+import { DisposableCollection, Event, MaybePromise } from '@flowgram-vue/utils';
+import { type FlowNodeEntity } from '@flowgram-vue/document';
 
 import { FormFeedback, FormModelValid, IFormItem } from '../types';
 import { type FormManager } from '../services/form-manager';

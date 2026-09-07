@@ -48,9 +48,9 @@ export class Project {
     this.packageJson = JSON.parse(readFileSync(this.packageJsonPath, 'utf8'));
 
     this.flowgramVersion =
-      this.packageJson.dependencies['@flowgram.ai/fixed-layout-editor'] ||
-      this.packageJson.dependencies['@flowgram.ai/free-layout-editor'] ||
-      this.packageJson.dependencies['@flowgram.ai/editor'];
+      this.packageJson.dependencies['@flowgram-vue/fixed-layout-editor'] ||
+      this.packageJson.dependencies['@flowgram-vue/free-layout-editor'] ||
+      this.packageJson.dependencies['@flowgram-vue/editor'];
   }
 
   async addDependency(dependency: string) {

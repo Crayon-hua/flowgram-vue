@@ -8,7 +8,7 @@ import {
   type CollapseAdderProps,
   FlowNodeRenderData,
   type FlowNodeTransitionData,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import { type FlowRendererRegistry } from '../flow-renderer-registry';
 import Collapse from './Collapse';

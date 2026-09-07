@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeEntity } from '@flowgram.ai/document';
-import { PlaygroundContext } from '@flowgram.ai/core';
-import { MaybePromise } from '@flowgram.ai/utils';
+import { FlowNodeEntity } from '@flowgram-vue/document';
+import { PlaygroundContext } from '@flowgram-vue/core';
+import { MaybePromise } from '@flowgram-vue/utils';
 
 import { type IFormItem } from './form-model.types';
 import { IFormItemMeta } from './form-meta.types';

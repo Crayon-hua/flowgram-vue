@@ -4,12 +4,12 @@
  */
 
 import { set, uniqBy } from 'lodash-es';
-import { JsonSchemaUtils } from '@flowgram.ai/json-schema';
-import { ASTFactory } from '@flowgram.ai/variable-core';
-import { getNodeScope } from '@flowgram.ai/variable-layout';
-import { createEffectFromVariableProvider } from '@flowgram.ai/node-variable-plugin';
-import { defineFormPluginCreator } from '@flowgram.ai/node';
-import { type FlowNodeRegistry } from '@flowgram.ai/document';
+import { JsonSchemaUtils } from '@flowgram-vue/json-schema';
+import { ASTFactory } from '@flowgram-vue/variable-core';
+import { getNodeScope } from '@flowgram-vue/variable-layout';
+import { createEffectFromVariableProvider } from '@flowgram-vue/node-variable-plugin';
+import { defineFormPluginCreator } from '@flowgram-vue/node';
+import { type FlowNodeRegistry } from '@flowgram-vue/document';
 
 import { IFlowRefValue, IFlowValue } from '@/shared';
 

@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { I18n } from '@flowgram.ai/i18n';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { EditorVariableTree, EditorVariableTagInject } from '@/components/coze-editor-extensions';
 import { JsonCodeEditor, type CodeEditorPropsType } from '@/components/code-editor';

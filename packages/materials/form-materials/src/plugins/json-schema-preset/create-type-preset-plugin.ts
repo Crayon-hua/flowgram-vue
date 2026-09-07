@@ -7,8 +7,8 @@ import {
   BaseTypeManager,
   jsonSchemaContainerModule,
   JsonSchemaTypeManager,
-} from '@flowgram.ai/json-schema';
-import { definePluginCreator, type PluginCreator } from '@flowgram.ai/core';
+} from '@flowgram-vue/json-schema';
+import { definePluginCreator, type PluginCreator } from '@flowgram-vue/core';
 
 import { JsonSchemaTypeRegistry } from './types';
 import { initRegistries, jsonSchemaTypePreset } from './type-definition';

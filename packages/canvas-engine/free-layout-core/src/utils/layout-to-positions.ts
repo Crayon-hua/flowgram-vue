@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { type IPoint } from '@flowgram.ai/utils';
-import { FlowNodeTransformData } from '@flowgram.ai/document';
-import { TransformData, startTween } from '@flowgram.ai/core';
+import { type IPoint } from '@flowgram-vue/utils';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
+import { TransformData, startTween } from '@flowgram-vue/core';
 
 import { type WorkflowDocument } from '../workflow-document';
 import { type WorkflowNodeEntity } from '../entities';

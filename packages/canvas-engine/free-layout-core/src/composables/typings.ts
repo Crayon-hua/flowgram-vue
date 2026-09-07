@@ -4,8 +4,8 @@
  */
 
 import type { Ref } from 'vue';
-import { type NodeFormProps } from '@flowgram.ai/node';
-import { FlowNodeEntity } from '@flowgram.ai/document';
+import { type NodeFormProps } from '@flowgram-vue/node';
+import { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { type WorkflowPortEntity } from '../entities';
 

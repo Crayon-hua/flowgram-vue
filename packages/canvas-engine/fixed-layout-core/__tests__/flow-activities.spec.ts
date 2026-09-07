@@ -10,7 +10,7 @@ import {
   type FlowDocumentJSON,
   FlowNodeTransformData,
   FlowOperationBaseService,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 import {
   createDocumentContainer,

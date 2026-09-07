@@ -3,9 +3,9 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { SelectBoxPluginOptions } from '@flowgram.ai/select-box-plugin';
-import { FixedHistoryPluginOptions, HistoryService } from '@flowgram.ai/fixed-history-plugin';
-import { type FixDragPluginOptions } from '@flowgram.ai/fixed-drag-plugin';
+import { SelectBoxPluginOptions } from '@flowgram-vue/select-box-plugin';
+import { FixedHistoryPluginOptions, HistoryService } from '@flowgram-vue/fixed-history-plugin';
+import { type FixDragPluginOptions } from '@flowgram-vue/fixed-drag-plugin';
 import {
   ClipboardService,
   EditorPluginContext,
@@ -18,7 +18,7 @@ import {
   FlowNodeEntity,
   FlowTransitionLine,
   FlowTransitionLabel,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 import { FlowOperationService } from '../types';
 

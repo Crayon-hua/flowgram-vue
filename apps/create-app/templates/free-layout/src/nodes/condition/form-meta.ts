@@ -4,9 +4,9 @@
  */
 import { Fragment, h } from 'vue';
 
-import { Field } from '@flowgram.ai/form';
-import type { FieldRenderProps } from '@flowgram.ai/form';
-import { DataEvent } from '@flowgram.ai/node';
+import { Field } from '@flowgram-vue/form';
+import type { FieldRenderProps } from '@flowgram-vue/form';
+import { DataEvent } from '@flowgram-vue/node';
 
 const CONDITION_ITEM_HEIGHT = 35;
 

@@ -34,7 +34,7 @@ export function executeRefreshProjectImport(context: SyncMaterialContext) {
 
   for (const tsFile of traverseRecursiveTsFiles(project.srcPath)) {
     for (const importDeclaration of tsFile.imports) {
-      if (importDeclaration.source.startsWith('@flowgram.ai/form-materials')) {
+      if (importDeclaration.source.startsWith('@flowgram-vue/form-materials')) {
         // Import Module and its related named Imported
         const restImports: NamedImport[] = [];
         const importMap: Record<string, NamedImport[]> = {};

@@ -4,7 +4,7 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { DisposableCollection } from '@flowgram.ai/utils';
+import { DisposableCollection } from '@flowgram-vue/utils';
 import {
   HistoryItem,
   HistoryManager,
@@ -13,8 +13,8 @@ import {
   HistoryService,
   HistoryStackAddOperationEvent,
   HistoryStackUpdateOperationEvent,
-} from '@flowgram.ai/history';
-import { PluginContext } from '@flowgram.ai/core';
+} from '@flowgram-vue/history';
+import { PluginContext } from '@flowgram-vue/core';
 
 import { HistoryOperationRecord, HistoryRecord, HistoryStoragePluginOptions } from './types';
 import { HistoryDatabase } from './history-database';

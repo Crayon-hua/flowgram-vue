@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowNodeBaseType } from '@flowgram.ai/fixed-layout-editor';
+import { FlowNodeBaseType } from '@flowgram-vue/fixed-layout-editor';
 
 import { FlowNodeRegistry } from '../../typings';
 

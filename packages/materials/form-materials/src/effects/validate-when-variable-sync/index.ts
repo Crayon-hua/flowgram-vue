@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { getNodeScope, getNodePrivateScope } from '@flowgram.ai/variable-layout';
-import { DataEvent, type Effect, type EffectOptions } from '@flowgram.ai/node';
+import { getNodeScope, getNodePrivateScope } from '@flowgram-vue/variable-layout';
+import { DataEvent, type Effect, type EffectOptions } from '@flowgram-vue/node';
 
 export const validateWhenVariableSync = ({
   scope,

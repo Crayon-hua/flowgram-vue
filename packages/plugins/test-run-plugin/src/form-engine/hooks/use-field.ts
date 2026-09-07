@@ -5,7 +5,7 @@
 
 import { inject } from 'vue';
 
-import { useObserve } from '@flowgram.ai/reactive';
+import { useObserve } from '@flowgram-vue/reactive';
 
 import { FieldModelKey } from '../contexts';
 

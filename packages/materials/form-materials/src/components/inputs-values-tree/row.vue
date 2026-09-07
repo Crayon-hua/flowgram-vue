@@ -8,7 +8,7 @@ export default { name: 'InputValueRow' };
 
 <script setup lang="ts">
 import { computed, defineComponent, h, ref } from 'vue';
-import { I18n } from '@flowgram.ai/i18n';
+import { I18n } from '@flowgram-vue/i18n';
 
 import { IFlowConstantValue } from '@/shared';
 import { ConstantInputStrategy } from '@/components/constant-input';

@@ -7,7 +7,7 @@ import {
   FlowNodeEntity,
   FlowNodeEntityOrId,
   FlowOperationBaseService,
-} from '@flowgram.ai/editor';
+} from '@flowgram-vue/editor';
 
 export interface FlowOperationService extends FlowOperationBaseService {
   /**

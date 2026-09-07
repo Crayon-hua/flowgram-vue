@@ -7,8 +7,8 @@ import {
   FlowNodeEntity,
   FlowNodeRenderData,
   FlowNodeTransformData,
-} from '@flowgram.ai/document';
-import { usePlayground } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { usePlayground } from '@flowgram-vue/core';
 import type { CSSProperties } from 'vue';
 
 import { Arrow } from '../assets';

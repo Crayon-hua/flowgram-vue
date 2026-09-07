@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { WorkflowDocument } from '@flowgram.ai/free-layout-core';
-import { PositionSchema, startTween } from '@flowgram.ai/core';
+import { WorkflowDocument } from '@flowgram-vue/free-layout-core';
+import { PositionSchema, startTween } from '@flowgram-vue/core';
 
 import { LayoutNode } from './type';
 import { LayoutStore } from './store';

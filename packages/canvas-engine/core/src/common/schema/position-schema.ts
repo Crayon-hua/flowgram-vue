@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { PositionSchemaDecoration, Schema } from '@flowgram.ai/utils';
-import type { PositionSchema } from '@flowgram.ai/utils';
+import { PositionSchemaDecoration, Schema } from '@flowgram-vue/utils';
+import type { PositionSchema } from '@flowgram-vue/utils';
 
 import { EntityData } from '../entity-data';
 

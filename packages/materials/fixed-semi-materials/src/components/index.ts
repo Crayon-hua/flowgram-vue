@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { FlowRendererKey } from '@flowgram.ai/renderer';
+import { FlowRendererKey } from '@flowgram-vue/renderer';
 
 import { Ellipse } from '../assets';
 import Adder from './adder.vue';

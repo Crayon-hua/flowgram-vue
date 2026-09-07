@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { useService } from '@flowgram.ai/core';
+import { useService } from '@flowgram-vue/core';
 
 import { FlowEditorClient } from '../clients';
 

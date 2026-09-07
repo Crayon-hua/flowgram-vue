@@ -5,7 +5,7 @@
  */
 import { computed, onMounted, ref, watch } from 'vue';
 import { isEqual } from 'lodash-es';
-import { IJsonSchema } from '@flowgram.ai/json-schema';
+import { IJsonSchema } from '@flowgram-vue/json-schema';
 
 import {
   TypeEditorColumnType,

@@ -50,7 +50,7 @@ export const fieldWrapperCss = `.error-message {
 }
 `;
 
-export const defaultInitialDataTs = `import type { WorkflowJSON } from '@flowgram.ai/free-layout-core';
+export const defaultInitialDataTs = `import type { WorkflowJSON } from '@flowgram-vue/free-layout-core';
 
 export const DEFAULT_INITIAL_DATA: WorkflowJSON = {
   nodes: [

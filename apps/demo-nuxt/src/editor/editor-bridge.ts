@@ -9,4 +9,4 @@ export {
   WorkflowNodeRenderer,
   useNodeRender,
   type WorkflowNodeEntity,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';

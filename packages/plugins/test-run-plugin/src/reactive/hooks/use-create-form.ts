@@ -5,8 +5,8 @@
 
 import { computed, onBeforeUnmount, ref, shallowRef, watch, type VNode } from 'vue';
 
-import { DisposableCollection } from '@flowgram.ai/utils';
-import type { FlowNodeEntity } from '@flowgram.ai/document';
+import { DisposableCollection } from '@flowgram-vue/utils';
+import type { FlowNodeEntity } from '@flowgram-vue/document';
 
 import { TestRunFormEntity } from '../../services/form/form';
 import { FormEngineProps, isFormEmpty } from '../../form-engine';

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { TaskValidateInput, TaskValidateOutput } from '@flowgram.ai/runtime-interface';
+import { TaskValidateInput, TaskValidateOutput } from '@flowgram-vue/runtime-interface';
 
 import { WorkflowApplication } from '../application/workflow';
 

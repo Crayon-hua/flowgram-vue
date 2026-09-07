@@ -3,8 +3,8 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { Point } from '@flowgram.ai/utils';
-import { FlowRendererKey } from '@flowgram.ai/renderer';
+import { Point } from '@flowgram-vue/utils';
+import { FlowRendererKey } from '@flowgram-vue/renderer';
 import {
   FlowNodeBaseType,
   type FlowNodeRegistry,
@@ -13,7 +13,7 @@ import {
   FlowNodeSplitType,
   getDefaultSpacing,
   ConstantKeys,
-} from '@flowgram.ai/document';
+} from '@flowgram-vue/document';
 
 /**
  * 多输入节点, 只能作为 开始节点

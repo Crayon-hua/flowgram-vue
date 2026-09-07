@@ -35,12 +35,12 @@ export const copyMaterials = (ctx: SyncMaterialContext): CopyMaterialReturn => {
 
         if (source.startsWith('@/')) {
           // is inner import
-          console.log(`Replace Import from ${source} to @flowgram.ai/form-materials`);
+          console.log(`Replace Import from ${source} to @flowgram-vue/form-materials`);
           file.replaceImport(
             [importDeclaration],
-            [{ ...importDeclaration, source: '@flowgram.ai/form-materials' }]
+            [{ ...importDeclaration, source: '@flowgram-vue/form-materials' }]
           );
-          packagesToInstall.add(`@flowgram.ai/form-materials@${project.flowgramVersion}`);
+          packagesToInstall.add(`@flowgram-vue/form-materials@${project.flowgramVersion}`);
         } else if (!source.startsWith('.') && !isVuePeerImport(source)) {
           // check if is in form material dependencies
           const [dep, version] =
@@ -49,7 +49,7 @@ export const copyMaterials = (ctx: SyncMaterialContext): CopyMaterialReturn => {
           if (!dep) {
             continue;
           }
-          if (dep.startsWith('@flowgram.ai/')) {
+          if (dep.startsWith('@flowgram-vue/')) {
             packagesToInstall.add(`${dep}@${project.flowgramVersion}`);
           } else {
             packagesToInstall.add(`${dep}@${version}`);

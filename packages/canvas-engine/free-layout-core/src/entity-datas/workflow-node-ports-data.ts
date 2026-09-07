@@ -4,8 +4,8 @@
  */
 
 import { isEqual } from 'lodash-es';
-import { FlowNodeRenderData } from '@flowgram.ai/document';
-import { EntityData, SizeData } from '@flowgram.ai/core';
+import { FlowNodeRenderData } from '@flowgram-vue/document';
+import { EntityData, SizeData } from '@flowgram-vue/core';
 
 import { type WorkflowPortType, getPortEntityId } from '../utils/statics';
 import { type LinePoint, LinePointLocation, type WorkflowNodeMeta } from '../typings';

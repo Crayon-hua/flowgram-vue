@@ -4,14 +4,14 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { domUtils } from '@flowgram.ai/utils';
+import { domUtils } from '@flowgram-vue/utils';
 import {
   FlowDocument,
   FlowDocumentTransformerEntity,
   FlowNodeEntity,
   FlowNodeTransformData,
-} from '@flowgram.ai/document';
-import { Layer, observeEntity, observeEntityDatas } from '@flowgram.ai/core';
+} from '@flowgram-vue/document';
+import { Layer, observeEntity, observeEntityDatas } from '@flowgram-vue/core';
 
 import { getScrollViewport } from '../utils';
 

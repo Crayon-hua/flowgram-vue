@@ -2,12 +2,12 @@
 
 FlowGram.vue 是 FlowGram 的 Vue 3 移植：可视化流程画布、节点配置表单、变量作用域链，以及开箱即用的物料。
 
-包名仍是 `@flowgram.ai/*`。画布内核是 **Playground + Layer + inversify**，不是 Vue Flow。
+npm 包名是 `@flowgram-vue/*`（避开官方 React 的 `@flowgram.ai/*`）。画布内核是 **Playground + Layer + inversify**，不是 Vue Flow。
 
 ## 安装
 
 ```bash
-pnpm add @flowgram.ai/free-layout-editor vue
+pnpm add @flowgram-vue/free-layout-editor vue
 ```
 
 `vue` 是宿主必须提供的 peer。
@@ -18,10 +18,10 @@ pnpm add @flowgram.ai/free-layout-editor vue
 
 ```vue
 <script setup lang="ts">
-import { FreeLayoutEditor } from '@flowgram.ai/free-layout-editor'
-import type { WorkflowJSON } from '@flowgram.ai/free-layout-core'
-import type { WorkflowNodeRegistry } from '@flowgram.ai/free-layout-core'
-import '@flowgram.ai/free-layout-editor/index.css'
+import { FreeLayoutEditor } from '@flowgram-vue/free-layout-editor'
+import type { WorkflowJSON } from '@flowgram-vue/free-layout-core'
+import type { WorkflowNodeRegistry } from '@flowgram-vue/free-layout-core'
+import '@flowgram-vue/free-layout-editor/index.css'
 
 const json: WorkflowJSON = {
   nodes: [
@@ -70,7 +70,7 @@ const regs: WorkflowNodeRegistry[] = [
 推荐先用官方模板看完整工程：
 
 ```bash
-pnpm dlx @flowgram.ai/create-app@latest
+pnpm dlx @flowgram-vue/create-app@latest
 ```
 
 可选模板（已去掉 Next.js 与旧版兼容 demo）：

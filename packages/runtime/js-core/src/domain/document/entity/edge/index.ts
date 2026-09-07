@@ -9,7 +9,7 @@ import {
   IEdge,
   INode,
   IPort,
-} from '@flowgram.ai/runtime-interface';
+} from '@flowgram-vue/runtime-interface';
 
 export class WorkflowRuntimeEdge implements IEdge {
   public readonly id: string;

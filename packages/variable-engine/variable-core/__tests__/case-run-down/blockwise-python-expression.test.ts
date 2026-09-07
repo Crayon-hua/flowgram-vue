@@ -6,7 +6,7 @@
 import { describe, expect, test } from 'vitest';
 import { isEqual } from 'lodash-es';
 import { Container, injectable } from 'inversify';
-import { Emitter } from '@flowgram.ai/utils';
+import { Emitter } from '@flowgram-vue/utils';
 
 import { CreateASTParams } from '../../src/ast/types';
 import {

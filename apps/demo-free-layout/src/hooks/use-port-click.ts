@@ -11,7 +11,7 @@ import {
   WorkflowNodePanelUtils,
   type CallNodePanelParams,
   type NodePanelResult,
-} from '@flowgram.ai/free-node-panel-plugin';
+} from '@flowgram-vue/free-node-panel-plugin';
 import {
   delay,
   usePlayground,
@@ -22,7 +22,7 @@ import {
   WorkflowNodeEntity,
   WorkflowNodeJSON,
   WorkflowPortEntity,
-} from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/free-layout-editor';
 
 /**
  * click port to trigger node select panel

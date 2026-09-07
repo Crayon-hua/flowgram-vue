@@ -10,7 +10,7 @@ import {
   type Message,
   MessageLoop,
 } from '@phosphor/messaging';
-import { Disposable, DisposableCollection, domUtils, Emitter } from '@flowgram.ai/utils';
+import { Disposable, DisposableCollection, domUtils, Emitter } from '@flowgram-vue/utils';
 import { defineComponent, type Component } from 'vue';
 
 import { type Layer } from '../layer';

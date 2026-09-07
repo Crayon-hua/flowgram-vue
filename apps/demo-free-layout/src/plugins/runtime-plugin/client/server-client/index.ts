@@ -21,8 +21,8 @@ import {
   TaskValidateDefine,
   TaskValidateInput,
   TaskValidateOutput,
-} from '@flowgram.ai/runtime-interface';
-import { injectable } from '@flowgram.ai/free-layout-editor';
+} from '@flowgram-vue/runtime-interface';
+import { injectable } from '@flowgram-vue/free-layout-editor';
 
 import { ServerConfig } from '../../type';
 import type { ServerError } from './type';

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { definePluginCreator } from '@flowgram.ai/editor';
+import { definePluginCreator } from '@flowgram-vue/editor';
 
 import { WorkflowOperationService } from '../types';
 import { HistoryOperationServiceImpl } from '../services/history-operation-service';

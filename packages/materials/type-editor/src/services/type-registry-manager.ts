@@ -4,7 +4,7 @@
  */
 
 import { injectable } from 'inversify';
-import { JsonSchemaTypeManager, IJsonSchema } from '@flowgram.ai/json-schema';
+import { JsonSchemaTypeManager, IJsonSchema } from '@flowgram-vue/json-schema';
 
 import { TypeEditorRegistry } from '../types';
 

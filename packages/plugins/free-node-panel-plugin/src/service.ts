@@ -4,18 +4,18 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { DisposableCollection } from '@flowgram.ai/utils';
-import type { PositionSchema } from '@flowgram.ai/utils';
+import { DisposableCollection } from '@flowgram-vue/utils';
+import type { PositionSchema } from '@flowgram-vue/utils';
 import {
   WorkflowDocument,
   WorkflowDragService,
   WorkflowLinesManager,
   WorkflowNodeEntity,
-} from '@flowgram.ai/free-layout-core';
-import { WorkflowSelectService } from '@flowgram.ai/free-layout-core';
-import { WorkflowNodeJSON } from '@flowgram.ai/free-layout-core';
-import { HistoryService } from '@flowgram.ai/free-history-plugin';
-import { PlaygroundConfigEntity } from '@flowgram.ai/core';
+} from '@flowgram-vue/free-layout-core';
+import { WorkflowSelectService } from '@flowgram-vue/free-layout-core';
+import { WorkflowNodeJSON } from '@flowgram-vue/free-layout-core';
+import { HistoryService } from '@flowgram-vue/free-history-plugin';
+import { PlaygroundConfigEntity } from '@flowgram-vue/core';
 
 import { WorkflowNodePanelUtils } from './utils';
 import type {

@@ -4,8 +4,8 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { FlowOperation, FlowOperationBaseServiceImpl } from '@flowgram.ai/document';
-import { HistoryService } from '@flowgram.ai/history';
+import { FlowOperation, FlowOperationBaseServiceImpl } from '@flowgram-vue/document';
+import { HistoryService } from '@flowgram-vue/history';
 
 @injectable()
 export class FixedHistoryOperationService extends FlowOperationBaseServiceImpl {

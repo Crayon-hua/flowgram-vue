@@ -4,7 +4,7 @@
  */
 import { Fragment, h } from 'vue';
 
-import { SubCanvasRender } from '@flowgram.ai/free-container-plugin';
+import { SubCanvasRender } from '@flowgram-vue/free-container-plugin';
 
 const formHeight = 48;
 

@@ -4,7 +4,7 @@
  */
 
 import { inject, injectable } from 'inversify';
-import { FlowDocument } from '@flowgram.ai/document';
+import { FlowDocument } from '@flowgram-vue/document';
 
 import { getWorkflowRect } from './utils';
 import { type IFlowExportImageService, type ExportImageOptions } from './type';

@@ -2,8 +2,8 @@
  * Copyright (c) 2025 Bytedance Ltd. and/or its affiliates
  * SPDX-License-Identifier: MIT
  */
-import { createMinimapPlugin } from '@flowgram.ai/minimap-plugin';
-import { defaultFixedSemiMaterials } from '@flowgram.ai/fixed-semi-materials';
+import { createMinimapPlugin } from '@flowgram-vue/minimap-plugin';
+import { defaultFixedSemiMaterials } from '@flowgram-vue/fixed-semi-materials';
 
 import { nodeRegistries } from '../nodes';
 import { FlowRendererKey } from '../editor-bridge';
