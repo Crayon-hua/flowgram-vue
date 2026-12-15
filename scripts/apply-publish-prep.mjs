@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FROM = '@flowgram.ai/';
 const TO = '@flowgram-vue/';
-const VERSION = '0.2.2';
+const VERSION = '0.2.4';
 
 const SKIP_DIR_NAMES = new Set([
   'node_modules',

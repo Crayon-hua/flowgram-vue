@@ -2,7 +2,7 @@
 
 FlowGram.vue 是 FlowGram 的 Vue 3 移植：可视化流程画布、节点配置表单、变量作用域链，以及开箱即用的物料。
 
-npm 包名是 `@flowgram-vue/*`（避开官方 React 的 `@flowgram.ai/*`）。画布内核是 **Playground + Layer + inversify**，不是 Vue Flow。
+npm 包名是 `@flowgram-vue/*`（避开官方 React 的 `@flowgram-vue/*`）。画布内核是 **Playground + Layer + inversify**，不是 Vue Flow。
 
 ## 安装
 

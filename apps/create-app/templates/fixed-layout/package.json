@@ -18,11 +18,11 @@
     "test": "node -e \"process.exit(0)\""
   },
   "dependencies": {
-    "@flowgram-vue/document": "0.2.2",
-    "@flowgram-vue/fixed-layout-editor": "0.2.2",
-    "@flowgram-vue/fixed-semi-materials": "0.2.2",
-    "@flowgram-vue/form": "0.2.2",
-    "@flowgram-vue/minimap-plugin": "0.2.2",
+    "@flowgram-vue/document": "0.2.4",
+    "@flowgram-vue/fixed-layout-editor": "0.2.4",
+    "@flowgram-vue/fixed-semi-materials": "0.2.4",
+    "@flowgram-vue/form": "0.2.4",
+    "@flowgram-vue/minimap-plugin": "0.2.4",
     "nanoid": "^5.0.9",
     "vue": "^3.5.18"
   },

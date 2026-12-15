@@ -47,13 +47,13 @@ Keep inversify plugins, command/history, and the document model. Do not rewrite 
 
 ## Package taxonomy
 
-Folder paths stay FlowGram (`packages/canvas-engine|client|plugins|...`). **npm scope is `@flowgram-vue/*`**, not the official React `@flowgram.ai/*`.
+Folder paths stay FlowGram (`packages/canvas-engine|client|plugins|...`). **npm scope is `@flowgram-vue/*`**, not the official React `@flowgram-vue/*`.
 
 Renames / replacements:
 
 | Source | This repo |
 | --- | --- |
-| `packages/client/playground-react` (`@flowgram.ai/playground-react`) | `packages/client/playground-vue` (`@flowgram-vue/playground-vue`) |
+| `packages/client/playground-react` (`@flowgram-vue/playground-react`) | `packages/client/playground-vue` (`@flowgram-vue/playground-vue`) |
 | `apps/demo-nextjs` | `apps/demo-nuxt` (no UI kit) |
 | `apps/docs` Rspress | repo-root `docs/` VitePress |
 | `packages/materials/fixed-semi-materials` | keep path for copy; drop Semi; native DOM + CSS (optional later rename to `fixed-vue-materials`) |

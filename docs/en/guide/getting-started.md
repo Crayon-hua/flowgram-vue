@@ -2,7 +2,7 @@
 
 FlowGram.vue is the Vue 3 port of FlowGram: a visual flow canvas, node configuration forms, variable scope chains, and ready-to-use materials.
 
-npm packages are `@flowgram-vue/*` (not the official React `@flowgram.ai/*`). The canvas kernel is **Playground + Layer + inversify**, not Vue Flow.
+npm packages are `@flowgram-vue/*` (not the official React `@flowgram-vue/*`). The canvas kernel is **Playground + Layer + inversify**, not Vue Flow.
 
 ## Install
 

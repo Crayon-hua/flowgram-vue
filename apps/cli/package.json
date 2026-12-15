@@ -1,6 +1,6 @@
 {
   "name": "@flowgram-vue/cli",
-  "version": "0.2.2",
+  "version": "0.2.4",
   "description": "FlowGram.vue CLI: scaffold Vue demos or sync form-materials as Vue SFC",
   "repository": "https://github.com/Crayon-hua/flowgram-vue",
   "homepage": "https://flowgram.ai/",

@@ -55,7 +55,7 @@ function updateFlowGramVersions(
   }
 }
 
-/** Same release as this CLI. Do not query the official React `@flowgram.ai/*` registry. */
+/** Same release as this CLI. Do not query the official React `@flowgram-vue/*` registry. */
 function resolveFlowgramVersion(): string {
   let dir = path.dirname(fileURLToPath(import.meta.url));
   for (let i = 0; i < 8; i++) {
@@ -75,7 +75,7 @@ function resolveFlowgramVersion(): string {
     }
     dir = parent;
   }
-  return '0.2.2';
+  return '0.2.4';
 }
 
 const main = async () => {

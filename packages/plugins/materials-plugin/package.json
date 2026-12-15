@@ -1,6 +1,6 @@
 {
   "name": "@flowgram-vue/materials-plugin",
-  "version": "0.2.2",
+  "version": "0.2.4",
   "type": "module",
   "homepage": "https://flowgram.ai/",
   "repository": "https://github.com/Crayon-hua/flowgram-vue",

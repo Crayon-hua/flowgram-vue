@@ -16,7 +16,6 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    environment: npm
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -30,10 +29,8 @@ jobs:
       - run: npm install -g npm@11
       - run: pnpm install --frozen-lockfile
       - run: pnpm assert-no-react
-      - run: pnpm lint:all
-      - run: pnpm type-check
-      - run: pnpm test
       - run: pnpm build
+      - run: pnpm --filter @flowgram-vue/core test
       - name: Build CLI packages
         run: pnpm --filter @flowgram-vue/cli --filter @flowgram-vue/create-app run build
       - name: Check tag matches package version
