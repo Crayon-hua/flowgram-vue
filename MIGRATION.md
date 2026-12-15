@@ -19,7 +19,7 @@ Semi (`@douyinfe/semi-ui`, `@douyinfe/semi-icons`) is not a dependency. Kernel n
 
 ## npm scope
 
-Publishable packages use **`@flowgram-vue/*` at `0.2.0+`**. Do not publish onto the official React `@flowgram.ai/*` names. Pack/publish with **pnpm** so `publishConfig.exports` points at `dist/` and `workspace:*` is rewritten to `0.2.0`.
+Publishable packages use **`@flowgram-vue/*` at `0.2.2+`**. Do not publish onto the official React `@flowgram.ai/*` names. Pack/publish with **pnpm** so `publishConfig.exports` points at `dist/` and `workspace:*` is rewritten to the package version.
 
 ## Completed replacements
 

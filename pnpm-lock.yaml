@@ -2629,6 +2629,9 @@ importers:
       '@flowgram-vue/core':
         specifier: workspace:*
         version: link:../../canvas-engine/core
+      '@flowgram-vue/document':
+        specifier: workspace:*
+        version: link:../../canvas-engine/document
       '@flowgram-vue/free-layout-core':
         specifier: workspace:*
         version: link:../../canvas-engine/free-layout-core

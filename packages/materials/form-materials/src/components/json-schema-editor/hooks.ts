@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { computed, ref, watch } from 'vue';
+import { computed, ref, toValue, watch, type MaybeRefOrGetter } from 'vue';
 import { difference, omit } from 'lodash-es';
 import { produce } from 'immer';
 import { IJsonSchema, type JsonSchemaTypeManager, useTypeManager } from '@flowgram-vue/json-schema';
@@ -16,12 +16,13 @@ function genId() {
 }
 
 export function usePropertiesEdit(
-  value?: PropertyValueType,
+  value?: MaybeRefOrGetter<PropertyValueType | undefined>,
   onChange?: (value: PropertyValueType) => void
 ) {
   const typeManager = useTypeManager() as JsonSchemaTypeManager;
-  const drilldownSchema = computed(() => typeManager.getPropertiesParent(value || {}));
-  const canAddField = computed(() => typeManager.canAddField(value || {}));
+  const currentValue = () => toValue(value) || {};
+  const drilldownSchema = computed(() => typeManager.getPropertiesParent(currentValue()));
+  const canAddField = computed(() => typeManager.canAddField(currentValue()));
   const propertyList = ref<PropertyValueType[]>([]);
   const latestPropertyListRef = ref(propertyList.value);
   const effectVersion = ref(0);
@@ -87,7 +88,7 @@ export function usePropertiesEdit(
     }
 
     onChange?.(
-      produce(value || {}, (draft) => {
+      produce(currentValue(), (draft) => {
         const propertiesParent = typeManager.getPropertiesParent(draft);
         if (propertiesParent) {
           propertiesParent.properties = nextProperties;

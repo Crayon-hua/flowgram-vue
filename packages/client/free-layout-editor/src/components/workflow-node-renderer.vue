@@ -44,6 +44,15 @@ const className = computed(() =>
 const handlePortClick = (e: MouseEvent, port: WorkflowPortEntity) => {
   props.onPortClick?.(port, e);
 };
+
+/** 锚点 mousedown 不能进节点拖拽，否则 HoverLayer 会因 isDragging 跳过拉线 */
+const startNodeDrag = (e: MouseEvent | TouchEvent) => {
+  const target = e.target as HTMLElement | null;
+  if (target?.closest?.('.workflow-port-render')) {
+    return;
+  }
+  nodeRender.startDrag(e);
+};
 </script>
 
 <template>
@@ -51,8 +60,8 @@ const handlePortClick = (e: MouseEvent, port: WorkflowPortEntity) => {
     :class="className"
     :style="props.style"
     ref="nodeRef"
-    @mousedown="nodeRender.startDrag"
-    @touchstart="nodeRender.startDrag"
+    @mousedown="startNodeDrag"
+    @touchstart="startNodeDrag"
     @click="nodeRender.selectNode"
     @focus="nodeRender.onFocus"
     @blur="nodeRender.onBlur"

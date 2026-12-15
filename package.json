@@ -1,6 +1,6 @@
 {
   "name": "flowgram.vue",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -16,6 +16,7 @@
     "lint:all": "eslint .",
     "type-check": "pnpm --filter \"./packages/**\" -r --if-present run ts-check",
     "docs:build": "pnpm --filter @flowgram-vue/docs build",
+    "docs:build:pages": "node ./scripts/build-pages.mjs",
     "publish:npm": "node ./scripts/publish-npm.mjs",
     "commitlint": "commitlint --last --verbose",
     "assert-no-react": "node ./scripts/assert-no-react.mjs",

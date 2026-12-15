@@ -1,6 +1,6 @@
 {
   "name": "@flowgram-vue/variable-core",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "description": "variable engine based on scope",
   "keywords": [
     "flow",

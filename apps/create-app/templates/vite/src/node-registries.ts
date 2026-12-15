@@ -29,7 +29,8 @@ export const nodeRegistries: WorkflowNodeRegistry[] = [
   },
   {
     type: 'custom',
-    meta: {},
-    defaultPorts: [{ type: 'output' }, { type: 'input' }], // A normal node has two ports
+    meta: {
+      defaultPorts: [{ type: 'output' }, { type: 'input' }],
+    },
   },
 ];

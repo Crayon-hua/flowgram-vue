@@ -1,5 +1,12 @@
 # Examples
 
+## Live Playgrounds (Zero Setup)
+
+- **[Free Layout (Coze / AI Workflow Style)](https://crayon-hua.github.io/flowgram-vue/play/free/)** — LLM nodes, conditional branches, nested loop sub-canvas, typed variable picker, and TestRun execution.
+- **[Fixed Layout (Automation / Approval Style)](https://crayon-hua.github.io/flowgram-vue/play/fixed/)** — Structured auto-layout branches, loops, and reactive node forms.
+
+## Run Locally
+
 Vue demos under `apps/` match the create-app templates.
 
 | Demo | Notes | Dev |

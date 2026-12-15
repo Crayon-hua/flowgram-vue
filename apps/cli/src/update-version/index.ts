@@ -15,7 +15,7 @@ export async function updateFlowgramVersion(inputVersion?: string) {
   try {
     latestVersion = await getLatestVersion('@flowgram-vue/editor');
   } catch {
-    latestVersion = '0.2.0';
+    latestVersion = '0.2.2';
   }
   const currentPath = process.cwd();
   console.log('- Latest flowgram version: ', latestVersion);

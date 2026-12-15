@@ -18,8 +18,12 @@ import './styles.css';
 const props = defineProps<PropsType>();
 
 const { list, updateKey, updateValue, remove, add } = useObjectList<IFlowValue | undefined>({
-  value: props.value,
-  onChange: props.onChange,
+  get value() {
+    return props.value;
+  },
+  get onChange() {
+    return props.onChange;
+  },
   sortIndexKey: 'extra.index',
 });
 </script>

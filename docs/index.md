@@ -7,14 +7,17 @@ hero:
   tagline: 让搭建工作流平台更简单：画布、表单、变量、物料。内核仍是 Playground + Layer + inversify，UI 用 Vue 3。
   actions:
     - theme: brand
+      text: 在线试玩（自由画布）
+      link: https://crayon-hua.github.io/flowgram-vue/play/free/
+    - theme: alt
+      text: 固定布局 Demo
+      link: https://crayon-hua.github.io/flowgram-vue/play/fixed/
+    - theme: alt
       text: 快速开始
       link: /guide/getting-started
     - theme: alt
       text: GitHub
       link: https://github.com/Crayon-hua/flowgram-vue
-    - theme: alt
-      text: 示例
-      link: /examples/
   image:
     src: /transparent-logo.svg
     alt: FlowGram

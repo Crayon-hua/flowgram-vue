@@ -6,6 +6,7 @@ const root = dirname(fileURLToPath(import.meta.url))
 const github = 'https://github.com/Crayon-hua/flowgram-vue'
 
 const zhNav = [
+  { text: '在线试玩', link: 'https://crayon-hua.github.io/flowgram-vue/play/free/' },
   { text: '指引', link: '/guide/getting-started' },
   { text: '物料', link: '/materials/introduction' },
   { text: '示例', link: '/examples/' },
@@ -13,6 +14,7 @@ const zhNav = [
 ]
 
 const enNav = [
+  { text: 'Live Playground', link: 'https://crayon-hua.github.io/flowgram-vue/play/free/' },
   { text: 'Guide', link: '/en/guide/getting-started' },
   { text: 'Materials', link: '/en/materials/introduction' },
   { text: 'Examples', link: '/en/examples/' },
@@ -108,6 +110,7 @@ const enSidebar = {
 }
 
 export default defineConfig({
+  base: process.env.DOCS_BASE ?? '/flowgram-vue/',
   title: 'FlowGram.vue',
   description: '面向 Vue 3 的工作流开发框架：画布、表单、变量、物料。',
   lang: 'zh-CN',

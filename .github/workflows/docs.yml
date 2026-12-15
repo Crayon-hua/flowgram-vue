@@ -27,7 +27,7 @@ jobs:
           node-version: 20
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm docs:build
+      - run: pnpm docs:build:pages
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs/.vitepress/dist

@@ -12,6 +12,7 @@ import { defineConfig } from 'vite';
 const root = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
+  base: process.env.VITE_BASE || './',
   plugins: [vue()],
   server: {
     port: 5174,

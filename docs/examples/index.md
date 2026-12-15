@@ -1,5 +1,12 @@
 # 示例
 
+## 在线试玩（无需安装）
+
+- **[自由画布（Coze / AI 工作流风格）](https://crayon-hua.github.io/flowgram-vue/play/free/)** — 含 LLM、条件分支、循环子画布、变量作用域选择器与 TestRun 试运行。
+- **[固定布局（审批流 / 自动化风格）](https://crayon-hua.github.io/flowgram-vue/play/fixed/)** — 含自动排版分支、循环块与节点表单联动。
+
+## 本地运行所有示例
+
 仓库 `apps/` 下的 Vue demo 与脚手架模板对应。
 
 | Demo | 说明 | 开发 |

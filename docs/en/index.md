@@ -7,14 +7,17 @@ hero:
   tagline: Canvas, forms, variables, and materials — Playground + Layer + inversify, with Vue 3 UI.
   actions:
     - theme: brand
+      text: Live Playground (Free Layout)
+      link: https://crayon-hua.github.io/flowgram-vue/play/free/
+    - theme: alt
+      text: Fixed Layout Demo
+      link: https://crayon-hua.github.io/flowgram-vue/play/fixed/
+    - theme: alt
       text: Get started
       link: /en/guide/getting-started
     - theme: alt
       text: GitHub
       link: https://github.com/Crayon-hua/flowgram-vue
-    - theme: alt
-      text: Examples
-      link: /en/examples/
   image:
     src: /transparent-logo.svg
     alt: FlowGram

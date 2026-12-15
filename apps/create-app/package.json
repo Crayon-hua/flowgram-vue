@@ -1,6 +1,6 @@
 {
   "name": "@flowgram-vue/create-app",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "description": "Scaffold a FlowGram.vue demo (free-layout / fixed-layout / vite / playground)",
   "repository": "https://github.com/Crayon-hua/flowgram-vue",
   "homepage": "https://flowgram.ai/",

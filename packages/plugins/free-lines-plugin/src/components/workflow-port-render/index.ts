@@ -14,6 +14,7 @@ import {
   type PropType,
 } from 'vue';
 import classNames from 'clsx';
+import { FlowNodeTransformData } from '@flowgram-vue/document';
 import {
   WorkflowHoverService,
   type WorkflowPortEntity,
@@ -83,6 +84,11 @@ export const WorkflowPortRender = defineComponent({
             }
             return;
           }
+          const newPos = entity.relativePosition;
+          posX.value = Math.round(newPos.x);
+          posY.value = Math.round(newPos.y);
+        }),
+        entity.node.getData(FlowNodeTransformData)!.onDataChange(() => {
           const newPos = entity.relativePosition;
           posX.value = Math.round(newPos.x);
           posY.value = Math.round(newPos.y);

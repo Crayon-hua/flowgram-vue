@@ -1,6 +1,6 @@
 {
   "name": "@flowgram-vue/free-lines-plugin",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "type": "module",
   "license": "MIT",
   "homepage": "https://flowgram.ai/",
@@ -27,6 +27,7 @@
   },
   "dependencies": {
     "@flowgram-vue/core": "workspace:*",
+    "@flowgram-vue/document": "workspace:*",
     "@flowgram-vue/free-layout-core": "workspace:*",
     "@flowgram-vue/free-stack-plugin": "workspace:*",
     "@flowgram-vue/renderer": "workspace:*",

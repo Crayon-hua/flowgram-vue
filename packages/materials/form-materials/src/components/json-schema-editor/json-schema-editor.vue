@@ -27,7 +27,7 @@ const props = defineProps<{
 
 const schemaValue = computed(() => props.value || DEFAULT);
 const { propertyList, onAddProperty, onRemoveProperty, onEditProperty } = usePropertiesEdit(
-  schemaValue.value,
+  schemaValue,
   props.onChange
 );
 </script>

@@ -20,11 +20,7 @@ interface ListItem<ValueType> {
 
 type ObjectType<ValueType> = Record<string, ValueType | undefined>;
 
-export function useObjectList<ValueType>({
-  value,
-  onChange,
-  sortIndexKey,
-}: {
+export function useObjectList<ValueType>(params: {
   value?: ObjectType<ValueType>;
   onChange: (value?: ObjectType<ValueType>) => void;
   sortIndexKey?: string | ((item: ValueType | undefined) => string);
@@ -40,15 +36,15 @@ export function useObjectList<ValueType>({
   const changeVersion = ref(0);
 
   const getSortIndex = (item?: ValueType) => {
-    if (typeof sortIndexKey === 'function') {
-      return get(item, sortIndexKey(item)) || 0;
+    if (typeof params.sortIndexKey === 'function') {
+      return get(item, params.sortIndexKey(item)) || 0;
     }
-    return get(item, sortIndexKey || '') || 0;
+    return get(item, params.sortIndexKey || '') || 0;
   };
 
   watch(
-    () => value,
-    () => {
+    () => params.value,
+    (value) => {
       effectVersion.value = effectVersion.value + 1;
       if (effectVersion.value === changeVersion.value) {
         return;
@@ -103,16 +99,16 @@ export function useObjectList<ValueType>({
       return _item;
     });
 
-    onChange(
+    params.onChange(
       Object.fromEntries(
         nextList
           .filter((item) => item.key)
           .map((item) => [item.key!, item.value])
           .map((_res, idx) => {
             const indexKey =
-              typeof sortIndexKey === 'function'
-                ? sortIndexKey(_res[1] as ValueType | undefined)
-                : sortIndexKey;
+              typeof params.sortIndexKey === 'function'
+                ? params.sortIndexKey(_res[1] as ValueType | undefined)
+                : params.sortIndexKey;
 
             if (isObject(_res[1]) && indexKey) {
               set(_res[1], indexKey, idx);
@@ -138,7 +134,7 @@ export function useObjectList<ValueType>({
       return _item;
     });
 
-    onChange(
+    params.onChange(
       Object.fromEntries(nextList.filter((item) => item.key).map((item) => [item.key!, item.value]))
     );
 
@@ -150,7 +146,7 @@ export function useObjectList<ValueType>({
 
     const nextList = list.value.filter((_item) => _item.id !== itemId);
 
-    onChange(
+    params.onChange(
       Object.fromEntries(nextList.filter((item) => item.key).map((item) => [item.key!, item.value]))
     );
 

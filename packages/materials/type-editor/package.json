@@ -1,6 +1,6 @@
 {
   "name": "@flowgram-vue/type-editor",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "type": "module",
   "license": "MIT",
   "homepage": "https://flowgram.ai/",
@@ -65,7 +65,7 @@
         "import": "./dist/index.js",
         "require": "./dist/index.cjs"
       },
-      "./index.css": "./index.css"
+      "./index.css": "./src/styles.css"
     }
   }
 }

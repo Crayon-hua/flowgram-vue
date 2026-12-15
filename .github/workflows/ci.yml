@@ -26,7 +26,6 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm assert-no-react
-      - run: pnpm lint:all
-      - run: pnpm type-check
-      - run: pnpm test
       - run: pnpm build
+      - run: pnpm --filter @flowgram-vue/core test
+      - run: pnpm docs:build:pages

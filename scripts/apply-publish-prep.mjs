@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * One-shot: @flowgram.ai → @flowgram-vue, version 0.2.0, dist publishConfig.
+ * One-shot: @flowgram.ai → @flowgram-vue, version 0.2.2, dist publishConfig.
  */
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, extname, join, relative, resolve } from 'node:path';
@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const FROM = '@flowgram.ai/';
 const TO = '@flowgram-vue/';
-const VERSION = '0.2.0';
+const VERSION = '0.2.2';
 
 const SKIP_DIR_NAMES = new Set([
   'node_modules',
@@ -105,7 +105,11 @@ function rewriteExportsForPublish(localExports, pkgDir) {
         continue;
       }
       if (key === './index.css') {
-        distExports['./index.css'] = './index.css';
+        if (existsSync(join(pkgDir, 'index.css'))) {
+          distExports['./index.css'] = './index.css';
+        } else if (typeof val === 'string' && existsSync(join(pkgDir, val))) {
+          distExports['./index.css'] = val;
+        }
         continue;
       }
       if (typeof val === 'string' && val.startsWith('./src/') && !val.includes('*') && val.endsWith('.ts')) {

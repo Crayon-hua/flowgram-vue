@@ -1,6 +1,6 @@
 {
   "name": "@flowgram-vue/eslint-config",
-  "version": "0.2.0",
+  "version": "0.2.2",
   "description": "Shared ESLint flat config for FlowGram.vue (Vue 3, 2-space, semicolons)",
   "license": "MIT",
   "type": "module",

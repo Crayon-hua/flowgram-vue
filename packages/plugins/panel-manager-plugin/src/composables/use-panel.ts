@@ -3,14 +3,14 @@
  * SPDX-License-Identifier: MIT
  */
 
-import { inject, onBeforeUnmount, shallowRef } from 'vue';
+import { inject, onBeforeUnmount, shallowRef, type ShallowRef } from 'vue';
 import type { StoreApi } from 'zustand';
 import { shallow } from 'zustand/shallow';
 
-import { PanelEntityState } from '../services/panel-factory';
+import { PanelEntity, PanelEntityState } from '../services/panel-factory';
 import { PanelContextKey } from '../contexts';
 
-export const usePanel = () => {
+export const usePanel = (): PanelEntity => {
   const panel = inject(PanelContextKey);
   if (!panel) {
     throw new Error('usePanel must be used within a PanelContext provider');
@@ -18,7 +18,7 @@ export const usePanel = () => {
   return panel;
 };
 
-export const usePanelStore = <T>(selector: (s: PanelEntityState) => T) => {
+export const usePanelStore = <T>(selector: (s: PanelEntityState) => T): ShallowRef<T> => {
   const panel = usePanel();
   const selected = shallowRef(selector(panel.store.getState()));
   const unsubscribe = (panel.store as StoreApi<PanelEntityState>).subscribe((state) => {

@@ -8,6 +8,8 @@ import { h, type VNode } from 'vue';
 
 import type { FgTreeNode } from './types';
 
+defineOptions({ name: 'FgTreeNodes' });
+
 defineProps<{
   nodes?: FgTreeNode[];
 }>();
