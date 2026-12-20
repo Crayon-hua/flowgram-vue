@@ -7,3 +7,10 @@ packages:
   - playground
   - docs
   - config/*
+
+strictPeerDependencies: false
+engineStrict: true
+
+allowBuilds:
+  esbuild: true
+  vue-demi: false

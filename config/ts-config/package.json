@@ -2,6 +2,7 @@
   "name": "@flowgram-vue/ts-config",
   "version": "0.2.4",
   "description": "Shared TypeScript configs for FlowGram.vue",
+  "repository": "https://github.com/Crayon-hua/flowgram-vue",
   "license": "MIT",
   "type": "module",
   "scripts": {
