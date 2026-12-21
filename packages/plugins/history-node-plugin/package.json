@@ -1,6 +1,6 @@
 {
   "name": "@flowgram-vue/history-node-plugin",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "type": "module",
   "homepage": "https://flowgram.ai/",
   "repository": "https://github.com/Crayon-hua/flowgram-vue",

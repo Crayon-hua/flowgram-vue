@@ -98,7 +98,7 @@ function resolveFlowgramVersion(): string {
     }
     dir = parent;
   }
-  return '0.2.4';
+  return '0.2.5';
 }
 
 export const createApp = async (projectName?: string) => {
